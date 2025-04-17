@@ -1,4 +1,8 @@
-Welcome to the Iris-2 wiki!
+# Iris II vadības sistēmas pilna pamācība
 
-[Konfigurācija](Konfigurācija)
+## Uzstādīšana:
+* [Instalācija](Instalācija)
+* {Konfigurācija}(Konfigurācija)
 
+## Node-RED pamācība:
+[Node-RED](Node-RED)

@@ -1,4 +1,3 @@
-TODO:
 
 > [!NOTE]
 > InfluxDB instalācijas pamācība - [InfluxDB instalācija](Programmatūras-instalācija#23-influxdb-instalēšana-v1x)

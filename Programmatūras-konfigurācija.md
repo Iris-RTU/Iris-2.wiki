@@ -4,7 +4,7 @@
 
 InfluxDB v1 datubāzi pārvalda, izmantojot `influx` komandrindas klientu.
 > [!NOTE]
-> **Piezīme:** InfluxDB v1 ir vecāka versija. Jaunākā ir v2 (v3 vēl ir beta versijā), kas piedāvā interaktīvu grafisko vidi.  Ja sākat jaunu projektu, apsveriet iespēju lietot InfluxDB v2 vai jaunāku.
+> InfluxDB v1 ir vecāka versija. Jaunākā ir v2 (v3 vēl ir beta versijā), kas piedāvā interaktīvu grafisko vidi.  Ja sākat jaunu projektu, apsveriet iespēju lietot InfluxDB v2 vai jaunāku.
 
 *   **Datubāzes izveide:**
     1.  Palaidiet klientu terminālī: `influx`
@@ -16,15 +16,6 @@ InfluxDB v1 datubāzi pārvalda, izmantojot `influx` komandrindas klientu.
         ```sql
         exit
         ```
-
-*   **Dažas noderīgas `influx` komandas:**
-    ```sql
-    SHOW DATABASES       -- Parāda visas datubāzes
-    USE mydb             -- Izvēlas datubāzi 'mydb' turpmākajām komandām
-    SHOW MEASUREMENTS    -- Parāda visas datu tabulas (measurements) izvēlētajā datubāzē
-    SHOW USERS           -- Parāda visus InfluxDB lietotājus
-    SELECT * FROM "nama_tabula" LIMIT 10 -- Parāda pirmos 10 ierakstus no norādītās tabulas (ja tabulas nosaukumā ir speciālas rakstzīmes, lietojiet pēdiņas)
-    ```
 
 ## 2. Node-RED Paletes
 

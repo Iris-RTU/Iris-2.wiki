@@ -4,7 +4,11 @@
 
 ### Datu ievākšana 
 
-Dati tiek ievākti izmantojot `serial in node` (šajā gadījumā `rxtx`), konfigurācija šim node redzama zemāk
+Dati tiek ievākti izmantojot `serial in node` (šajā gadījumā `rxtx`)
+
+![image](https://github.com/user-attachments/assets/65847532-e2f8-4a5e-86d8-4bfffe6e7fd2)
+
+konfigurācija šim node redzama zemāk
 
 ![image](https://github.com/user-attachments/assets/8abd1445-baa9-4c8c-aa03-c8a386d3026d)
 
@@ -126,9 +130,14 @@ else {
 
 ### Datu sūtīšana
 
-Pirms datu sūtīšanas tiek nosūtīta atbilde caur radio moduli atpakaļ izmantojot serial out node ar iepriekš izveidoto serial konfigurāciju.
+Pirms datu sūtīšanas tiek nosūtīta atbilde caur radio moduli atpakaļ izmantojot `serial out node` (šajā gadījumā `rxtx`) ar iepriekš izveidoto serial konfigurāciju.
 
-Tālāk pārstrādātā informācija tiek nosūtīta uz InfluxDB izmantojot InfluxDB out node.
+![image](https://github.com/user-attachments/assets/3262d2d8-f175-4364-b02e-8b294a7e9531)
+
+
+Tālāk pārstrādātā informācija tiek nosūtīta uz InfluxDB izmantojot `influxdb out node` (šajā gadījumā `output to influxdb`).
+
+![image](https://github.com/user-attachments/assets/433ccde6-e304-4634-b688-0d58777f177f)
 
 > [!NOTE]
 > Vispirms jāsakonfigurē InfluxDB attiecīgajai versijai un datubāzei

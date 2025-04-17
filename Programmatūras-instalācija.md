@@ -157,3 +157,5 @@ Pēc pārstartēšanas varat piekļūt instalētajiem servisiem, izmantojot tīm
 *   **Grafana:** `http://<RASPBERRY_PI_IP_ADRESE_VAI_NOSAUKUMS>:3000/`
     *   Noklusējuma lietotājvārds: `admin`
     *   Noklusējuma parole: `admin` (pie pirmās pieslēgšanās būs jānomaina)
+
+## 5. Tālāk dodies uz [Programmatūras konfigurācija](Programmatūras-konfigurācija), lai sakonfigurēto instalēto programmatūru.

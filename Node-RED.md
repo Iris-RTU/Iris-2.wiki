@@ -1,6 +1,7 @@
 # Node-RED
 
 Node-RED izmanto, lai ievāktu datus no sensoriem, apstrādātu tos un nosūtītu uz InfluxDB datubāzi.
+
 Lai vizualizētu datus, tiek izmantots Node-RED Dashboard un grafana, lai ģenerētu grafikus.
 
 > [!NOTE]
@@ -11,4 +12,5 @@ Lai vizualizētu datus, tiek izmantots Node-RED Dashboard un grafana, lai ģener
 * [Grafiki](Node-RED-Grafiki)
 * [Sensor-status](Node-RED-Sensor-status)
 
-[Datu Pārraide](Node-RED-Datu-pārraide)
+### Datu pārraide
+[Datu pārraide](Node-RED-Datu-pārraide)

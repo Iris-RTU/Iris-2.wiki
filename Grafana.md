@@ -38,6 +38,8 @@ from(bucket: "mydb")
 
 * override fields query axis placement right
 
+![image](https://github.com/user-attachments/assets/b7e9cbdd-bcb6-44c8-a8fa-15e4b3fa5257)
+
 ```
 timestart = uint(v: v.timeRangeStart)
 timestop = uint(v: v.timeRangeStop)

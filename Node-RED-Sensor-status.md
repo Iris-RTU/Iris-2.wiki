@@ -1,4 +1,8 @@
-# TODO:
+
+![image](https://github.com/user-attachments/assets/d4606f50-b20f-47af-b30b-32130ecdd0b7)
+
+
+## TODO:
 
 ui control node, lai noteiktu kad lapa atjauninās un atjauninātu informāciju
 

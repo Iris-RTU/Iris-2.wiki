@@ -1,8 +1,8 @@
 # Iris II vadības sistēmas pilna pamācība
 
-## Uzstādīšana:
+### Uzstādīšana:
 * [Programmatūras instalācija](Programmatūras-instalācija)
 * [Programmatūras konfigurācija](Programmatūras-konfigurācija)
 
-## Node-RED pamācība:
+### Node-RED pamācība:
 [Node-RED](Node-RED)

@@ -1,5 +1,7 @@
 # Grafiku ģēnerēšana
 
+![image](https://github.com/user-attachments/assets/9738b80f-6c66-404d-82d3-f14c6e8fad41)
+
 Grafiku ģenerēšanai tiek izmantota grafana
 
 #TODO:

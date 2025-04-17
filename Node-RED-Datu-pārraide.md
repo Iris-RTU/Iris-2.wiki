@@ -4,7 +4,7 @@
 
 ### Datu ievākšana 
 
-Dati tiek ievākti izmantojot `serial in node`, konfigurācija šim node redzama zemāk
+Dati tiek ievākti izmantojot `serial in node` (šajā gadījumā `rxtx`), konfigurācija šim node redzama zemāk
 
 ![image](https://github.com/user-attachments/assets/8abd1445-baa9-4c8c-aa03-c8a386d3026d)
 

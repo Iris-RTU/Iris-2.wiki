@@ -9,4 +9,5 @@
 [Dashboard](Node-RED-Dashboard)
 * [Grafiki](Node-RED-Grafiki)
 * [Sensor-status](Node-RED-Sensor-status)
+
 [Datu Pārraide](Node-RED-Datu-pārraide)

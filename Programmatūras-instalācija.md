@@ -158,4 +158,6 @@ Pēc pārstartēšanas varat piekļūt instalētajiem servisiem, izmantojot tīm
     *   Noklusējuma lietotājvārds: `admin`
     *   Noklusējuma parole: `admin` (pie pirmās pieslēgšanās būs jānomaina)
 
-## 5. Tālāk dodies uz [Programmatūras konfigurācija](Programmatūras-konfigurācija), lai sakonfigurēto instalēto programmatūru.
+## 5. Programmatūras konfigurācija
+
+Tālāk dodies uz [Programmatūras konfigurācija](Programmatūras-konfigurācija), lai sakonfigurēto instalēto programmatūru.

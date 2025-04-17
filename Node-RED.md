@@ -4,4 +4,4 @@
 ### Lai vizualizētu datus, tiek izmantots Node-RED Dashboard un grafana, lai ģenerētu grafikus.
 
 > [!NOTE]
-> Node-red instalācijas pamācība - [Node-RED instalēšana](Programmatūras-instalācija#2.-node-red-instalēšana)
+> Node-red instalācijas pamācība - [Node-RED instalēšana](Programmatūras-instalācija#22-node-red-instalēšana)

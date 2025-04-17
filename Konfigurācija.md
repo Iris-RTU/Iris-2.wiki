@@ -1,6 +1,6 @@
 # Papildu konfigurācija un lietošana
 
-### 5.1. InfluxDB (v1 klients)
+## 1. InfluxDB (v1 klients)
 
 InfluxDB v1 datubāzi pārvalda, izmantojot `influx` komandrindas klientu.
 > [!NOTE]
@@ -26,7 +26,7 @@ InfluxDB v1 datubāzi pārvalda, izmantojot `influx` komandrindas klientu.
     SELECT * FROM "nama_tabula" LIMIT 10 -- Parāda pirmos 10 ierakstus no norādītās tabulas (ja tabulas nosaukumā ir speciālas rakstzīmes, lietojiet pēdiņas)
     ```
 
-### 5.2. Node-RED Paletes
+## 2. Node-RED Paletes
 
 Lai Node-RED varētu mijiedarboties ar InfluxDB un veidot vizuālu paneli, instalējiet papildu paletes:
 
@@ -38,7 +38,7 @@ Lai Node-RED varētu mijiedarboties ar InfluxDB un veidot vizuālu paneli, insta
     *   `node-red-contrib-ip` (Noder IP adreses iegūšanai, ja nepieciešams)
     *   `node-red-dashboard` (Lai veidotu lietotāja saskarnes un paneļus tieši Node-RED)
 
-### 5.3. Grafana Konfigurācija
+## 3. Grafana Konfigurācija
 
 Lai Grafana grafikus varētu iegult (embed) Node-RED dashboard vai citās vietnēs, un lai tā varētu piekļūt InfluxDB datiem, ir jāveic dažas konfigurācijas darbības.
 

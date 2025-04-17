@@ -1,8 +1,13 @@
-TODO: 
+# TODO: 
+
 kā izveidot dashboard
+
 kā uzstādīt mainīgos `variables`
+
 kā izveidot paneli:
+
 * query rakstīšana
+
 ```flux
 timestart = uint(v: v.timeRangeStart)
 timestop = uint(v: v.timeRangeStop)
@@ -27,7 +32,9 @@ from(bucket: "mydb")
   else 1d, fn:mean)
   // |> aggregateWindow(every: 30m, fn: mean)
 ```
+
 * override fields query axis placement right
+
 ```
 timestart = uint(v: v.timeRangeStart)
 timestop = uint(v: v.timeRangeStop)

@@ -1,4 +1,4 @@
-# Papildu konfigurācija un lietošana
+# Konfigurācija un lietošana
 
 ## 1. InfluxDB (v1 klients)
 

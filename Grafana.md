@@ -1,3 +1,12 @@
+Grafana ir datu vizualizācijas rīks, kas ļauj veidot interaktīvus paneļus datu uzraudzībai un izpētei no dažādiem datu avotiem.
+
+> [!NOTE]
+> Grafana instalācijas pamācība - [Grafana instalācija](Programmatūras-instalācija#24-grafana-instalēšana)
+>
+> Grafana konfigurācijas pamācība - [Grafana konfigurācija](Programmatūras-konfigurācija#3-grafana-konfigurācija)
+
+
+
 
 ![image](https://github.com/user-attachments/assets/13f3fc46-7a94-4b90-aa08-1353e6cfc6b8)
 

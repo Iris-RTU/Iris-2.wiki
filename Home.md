@@ -6,3 +6,9 @@
 
 ### Node-RED pamācība:
 [Node-RED](Node-RED)
+
+### Grafana pamācība:
+[Grafana](Grafana)
+
+### InfluxDB pamācība:
+[InfluxDB](InfluxDB)

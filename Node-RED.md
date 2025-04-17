@@ -6,6 +6,7 @@ Lai vizualizētu datus, tiek izmantots Node-RED Dashboard un grafana, lai ģener
 
 > [!NOTE]
 > Node-RED instalācijas pamācība - [Node-RED instalēšana](Programmatūras-instalācija#22-node-red-instalēšana)
+
 > Node-RED konfigurācijas pamācība - [Node-RED konfigurācija](Programmatūras-konfigurācija#2-node-red-paletes)
 
 ### Dashboard

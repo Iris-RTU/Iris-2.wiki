@@ -10,7 +10,7 @@ Dati tiek ievākti izmantojot `serial in node` (šajā gadījumā `rxtx`), konfi
 
 ### Datu apstrāde
 
-Tālāk dati tiek apstrādāti izmantojot function node ar sekojošo javascript kodu
+Tālāk dati tiek apstrādāti izmantojot `function node` (šajā gadījumā `ARDUINO to RPi`) ar sekojošo javascript kodu
 
 ```js
 var now = new Date();

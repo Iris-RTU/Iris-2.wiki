@@ -1,4 +1,4 @@
-# Iris II vadības sistēmas pilna pamācība
+# Raspberry PI vadības centra pilna pamācība
 
 ### Uzstādīšana:
 * [Programmatūras instalācija](Programmatūras-instalācija)

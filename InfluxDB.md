@@ -8,6 +8,8 @@ InfluxDB ir laika rindu datubāze, kas optimizēta lielu apjomu laikā indeksēt
 
 ## Dažas noderīgas `influx` komandas:
 
+Lai palaistu InfluxDB clienta termināli izmanto `influx` komandu.
+
 ```sql
     SHOW DATABASES       -- Parāda visas datubāzes
     USE mydb             -- Izvēlas datubāzi 'mydb' turpmākajām komandām

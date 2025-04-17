@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/13f3fc46-7a94-4b90-aa08-1353e6cfc6b8)
+
 # TODO: 
 
 kā izveidot dashboard

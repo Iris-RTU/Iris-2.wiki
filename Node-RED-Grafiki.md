@@ -4,6 +4,8 @@
 
 Grafiku ģenerēšanai tiek izmantota grafana
 
+![image](https://github.com/user-attachments/assets/56c8962b-a59b-4156-bedc-dcef21b06933)
+
 #TODO:
 
 laika dropdown izvēlne pēc milisekundēm

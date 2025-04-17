@@ -10,7 +10,7 @@ Lai vizualizētu datus, tiek izmantots Node-RED Dashboard un grafana, lai ģener
 ### Dashboard
 [Dashboard](Node-RED-Dashboard)
 * [Grafiki](Node-RED-Grafiki)
-* [Sensor-status](Node-RED-Sensor-status)
+* [Sensor status](Node-RED-Sensor-status)
 
 ### Datu pārraide
 [Datu pārraide](Node-RED-Datu-pārraide)

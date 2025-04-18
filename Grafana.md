@@ -5,18 +5,65 @@ Grafana ir datu vizualizācijas rīks, kas ļauj veidot interaktīvus paneļus d
 >
 > Grafana konfigurācijas pamācība - [Grafana konfigurācija](Programmatūras-konfigurācija#3-grafana-konfigurācija)
 
+Lai izveidotu jaunu Grafana dashboard kreisajā sānu panelī jānospiež uz `Dashboards` un tad `New Dashboard`.
+
+![image](https://github.com/user-attachments/assets/c60d2878-55f6-4b99-8ab8-5a59062a9a2f)
+
+![image](https://github.com/user-attachments/assets/fee15f9a-22af-43de-a761-97a027aae045)
+
+> [!NOTE]
+> Pirms vizualizācijas izveides jāpievieno mainīgie `variables`, lai būtu iespējams interaktīvi izvēlētis kuru datus vizualizēt.
+
+Lai izveidotu variables ir jānospiež uz settings,
+
+![image](https://github.com/user-attachments/assets/4e530b8e-0569-4049-b6f6-df1f6a6cd4f9)
+
+tad jādodas uz `variables` sadaļu.
+
+![image](https://github.com/user-attachments/assets/163cb1b9-526c-4b91-9277-489a68a4ceb4)
+
+Lai pievienotu mainīgo jānospiež `add variable`
+
+![image](https://github.com/user-attachments/assets/36db98b5-49fb-4908-928f-15c7548c3987)
+
+Pie variable type jāizvēlas `Custom`, lai būtu iespēja pašam definēt katru mainīgā vērtību.
+
+![image](https://github.com/user-attachments/assets/482e08d0-adcb-4cb1-8a13-7c9319486513)
+
+Jānosauc mainīgais pie `Name`.
+
+![image](https://github.com/user-attachments/assets/e1562c6c-29f3-439b-8448-f2e5ebd02ec1)
+
+Pie `Custom Options` jāpievieno visas mainīgā vērtības atdalītas ar komatu.
+
+![image](https://github.com/user-attachments/assets/36e124b6-e9b1-4e2f-9409-4ab7961a3c5a)
+
+Un jāatlasa `Multi-value` opcija, lai būtu iespējams vizualizēt vairākus grafiku vienlaicīgi.
+
+![image](https://github.com/user-attachments/assets/b7df3c12-340d-4be1-a31f-d478d1e07307)
+
+Beigās jāpārbauda vai `Preview of values` izskatās sakarīgi un tad jādodās atpakaļ uz mainīgo sarakstu nospiežot `Back to list`.
+
+![image](https://github.com/user-attachments/assets/625e8fff-6723-4aeb-aace-c45ef25db3f5)
+
+> [!NOTE]
+> Pievieno pārējos mainīgos kā redzams nākamajā attēlā
+
+![image](https://github.com/user-attachments/assets/52bbc63d-6692-49fb-bf48-3fda9ac86989)
 
 
+Tagad jāizveido vizualizācijas panelis nospiežot `Add visualization`
 
-![image](https://github.com/user-attachments/assets/13f3fc46-7a94-4b90-aa08-1353e6cfc6b8)
+![image](https://github.com/user-attachments/assets/8ba9ef96-d25f-4e78-868f-ab70c77eb626)
+
+Tad jāizvēlas iepriekš pievienotais data source
+
+![image](https://github.com/user-attachments/assets/30194ffa-5391-4b22-9666-7d3dd5f7ae22)
+
+
 
 # TODO: 
 
-kā izveidot dashboard
-
-kā uzstādīt mainīgos `variables`
-
-kā izveidot paneli:
 
 * query rakstīšana
 

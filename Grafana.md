@@ -51,6 +51,7 @@ Beigās jāpārbauda vai `Preview of values` izskatās sakarīgi un tad jādodā
 
 ![image](https://github.com/user-attachments/assets/52bbc63d-6692-49fb-bf48-3fda9ac86989)
 
+___
 
 Tagad jāizveido vizualizācijas panelis nospiežot `Add visualization`
 

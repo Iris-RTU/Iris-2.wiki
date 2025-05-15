@@ -51,6 +51,18 @@ Beigās jāpārbauda vai `Preview of values` izskatās sakarīgi un tad jādodā
 
 ![image](https://github.com/user-attachments/assets/52bbc63d-6692-49fb-bf48-3fda9ac86989)
 
+Jāpievieno vēl `sensorID` mainīgais, lai būtu iespēja filtrēt datus pēc sensoru ID
+
+![image](https://github.com/user-attachments/assets/d5e5c595-5ff5-4aee-ba3d-b9d678898de1)
+
+Šim mainīgajam ir jāizmanto `Query` mainīgā tips ar šo InfluxDB query, lai automātiski nolasītu visus sensoru ID.
+
+![image](https://github.com/user-attachments/assets/043627a4-5f8f-4114-99a1-f5fe63715619)
+
+Izvēlieties InfluxDB datu avotu un zemāk pārbaudiet vai vaicājums strādā nospiežot `Run Query`
+
+![image](https://github.com/user-attachments/assets/aacf7352-73f0-4823-9d1d-7e658dc99880)
+
 ___
 
 Tagad jāizveido vizualizācijas panelis nospiežot `Add visualization`
@@ -61,12 +73,13 @@ Tad jāizvēlas iepriekš pievienotais data source
 
 ![image](https://github.com/user-attachments/assets/30194ffa-5391-4b22-9666-7d3dd5f7ae22)
 
+Labajā pusē jānospiež uz zīmuļa, lai pārietu uz `raw query mode`, lai būtu iespēja rakstīt pielāgotus vaicājumus
 
+![image](https://github.com/user-attachments/assets/0b5261b9-dced-4b47-a012-82db8243246b)
 
-# TODO: 
+Tālāk jāievada sekojošais query un jāspiež `Add Query` apakšā.
 
-
-* query rakstīšana
+![image](https://github.com/user-attachments/assets/4dc7ac26-cba9-4a05-b604-fa2a5ac541ce)
 
 ```flux
 timestart = uint(v: v.timeRangeStart)
@@ -93,9 +106,9 @@ from(bucket: "mydb")
   // |> aggregateWindow(every: 30m, fn: mean)
 ```
 
-* override fields query axis placement right
+Jaunajā vaicājumā jāpievieno sekojošais kods.
 
-![image](https://github.com/user-attachments/assets/b7e9cbdd-bcb6-44c8-a8fa-15e4b3fa5257)
+![image](https://github.com/user-attachments/assets/38800404-cca6-4850-ab26-a2486023ac46)
 
 ```
 timestart = uint(v: v.timeRangeStart)
@@ -121,3 +134,14 @@ from(bucket: "mydb")
   else 1d, fn:mean)
   // |> aggregateWindow(every: 30m, fn: mean)
 ```
+
+Lai otrajam vaicājumam y ass dati rādītos labajā pusē jāpievieno `field override` ar `fields returned by query` un jāizvēlas otrā vaicājuma burts, kas šājā gadījumā ir C.
+
+![image](https://github.com/user-attachments/assets/dde783a9-22e0-454c-99c2-4ece8378cf8c)
+
+Pie šī `override` jāpievieno `ovveride property` ar `Axis > Placement` un jāuzstāda uz `Right`.
+
+![image](https://github.com/user-attachments/assets/5ed82dc5-639a-4e48-9dfe-db32f18da7a9)
+
+![image](https://github.com/user-attachments/assets/b7e9cbdd-bcb6-44c8-a8fa-15e4b3fa5257)
+

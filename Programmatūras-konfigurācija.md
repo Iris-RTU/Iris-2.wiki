@@ -49,7 +49,6 @@ Lai Grafana grafikus varētu iegult (embed) Node-RED dashboard vai citās vietn�
         # enable anonymous access
         enabled = true
         ```
-        *Ja vēlaties, lai anonīmie lietotāji varētu tikai skatīties, pārliecinieties, ka zemāk esošais `org_role` ir iestatīts uz `Viewer`.*
     *   Saglabājiet failu (`Ctrl+O`, `Enter`) un aizveriet redaktoru (`Ctrl+X`).
     *   Restartējiet Grafana servisu, lai izmaiņas stātos spēkā:
         ```bash

@@ -5,7 +5,7 @@
 * [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)
 
 > **Nav paradzēts Lietotājam** 
-> [Image faila sagatavošana uzstādīšanai]{Image-faila-sagatavošana}
+> [Image faila sagatavošana uzstādīšanai](Image-faila-sagatavošana)
 
 ### Manuālā programmatūras szstādīšana:
 * [Programmatūras instalācija](Programmatūras-instalācija)

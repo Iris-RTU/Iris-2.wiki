@@ -4,6 +4,9 @@
 * [Image faila uzprogrammēšana uz SD kartes](Image-faila-uzprogrammēšana)
 * [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)
 
+> **Nav paradzēts Lietotājam** 
+> [Image faila sagatavošana uzstādīšanai]{Image-faila-sagatavošana}
+
 ### Manuālā programmatūras szstādīšana:
 * [Programmatūras instalācija](Programmatūras-instalācija)
 * [Programmatūras konfigurācija](Programmatūras-konfigurācija)

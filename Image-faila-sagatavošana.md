@@ -1,0 +1,22 @@
+# Image faila sagatavošana uzstādīšanai gala lietotājam
+
+## Nomainīt hostname uz `iris` izmantojot:
+```bash
+sudo raspi-config
+``` 
+
+## Izdzēst datubāzes
+ieiet influx klientā izmantojot komandu:
+```
+influx
+```
+izdzēst datubāzi izmantojot komandu un pēc tam izveidot svaigu datubāzi:
+```
+DROP DATABASE mydb
+CREATE DATABASE mydb
+```
+
+## Izdzēst Tailscale
+```bash
+sudo apt-get remove tailscale -y
+```

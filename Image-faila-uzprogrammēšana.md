@@ -19,3 +19,4 @@ Jāatrod lejupielādētais image fails, šajā gadījumā `Iris2.img`
 
 Tālāk jāspiež uz select target un jāizvēlas SD karte
 
+![image](https://github.com/user-attachments/assets/da245cb7-3f3e-4af3-8f0f-b8c62d281a36)

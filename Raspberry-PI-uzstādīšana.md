@@ -30,13 +30,13 @@ Izvēlēties `System Options`
 <img width="1169" height="671" alt="image" src="https://github.com/user-attachments/assets/150f0ac7-3465-48d4-9de8-cc23584d9957" />
 
 Izvēlēties `Wireless LAN`
-<img width="1668" height="826" alt="image" src="https://github.com/user-attachments/assets/848a6707-4ad9-4d10-9af0-bf2cbd280b4a" />
+<img width="1102" height="656" alt="image" src="https://github.com/user-attachments/assets/22bc20aa-94fa-4390-a95d-74929f23bc40" />
 
 Ievadīt WIFI tīkla nosaukumu
 <img width="828" height="560" alt="image" src="https://github.com/user-attachments/assets/39b38567-46c9-4237-9541-5e5f4d7bf5d3" />
 
 Ievadīt WIFI tīkla paroli
-<img width="1673" height="833" alt="image" src="https://github.com/user-attachments/assets/63bb4306-a4d8-45e9-9061-ec2b01262f9d" />
+<img width="1007" height="667" alt="image" src="https://github.com/user-attachments/assets/4efb17c3-ef5e-4cd7-923c-0c31d35416e4" />
 
 ### Iziet ārā no konfigurācijas izvēloties `back` vai arī spiežot `esc`
 

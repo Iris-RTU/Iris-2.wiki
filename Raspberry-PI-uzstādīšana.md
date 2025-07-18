@@ -46,7 +46,14 @@ Ievadīt WIFI tīkla paroli
 
 ## Tailscale instalēšana
 
-jāielādē Tailscale un jāseko programmas norādītajiem soļiem ielogojoties savā tailscale profilā
+jāielādē Tailscale izmantojot sekojošo komandu
 ```
 curl -fsSL https://tailscale.com/install.sh | sh
 ```
+
+Jāgaida kad instalējas un tad jāpalaiž tailscale
+```
+tailscale up
+```
+
+### jāseko programmas norādītajiem soļiem ielogojoties savā tailscale profilā

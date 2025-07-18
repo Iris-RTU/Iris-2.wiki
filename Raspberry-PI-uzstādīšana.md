@@ -27,7 +27,7 @@ sudo raspi-config
 
 Izmantojot bultiņas un `enter`, lai izvēlētos vai `esc`, lai dotos atpakaļ:
 Izvēlēties `System Options`
-<img width="1681" height="839" alt="image" src="https://github.com/user-attachments/assets/f4dff735-38fd-4f76-9eb6-c3d3fb1c201d" />
+<img width="1169" height="671" alt="image" src="https://github.com/user-attachments/assets/150f0ac7-3465-48d4-9de8-cc23584d9957" />
 
 Izvēlēties `Wireless LAN`
 <img width="1668" height="826" alt="image" src="https://github.com/user-attachments/assets/848a6707-4ad9-4d10-9af0-bf2cbd280b4a" />

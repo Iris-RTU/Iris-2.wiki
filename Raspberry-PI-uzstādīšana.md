@@ -10,6 +10,7 @@ Uz datora atver termināli
 - Uz Windows meklētājā ieraksta `Command Prompt`
 - Uz MacOS meklētājā ieraksta `Terminal`
 - Uz linux tu jau zini kā
+
 un ievada komandu:
 ```bash
 ssh raspberry@iris

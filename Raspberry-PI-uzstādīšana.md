@@ -4,7 +4,9 @@
 
 ieliek uzprogrammēto SD karti Raspberry PI
 
-Pievieno ethernet vadu pie datora un Raspberry PI
+Pievieno ethernet vadu pie datora no Raspberry PI
+
+## Pieslēgšanās Raspberry PI
 
 Uz datora atver termināli
 - Uz Windows meklētājā ieraksta `Command Prompt`
@@ -19,6 +21,8 @@ Ievada paroli (**Jāievēro lielie burti**)
 ```
 Iris2
 ```
+
+## WIFI tīkla uzstādīšana
 
 jāuzstāda wifi izmantojot komandu
 ```bash
@@ -39,6 +43,8 @@ Ievadīt WIFI tīkla paroli
 <img width="1007" height="667" alt="image" src="https://github.com/user-attachments/assets/4efb17c3-ef5e-4cd7-923c-0c31d35416e4" />
 
 ### Iziet ārā no konfigurācijas izvēloties `back` vai arī spiežot `esc`
+
+## Tailscale instalēšana
 
 jāielādē Tailscale un jāseko programmas norādītajiem soļiem ielogojoties savā tailscale profilā
 ```

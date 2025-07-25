@@ -70,7 +70,7 @@ shutdown -r
 Un Izspraust ethernet vadu no Raspberry PI un datora
 
 >[!IMPORTANT]
->Pirms slēdzies klāt attālināti, pārliecinies, ka esi instalējis tailscale uz sava datora vietnē https://tailscale.com/download
+>Pirms slēdzies klāt attālināti, pārliecinies, ka esi instalējis tailscale uz sava datora vietnē https://tailscale.com/downloa lai varētu pieslēgties gan no lokālā WIFI tīkla un arī attālināti no jebkura device
 
 Tagad Node-RED dashboard var pieslēgties atverot interneta pārlūku 
 

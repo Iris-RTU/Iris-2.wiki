@@ -3,6 +3,7 @@
 ## Gatava Raspberry image faila uzstādīšana:
 * [Image faila uzprogrammēšana uz SD kartes](Image-faila-uzprogrammēšana)
 * [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)
+* [Īsa Node-RED pamācība](Node-RED pamācība)
 
 > **Nav paradzēts Lietotājam** 
 > [Image faila sagatavošana uzstādīšanai](Image-faila-sagatavošana)
@@ -13,11 +14,11 @@
 * [Programmatūras instalācija](Programmatūras-instalācija)
 * [Programmatūras konfigurācija](Programmatūras-konfigurācija)
 
-### Node-RED pamācība:
+#### Node-RED apraksts:
 [Node-RED](Node-RED)
 
-### Grafana pamācība:
+#### Grafana apraksts:
 [Grafana](Grafana)
 
-### InfluxDB pamācība:
+#### InfluxDB apraksts:
 [InfluxDB](InfluxDB)

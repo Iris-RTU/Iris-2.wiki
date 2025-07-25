@@ -1,7 +1,7 @@
 # Raspberry PI uzstādīšana izmantojot gatavu image failu
 
 >[!NOTE]
->Instalē tailscale uz sava datora vai telefona, no kā vēlies pieslēgties attālināti ārpus lokālā WIFI tīkla https://tailscale.com/download
+>Instalē tailscale uz sava datora vai telefona, no kā vēlies pieslēgties attālināti ārpus lokālā WIFI tīkla <a href="https://tailscale.com/download" target="_blank">tailscale.com/download</a>
 
 ieliek uzprogrammēto SD karti Raspberry PI
 

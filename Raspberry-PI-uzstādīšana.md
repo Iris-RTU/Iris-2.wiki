@@ -58,3 +58,10 @@ tailscale up
 ```
 
 ### jāseko programmas norādītajiem soļiem ielogojoties savā tailscale profilā
+
+Beigās vajag restartēt Raspberry PI
+```
+shutdown -r
+```
+
+Un Izspraust ethernet vadu no Raspberry PI un datora

@@ -73,9 +73,8 @@ Un Izspraust ethernet vadu no Raspberry PI un datora
 >[!IMPORTANT]
 >Pirms slēdzies klāt attālināti, pārliecinies, ka esi instalējis tailscale uz sava datora vietnē https://tailscale.com/download lai varētu pieslēgties gan no lokālā WIFI tīkla un arī attālināti no jebkuras ierīces
 
-Tagad Node-RED dashboard var pieslēgties atverot interneta pārlūku 
+Tagad Node-RED dashboard var pieslēgties atverot interneta pārlūku vietnē
+### http://iris:1880/
 
 ### Node-RED pamācība:
 [Node-RED](Node-RED)
-
-### http://iris:1880/

@@ -59,6 +59,9 @@ tailscale up
 
 ### jāseko programmas norādītajiem soļiem ielogojoties savā tailscale profilā
 
+
+## Beigās
+
 Beigās vajag restartēt Raspberry PI
 ```
 shutdown -r

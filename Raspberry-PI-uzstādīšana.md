@@ -5,7 +5,7 @@
 ieliek uzprogrammēto SD karti Raspberry PI
 
 > [!IMPORTANT]
-> Lai pieslēgtos Raspberry PI pirmo reizi, pevieno ethernet vadu pie datora no Raspberry PI
+> Lai pieslēgtos Raspberry PI pirmo reizi, pievieno ethernet vadu pie datora no Raspberry PI
 
 ## Pieslēgšanās Raspberry PI
 

@@ -62,7 +62,7 @@ tailscale up
 
 ## Beigās
 
-Beigās vajag restartēt Raspberry PI
+Restartēt Raspberry PI
 ```
 shutdown -r
 ```

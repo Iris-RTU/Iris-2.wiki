@@ -74,5 +74,5 @@ Un Izspraust ethernet vadu no Raspberry PI un datora
 
 Tagad Node-RED dashboard var pieslēgties atverot interneta pārlūku 
 ```
-http://100.93.193.59:1880/
+http://iris:1880/
 ```

@@ -3,7 +3,7 @@
 ## Gatava Raspberry image faila uzstādīšana:
 * [Image faila uzprogrammēšana uz SD kartes](Image-faila-uzprogrammēšana)
 * [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)
-* [Īsa Node-RED pamācība](Node-RED pamācība)
+* [Īsa Node-RED pamācība](Node-RED-pamācība)
 
 > **Nav paradzēts Lietotājam** 
 > [Image faila sagatavošana uzstādīšanai](Image-faila-sagatavošana)

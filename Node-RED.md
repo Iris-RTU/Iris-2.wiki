@@ -2,9 +2,9 @@ Node-RED izmanto, lai ievāktu datus no sensoriem, apstrādātu tos un nosūtīt
 
 Lai vizualizētu datus, tiek izmantots Node-RED Dashboard un grafana, lai ģenerētu grafikus.
 
-> Nav paradzēts lietotājam
-  > Node-RED instalācijas pamācība - [Node-RED instalēšana](Programmatūras-instalācija#22-node-red-instalēšana)
->
+> Nav paradzēts lietotājam  
+> Node-RED instalācijas pamācība - [Node-RED instalēšana](Programmatūras-instalācija#22-node-red-instalēšana)
+> 
 > Node-RED konfigurācijas pamācība - [Node-RED konfigurācija](Programmatūras-konfigurācija#2-node-red-paletes)
 
 ### Dashboard

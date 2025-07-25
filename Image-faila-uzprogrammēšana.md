@@ -26,3 +26,5 @@ Beigās jānospiež `Flash!` un jāgaida līdz image fails uzprogrammējas uz SD
 ![image](https://github.com/user-attachments/assets/79b016de-fbbc-4c2a-b2a4-a8f250bef4cb)
 
 Jāizņem SD karte un jāieliek Raspberry PI
+
+### Tālāk dodies uz [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)

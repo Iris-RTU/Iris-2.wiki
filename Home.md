@@ -1,6 +1,6 @@
 # Raspberry PI vadības centra pilna pamācība
 
-### Gatava Raspberry image faila uzstādīšana:
+## Gatava Raspberry image faila uzstādīšana:
 * [Image faila uzprogrammēšana uz SD kartes](Image-faila-uzprogrammēšana)
 * [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)
 
@@ -9,7 +9,7 @@
 
 <br/><br/>
 
-## Manuālā programmatūras uzstādīšana:
+### Manuālā programmatūras uzstādīšana:
 * [Programmatūras instalācija](Programmatūras-instalācija)
 * [Programmatūras konfigurācija](Programmatūras-konfigurācija)
 

@@ -4,7 +4,7 @@
 * [Image faila uzprogrammēšana uz SD kartes](Image-faila-uzprogrammēšana)
 * [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)
 * [Īsa Node-RED pamācība](Node-RED-pamācība)
-<br>
+<br><br>
 > **Nav paradzēts Lietotājam** 
 > [Image faila sagatavošana uzstādīšanai](Image-faila-sagatavošana)
 

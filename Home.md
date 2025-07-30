@@ -7,6 +7,7 @@
 <br><br>
 > **Nav paradzēts Lietotājam** 
 > [Image faila sagatavošana uzstādīšanai](Image-faila-sagatavošana)
+
 <br><br>
 
 ### Manuālā programmatūras uzstādīšana:

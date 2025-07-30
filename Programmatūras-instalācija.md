@@ -153,7 +153,7 @@ Pēc pārstartēšanas varat piekļūt instalētajiem servisiem, izmantojot tīm
 
 *   **Node-RED:** `http://<RASPBERRY_PI_IP_ADRESE_VAI_NOSAUKUMS>:1880/`
     *   Lietotājvārds: `admin` (vai jūsu konfigurētais)
-    *   Parole: `Administrator` (vai jūsu konfigurētā)
+    *   Parole: `administrator` (vai jūsu konfigurētā)
 *   **Grafana:** `http://<RASPBERRY_PI_IP_ADRESE_VAI_NOSAUKUMS>:3000/`
     *   Noklusējuma lietotājvārds: `admin`
     *   Noklusējuma parole: `admin` (pie pirmās pieslēgšanās būs jānomaina)

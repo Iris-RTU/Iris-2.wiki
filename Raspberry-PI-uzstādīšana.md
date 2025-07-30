@@ -65,7 +65,7 @@ tailscale up
 
 Restartēt Raspberry PI
 ```
-shutdown -r
+sudo reboot
 ```
 
 Un Izspraust ethernet vadu no Raspberry PI un datora

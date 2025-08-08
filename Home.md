@@ -5,7 +5,7 @@
 * [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)
 * [Īsa Node-RED pamācība](Node-RED-pamācība)
 
-> **Nav paradzēts Lietotājam** 
+> **Nav paredzēts Lietotājam** 
 > [Image faila sagatavošana uzstādīšanai](Image-faila-sagatavošana)
 
 ## Advancētākas pamācības

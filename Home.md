@@ -8,6 +8,8 @@
 > **Nav paradzēts Lietotājam** 
 > [Image faila sagatavošana uzstādīšanai](Image-faila-sagatavošana)
 
+## Advancētākas pamācības
+
 ### Manuālā programmatūras uzstādīšana:
 * [Programmatūras instalācija](Programmatūras-instalācija)
 * [Programmatūras konfigurācija](Programmatūras-konfigurācija)

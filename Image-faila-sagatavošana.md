@@ -1,5 +1,8 @@
 # Image faila sagatavošana uzstādīšanai gala lietotājam
 
+## Win32 Disk Imager
+https://sourceforge.net/projects/win32diskimager/
+
 ## Nomainīt hostname
 Nomainīt hostname uz `iris` izmantojot:
 ```bash

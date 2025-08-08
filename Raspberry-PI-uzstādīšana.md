@@ -55,7 +55,7 @@ curl -fsSL https://tailscale.com/install.sh | sh
 
 Jāgaida kad instalējas un tad jāpalaiž tailscale
 ```
-tailscale up
+sudo tailscale up
 ```
 
 ### jāseko programmas norādītajiem soļiem ielogojoties savā tailscale profilā

@@ -48,6 +48,9 @@ Ievadīt WIFI tīkla paroli
 
 ## Tailscale instalēšana
 
+>[!IMPORTANT]
+>Pirms mēģini uzstādīt tailscale uz Raspberry PI, pārliecinies, ka esi instalējis tailscale uz sava datora vietnē https://tailscale.com/download lai varētu pieslēgties gan no lokālā WIFI tīkla un arī attālināti no jebkuras ierīces
+
 jāielādē Tailscale izmantojot sekojošo komandu
 ```
 curl -fsSL https://tailscale.com/install.sh | sh
@@ -75,9 +78,6 @@ sudo reboot
 ```
 
 Un Izspraust ethernet vadu no Raspberry PI un datora
-
->[!IMPORTANT]
->Pirms slēdzies klāt attālināti, pārliecinies, ka esi instalējis tailscale uz sava datora vietnē https://tailscale.com/download lai varētu pieslēgties gan no lokālā WIFI tīkla un arī attālināti no jebkuras ierīces
 
 ### Node-RED pamācība:
 [Īsa Node-RED pamācība](Node-RED-pamācība)

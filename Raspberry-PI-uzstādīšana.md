@@ -49,7 +49,7 @@ Ievadīt WIFI tīkla paroli
 ## Tailscale instalēšana
 
 >[!IMPORTANT]
->Pirms mēģini uzstādīt tailscale uz Raspberry PI, pārliecinies, ka esi instalējis tailscale uz sava datora vietnē https://tailscale.com/download lai varētu pieslēgties gan no lokālā WIFI tīkla un arī attālināti no jebkuras ierīces
+>Pirms mēģini uzstādīt tailscale uz Raspberry PI, pārliecinies, ka esi instalējis tailscale uz sava datora vietnē https://tailscale.com/download lai varētu pievienot Raspberry PI pie sava profila izveidotā tailnet 
 
 jāielādē Tailscale izmantojot sekojošo komandu
 ```

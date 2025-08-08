@@ -53,7 +53,13 @@ jāielādē Tailscale izmantojot sekojošo komandu
 curl -fsSL https://tailscale.com/install.sh | sh
 ```
 
-Jāgaida kad instalējas un tad jāpalaiž tailscale
+jāpievieno Raspberry PI pie sava tailnet
+```
+sudo tailscale login
+```
+<img width="561" height="232" alt="image" src="https://github.com/user-attachments/assets/96b0a6c9-7cba-4deb-9d03-33a35ea25605" />
+
+Jāsagaida `Success.` un tad jāpalaiž tailscale
 ```
 sudo tailscale up
 ```

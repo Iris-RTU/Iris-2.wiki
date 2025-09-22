@@ -45,7 +45,7 @@ Dati par uzstādītā CV sensora energoefektivitāti nav apspriežami, jo tas da
 
 Datu patiesumu no TH un THCO2 sensoriem apliecina savstarpējā sakritība (skat. att. zemāk).
 
-<img width="1257" height="448" alt="unnamed (2)" src="https://github.com/user-attachments/assets/07a58ff3-288c-4c9b-82eb-afee40a6f221" />
+src="https://github.com/user-attachments/assets/07a58ff3-288c-4c9b-82eb-afee40a6f221"
 
 *Att. 3. TH un THCO2 sensoru temperatūras datu salīdzinājums*
 

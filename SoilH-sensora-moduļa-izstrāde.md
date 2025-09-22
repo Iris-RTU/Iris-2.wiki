@@ -1,6 +1,7 @@
 # Instrukcija kā izveidot augsnes mitruma (SoilH) sensoru
 
 Augsnes mitruma sensora izveidei nepieciešamās komponentes:
+
 <img src="https://github.com/user-attachments/assets/9e920ccf-0186-4f8f-8d5f-2b2ddb91aa4f"/>
 
 *1.att. Augsnes mitruma sensora nepieciešamās komponentes*

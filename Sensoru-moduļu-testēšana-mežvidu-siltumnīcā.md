@@ -25,7 +25,7 @@ Rādījumi saturēja tai skaitā arī negatīvās vērtības (grafikā nofiltrē
 
 Papildus sensoru moduļu monitoringa dati par akumulatoru baterijas spriegumu (skat. att. zemāk) par pilno veiktās testēšanas periodu ļauj izdarīt provizoriskus secinājumus par sensoru moduļu reālo energoefektivitāti un aptuveno darbības ilgumu no vienas akumulatoru bateriju uzlādes (šeit var atgādināt, ka katrs sensoru modulis tika aprīkots ar 2 x Samsung INR18650-35E 3000mAh akumulatoru baterijām, datu sūtīšana tiek veikta reizi divās minūtēs).
 
-<img width="512" height="186" alt="unnamed (1)" src="https://github.com/user-attachments/assets/8e988621-442a-40d1-b3fb-722b9abea563" />
+<img src="https://github.com/user-attachments/assets/bd15c452-f499-417a-93b5-acb3de9b0180"/>
 
 *Att. 2. Sensoru moduļu akumulatoru bateriju spriegumu dati*
 

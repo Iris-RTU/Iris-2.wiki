@@ -2,7 +2,7 @@
 
 Augsnes mitruma sensora izveidei nepieciešamās komponentes:
 
-<img src="https://github.com/user-attachments/assets/9e920ccf-0186-4f8f-8d5f-2b2ddb91aa4f"/>
+![1.att. Augsnes mitruma sensora nepieciešamās komponentes](https://github.com/user-attachments/assets/9e920ccf-0186-4f8f-8d5f-2b2ddb91aa4f)
 
 *1.att. Augsnes mitruma sensora nepieciešamās komponentes*
 
@@ -36,7 +36,7 @@ Augsnes mitruma sensora izveidei nepieciešamās komponentes:
 
 ## 4. Kopā sensora likšana
 
-<img src="https://github.com/user-attachments/assets/38731983-f0b1-41da-84e9-d9c0e566159e" />
+![2.att. Termocaurules nomērīšana](https://github.com/user-attachments/assets/38731983-f0b1-41da-84e9-d9c0e566159e)
 
 *2.att. Termocaurules nomērīšana*
 
@@ -44,11 +44,13 @@ Augsnes mitruma sensora izveidei nepieciešamās komponentes:
 
 **2.solis** - nogriežam termocauruli atbilstošī izmērītajam garumam
 
-![image27](https://github.com/user-attachments/assets/21d04af1-b519-40ca-8f8a-1575b44835ff)
+![3.att. Termocauruļu uzlīmēšana uz probēm](https://github.com/user-attachments/assets/21d04af1-b519-40ca-8f8a-1575b44835ff)
 
 *3.att. Termocauruļu uzlīmēšana uz probēm*
 
 **3.solis** - uzmaucam termocaurules uz probēm un ar karstu fēnu / šķiltavām uzmanīgi karsējam termocaurules līdz tās saraujas un aptver probes, kā 3.attēlā. Liekos galus nogriežam un aizspiežam, kamēr līme karsta
+
+![4.att. Ievietojam sensoru korpusā](https://github.com/user-attachments/assets/f175dd02-7c6f-49bf-9642-7bf678fccca8)
 
 *4.att. Ievietojam sensoru korpusā*
 

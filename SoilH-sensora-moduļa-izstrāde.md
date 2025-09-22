@@ -44,6 +44,8 @@ Augsnes mitruma sensora izveidei nepieciešamās komponentes:
 
 **2.solis** - nogriežam termocauruli atbilstošī izmērītajam garumam
 
+![image27](https://github.com/user-attachments/assets/21d04af1-b519-40ca-8f8a-1575b44835ff)
+
 *3.att. Termocauruļu uzlīmēšana uz probēm*
 
 **3.solis** - uzmaucam termocaurules uz probēm un ar karstu fēnu / šķiltavām uzmanīgi karsējam termocaurules līdz tās saraujas un aptver probes, kā 3.attēlā. Liekos galus nogriežam un aizspiežam, kamēr līme karsta

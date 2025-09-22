@@ -17,7 +17,7 @@
 
 Paši pirmie testēšanas rezultāti uzrādīja to, ka bija pirmais uzstādītais EC sensors rādīja nekorektus datus (skat. att. zemāk), kaut gan veicot sākotnējos testus laboratorijas apstākļos, rādījumi bija pietiekoši patiesi.
 
-<img width="960" height="720" alt="Untitled drawing" src="https://github.com/user-attachments/assets/01976273-2b23-415d-b0ef-3d9cf9d5491b" />
+<img width="512" height="212" alt="image" src="https://github.com/user-attachments/assets/c772bef2-6c83-442e-b052-ba493a6d7fc2" />
 
 *Att. 1. EC sensora dati*
 

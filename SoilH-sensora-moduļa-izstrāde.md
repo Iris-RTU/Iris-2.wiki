@@ -36,6 +36,8 @@ Augsnes mitruma sensora izveidei nepieciešamās komponentes:
 
 ## 4. Kopā sensora likšana
 
+<img src="https://github.com/user-attachments/assets/38731983-f0b1-41da-84e9-d9c0e566159e" />
+
 *2.att. Termocaurules nomērīšana*
 
 **1.solis** - nomērām nepieciešamo termocaurules (6mm -> 2mm) garumu. Liekam to blakus probei un izmēram tā, lai termocaurule būtu no vītnes apakšas līdz probes pašam galam (ar nelielu rezervi) (2.att.)

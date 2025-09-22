@@ -56,6 +56,8 @@ Augsnes mitruma sensora izveidei nepieciešamās komponentes:
 
 **4.solis** - ievietojam sensora plati korpusā tā, lai probēm paredzētie caurumi sakristu ar korpusa caurumiem (4.att.)
 
+![image31](https://github.com/user-attachments/assets/f284bc5c-a247-4a93-9012-9cf3298e9908)
+
 *5.att. Ieskrūvējam probes*
 
 **5.solis** - no otras korpusa puses ieskrūvējam probes (5.att.) sensora paredzētajās vietās (4.att.)

@@ -25,8 +25,7 @@ Rādījumi saturēja tai skaitā arī negatīvās vērtības (grafikā nofiltrē
 
 Papildus sensoru moduļu monitoringa dati par akumulatoru baterijas spriegumu (skat. att. zemāk) par pilno veiktās testēšanas periodu ļauj izdarīt provizoriskus secinājumus par sensoru moduļu reālo energoefektivitāti un aptuveno darbības ilgumu no vienas akumulatoru bateriju uzlādes (šeit var atgādināt, ka katrs sensoru modulis tika aprīkots ar 2 x Samsung INR18650-35E 3000mAh akumulatoru baterijām, datu sūtīšana tiek veikta reizi divās minūtēs).
 
-<img width="960" height="720" alt="Untitled drawing (1)" src="https://github.com/user-attachments/assets/a80b6f8e-7db4-414c-adfc-3a3004beb7be" />
-<img width="512" height="212" alt="unnamed" src="https://github.com/user-attachments/assets/7578c934-d35d-4e49-ad57-cf32dd4302ac" />
+<img width="512" height="186" alt="unnamed (1)" src="https://github.com/user-attachments/assets/8e988621-442a-40d1-b3fb-722b9abea563" />
 
 *Att. 2. Sensoru moduļu akumulatoru bateriju spriegumu dati*
 
@@ -46,7 +45,7 @@ Dati par uzstādītā CV sensora energoefektivitāti nav apspriežami, jo tas da
 
 Datu patiesumu no TH un THCO2 sensoriem apliecina savstarpējā sakritība (skat. att. zemāk).
 
-<img width="960" height="720" alt="Untitled drawing (2)" src="https://github.com/user-attachments/assets/6efc4072-1618-4145-9006-612f3de535c4" />
+<img width="1257" height="448" alt="unnamed (2)" src="https://github.com/user-attachments/assets/07a58ff3-288c-4c9b-82eb-afee40a6f221" />
 
 *Att. 3. TH un THCO2 sensoru temperatūras datu salīdzinājums*
 

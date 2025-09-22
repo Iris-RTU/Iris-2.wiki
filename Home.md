@@ -8,7 +8,8 @@
 > **Nav paredzēts Lietotājam** 
 > [Image faila sagatavošana uzstādīšanai](Image-faila-sagatavošana)
 
-## Advancētākas pamācības
+
+## Advancētākas Raspberry PI pamācības
 
 ### Manuālā programmatūras uzstādīšana:
 * [Programmatūras instalācija](Programmatūras-instalācija)
@@ -22,3 +23,34 @@
 
 #### InfluxDB apraksts:
 [InfluxDB](InfluxDB)
+
+
+## Atskaites
+
+### 0. Pielikums 1. Projekta saturiskā atskaite IRIS-2 projektā
+
+### 1. Sensoru moduļu testēšana
+[Sensoru moduļu testēšana mežvidu siltumnīcā](Sensoru-moduļu-testēšana-mežvidu-siltumnīcā)
+
+### 2. Centrālā vadības mezgla izstrāde
+[Centrālā vadības mezgla izstrāde](Centrālā-vadības-mezgla-izstrāde)
+
+### 3. Sensora moduļa izveide
+[Sensora moduļa izveide](Sensora-moduļa-izveide)
+
+### 4. Releju moduļa izveide
+[Releju moduļa izveide](Releju-moduļa-izveide)
+
+### 5. EC sensora moduļa izstrāde
+[EC sensora moduļa izstrāde](EC-sensora-moduļa-izstrāde)
+
+### 6. pH sensora moduļa izstrāde
+[pH sensora moduļa izstrāde](pH-sensora-moduļa-izstrāde)
+
+### 7. SoilH sensora moduļa izstrāde
+[SoilH sensora moduļa izstrāde](SoilH-sensora-moduļa-izstrāde)
+
+
+## Iekārtu uzstādīšanas pamācības
+
+### TODO

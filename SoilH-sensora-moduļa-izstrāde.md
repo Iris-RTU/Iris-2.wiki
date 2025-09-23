@@ -70,6 +70,8 @@ Augsnes mitruma sensora izveidei nepieciešamās komponentes:
 
 **8.solis** - savukārt otram kabeļa galam notīrām tikai paša kabeļa izolāciju, NEVIS dzīslu, tik daudz, lai dzīslu garums būtu pietiekošs līdz RJ45 konektora uzgaļa galam, bet kabeļa izolācija (pēlēkā) jau sāktos pašā konektora uzgalī, nevis ārpus tā (kā 6.att. 2.punktā)
 
+<img src="https://github.com/user-attachments/assets/d9f20f8a-845b-4abf-9931-29fe61806dba" />
+
 *7.att. RJ45 konektora dzīslu izvietojums*
 
 **9.solis** - otrā interneta kabeļa gala dzīslas (kur ir visas astoņas) ievietojam RJ45 konektora uzgalī atbilstoši 7.attēla shēmai, un iestumjam kabeli ar dzīslām līdz pašam galam

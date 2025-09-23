@@ -177,16 +177,19 @@ Augsnes mitruma sensora izveidei nepieciešamās komponentes:
 
 **25.solis** - Kolīdz kods ir veiksmīgi ielādēts, atvienojam Arduino MK no programmatora
 
-<img width="235" height="313" alt="image" src="https://github.com/user-attachments/assets/1009e2f4-403d-434e-8645-c46451b36209" />
-<img width="235" height="313" alt="image" src="https://github.com/user-attachments/assets/b0ac8b75-11ee-4e6b-90f5-0a7abe025dbe" />
+<img src="https://github.com/user-attachments/assets/1009e2f4-403d-434e-8645-c46451b36209" />
 
 *21.att. Korpusa sagatavošana*
 
 **26.solis** - Tālāk ņemam korpusu un izurbjam caurumu korpusa apakšējā detaļā (21.att.) tādu, lai pa to varētu izvilkt sensora vadu (22.att.)
 
+<img src="https://github.com/user-attachments/assets/0de8d629-6c99-460c-8e6d-1db37a56737c" />
+
 *22.att. Korpusa sagatavošana*
 
 **27.solis** - Kolīdz sensora plate nostiprināta, taisām korpusu ciet un aizskrūvējam ar tā komplektā esošajām skrūvēm.
+
+<img src="https://github.com/user-attachments/assets/9c35bae9-8435-4bcd-b190-6362ccddbd6b" />
 
 *23.att. Korpusa sagatavošana*
 

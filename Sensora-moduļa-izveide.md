@@ -286,15 +286,15 @@ Lai veiktu programmnodrošinājuma instalēšanu mikrokontrollera platformā, p�
 *   Arduino Pro Mini (derēs gan 3.3V gan 5V versija).
 <img src="https://github.com/user-attachments/assets/d6251567-4bc6-4604-b133-e4eba7c9758e" />
 
-    *Att. 5.1. Arduino PRO mini mikrokontrollera platforma*
+*Att. 5.1. Arduino PRO mini mikrokontrollera platforma*
 *   CP2102 USB/TTL adapteris vai cits saderīgs programmētājs
 <img src="https://github.com/user-attachments/assets/a1469314-eee3-4669-8029-ee79366f961e" />
 
-    *Att. 5.2. CP2102 USB/TTL adapteris*
+*Att. 5.2. CP2102 USB/TTL adapteris*
 *   4-5 savienojošie maketēšanas vadi (Dupont vai līdzīgi)
 <img src="https://github.com/user-attachments/assets/f4074726-5e48-43f0-a9b0-95795d069c4d" />
 
-    *Att. 5.3. Dupont maķetēšanas vadi*
+*Att. 5.3. Dupont maķetēšanas vadi*
 
 ## 6 PROGRAMMAS KODA IELĀDE MIKROKONTROLLERA PLATFORMĀ ARDUINO PRO MINI
 

@@ -28,6 +28,8 @@ Galvenais elements šajā gadījumā ir pats releju modulis, kura lomu šajā ga
 
 Tāpat releju modulis satur 8 optiski izolētas digitālās ieejas (INI–IN8), kas ļauj pievienot dažādus digitālos devējus (galaslēdžus, spiedpogas utml), un balstoties uz saņemtiem datiem par to nostrādi veidot savu individuālu algoritmu slodzes vadībai.
 
+<img src="https://github.com/user-attachments/assets/72e19403-a200-4b54-92a2-2183b9633245" />
+
 *Att. 1.1. Releju modulis DN22D08*
 
 IRIS-2 projektā šis releju modulis tiek izmantots kā bāze, uz kuras darbojas vadības mikrokontrollera platforma Arduino Nano, ar speciāli izstrādāto algoritmu.
@@ -56,6 +58,8 @@ MODULE_ID vērtība ir jānomaina uz kādu, kasbūtu individuāla konkrētajam r
 Visu minēto elementu barošanai nepieciešams attiecīgais barošanas bloks. Sakarā ar to, ka izvēlētais releju modulis paredzēts darboties no 12V līdzsprieguma, tad attiecīgā sprieguma barošanas bloks, kas nodrošinās arī attiecīgo barošanas strāvu, spējot nobarot visus relejus, Arduino Nano mikrokontrollera platformu un HC-12 radio moduli u.c. perifēriju ar vismaz 20% rezervi.
 Tādējādi izvēle krīt uz MeanWell barošanas bloku DR-15-12, kura maksimālā izejas strāva ir 1.25A.
 
+<img src="https://github.com/user-attachments/assets/a38c881e-ca1e-4bc4-8afa-2e89f3fc7360" />
+
 *Att. 1.2. Barošanas bloks Meanwell DR-15-12*
 
 Šis barošanas bloks ir raksturīgs arī ar to, ka tā montāža (tāpat kā releju modulim DN22D08) uz DIN sliedi, kas ļauj tos ērti uzstādīt elektriskās sadales skapī, kur pārsvarā arī notiek slodzes komutācija.
@@ -64,11 +68,16 @@ Tādējādi izvēle krīt uz MeanWell barošanas bloku DR-15-12, kura maksimāl�
 
 Pirmām kārtām ir jāveic Arduino Nano platformas un radiomoduļa HC-12 savienošana savā starpā pēc sekojošas shēmas.
 
+<img src="https://github.com/user-attachments/assets/f78361da-71c4-47b5-9b3a-58a6469da054" />
+
 *Att. 2.1 Arduino Nano platforma un radiomodulis HC-12 savienpojuma elektriskā shēma*
 
 Datu apmaiņai tiek izmantots Software serial UART interfeisu (kontakti D2→RX, D3→TX). Tāpat tiek savienots Arduino Nano platformas kontakts D4 ar radiomoduļa HC-12 kontaktu SET, kas ļauj pārslēgt radiomoduli no konfigurācijas režīma uz darba režīmu un atpakaļ.
 
 Šo shēmu var izpildīt izmantojot sekojošu montāžu, kas ļauj realizēt visus nepieciešamos savienojumus neizmantojot papildus PCB plates.
+
+<img src="https://github.com/user-attachments/assets/d37b8ffd-73b0-4d36-ae49-9dc186518a03" />
+<img src="https://github.com/user-attachments/assets/9777909f-86c7-4b9c-8fa7-f127265271a4" />
 
 *Att. 2.1. Arduino Nano un HC-12 radio modulis pēc lodēšanas*
 
@@ -76,11 +85,15 @@ Jāseko, lai Arduino Nano platformas kontakti D2, D3 un D4 nevar tikt iesprausti
 
 Rezultātā, pēc Arduino Nano platformas uzstādīšanas releju modulī tiek iegūta sekojoša konstrukcija, kas ir gatava uzstādīšanai elektriskajā sadalnē.
 
+<img src="https://github.com/user-attachments/assets/479445ab-4602-41a4-9e4b-f644684df14b" />
+
 *Att. 2.2. Nokomplektēts releju modulis*
 
 ## 3 RELAY-CONTROL INTERFEISS UN TĀ LIETOŠANAS INSTRUKCIJA
 
 Izveidots slodzes vadības releju kontroles vadības interfeiss, izmantojot Node-Red programmatūras funkcijas, kā arī veicot sasaisti ar datubāzē glabājamiem sensoru datiem.
+
+<img src="https://github.com/user-attachments/assets/82c45e18-ed83-4428-9668-3711b0b13b6c" />
 
 *Att. 3.1. Node-red programmatūras vide, relay-control vadības blokshēma*
 
@@ -88,7 +101,11 @@ Zemāk redzamā instrukcija apraksta visu galveno slodzes vadības releju kontro
 
 Lai piekļūtu slodzes vadības releju kontroles interfeisam, galvenajā IRIS-2 sistēmas lietotāja interfeisa logā kreisajā augšējā stūrī jāizvēlas izvēlne “relay-conrol” (skat. att. zemāk).
 
+<img src="https://github.com/user-attachments/assets/c8669c7f-67ea-4f69-9bf5-aad47ea30526" />
+
 *Att. 3.2. IRIS-2 sistēmas vadības centra lietotāja interfeisa relay-control izvēlnes aktivācija*
+
+<img src="https://github.com/user-attachments/assets/a250faa5-f765-42e8-a851-d77dc8ab79c2" />
 
 *Att. 3.3. IRIS-2 sistēmas vadības centra lietotāja interfeisa relay-control galvenais vadības logs*
 
@@ -102,11 +119,15 @@ Zemāk apskatīsim sīkāk, katru no šiem elementiem.
 
 ### 3.1 “Main” izvēlne un tās vadības elementi
 
+<img src="https://github.com/user-attachments/assets/e0656fe3-b17e-46e0-a461-df58af3c96a9" />
+
 *Att. 3.4. Izvēlne “Main”*
 
 “Main” ir galvenā kontroles izvēlne. Tā sastāv sekojošiem vadības elementiem:
 
 1) **relay id** - releja kārtas numurs (1-8), numurācijas secību releju modulī skat. attēlā zemāk;
+
+<img src="https://github.com/user-attachments/assets/70f86387-adb5-413f-8729-36f3d2d7f4f4" />
 
 *Att. 3.5. Releju numerācija releju modulī*
 
@@ -115,6 +136,8 @@ Zemāk apskatīsim sīkāk, katru no šiem elementiem.
    *   **Manual** - pārvalda vai ir ieslēgts/izslēgts, tas ir ieslēgts visu laiku vai izmanto On time(PWM)
    *   **Schedule** - ieslēdz papildus laika kontroli – var izvēlēties pulksteņlaiku, kad ir ieslēgta relay controle. Ievadītie dati ir redzami relay-status logā. Izvēloties šo režīmu atveras Schedule logs.
    *   **Sensor-based** – nolasa jaunākās sensora vērtības no datubāzes. Izvēloties šo režīmu atveras Sensor-based izvēlnes logs.
+
+<img src="https://github.com/user-attachments/assets/9e3c54cf-e563-41f1-8ad5-4e76d459f964" />
 
 *Att. 3.6. Darba režīmu “mode” izvēlnes opcijas*
 
@@ -125,6 +148,8 @@ Zemāk apskatīsim sīkāk, katru no šiem elementiem.
 ### 3.2 Indikatoru tabula “relay-status”
 
 Nākamais galvenais elements lietotāja interfeisā ir indikatoru tabula “relay-status, kas apkopo visu informāciju par releju darba režīmiem un to iestatījumiem.
+
+<img src="https://github.com/user-attachments/assets/4ab999e9-022d-46cb-be2a-abf492ccb0ce" />
 
 *Att. 3.7. Relay-status indikatoru tabula*
 
@@ -147,6 +172,8 @@ Kolonnas tabulā satur sekojošu informāciju:
 
 Schedule izvēlnes logs parādās, kad ir izvēlēts attiecīgais darba režīms. Tas ļauj iestatīt kopējo diennakts ieslēgšanas un izslēgšanas laiku. Laiks šajā gadījumā tiek iestatīts 0-12 *M formātā, pēc amerikāņu sistēmas.
 
+<img src="https://github.com/user-attachments/assets/d51e4885-a5b6-4a5d-a9c8-e72522f64862" />
+
 *Att. 3.8. Schedule izvēlnes logs*
 
 Padoms: var nomainīt no AM, PM uz tā uzklikšķinot un uz tastatūras nospiežot “a”(priekš AM) vai “p” (priekš PM).
@@ -164,5 +191,7 @@ Izvēloties **sensor-based** darba režīmu **main** logā, parādās atsevišķ
     5.  **>** – sensora vērtība zemāka par iestatīto
 2.  **which value** – norāda konkrētu sensora parametru, pret kuru tiks salīdzināta zemāk ievadītā robežvērtība
 3.  **Treshhold input** – vesela skaitļa ievade priekš salīdzināšanas.
+
+<img src="https://github.com/user-attachments/assets/48310d4b-fd49-40bf-899d-4ff647ea9d55" />
 
 *Att. 3.9. Schedule izvēlnes logs*

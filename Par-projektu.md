@@ -3,7 +3,8 @@
 Projekta pirmā darba posma uzdevumi tika definēti pamatojoties uz iepriekš projekta pieteikuma izveides laikā izstrādāto IRIS II sistēmas funkcionālo blokshēmu (att. 1-1.).
 
 <img alt="image" src="https://github.com/user-attachments/assets/b95ead43-82f9-4a4f-a661-b5e5162c0cc9" />
-_Attēls 1 1. IRIS II sistēmas funkcionālā blokshēma._
+
+*Attēls 1 1. IRIS II sistēmas funkcionālā blokshēma.*
 
 kur,
 *   **CENTRĀLĀ IEKĀRTA** – ir uz vienplates datora bāzēta shēma, kura satur papildus radiomoduļus bezvadu sakariem ar sensoriem

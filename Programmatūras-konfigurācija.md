@@ -49,6 +49,10 @@ Lai Grafana grafikus varētu iegult (embed) Node-RED dashboard vai citās vietn�
         # enable anonymous access
         enabled = true
         ```
+    *   Atrodiet `[http]` sadaļu. Noņemiet semikolu (`;`) no sākuma rindai `flux-enabled` un nomainiet vērtību uz `true` (lai atļautu flux valodas lietošanu datubāzes vaicājumiem):
+        ```
+        flux-enabled = true
+        ```
     *   Saglabājiet failu (`Ctrl+O`, `Enter`) un aizveriet redaktoru (`Ctrl+X`).
     *   Restartējiet Grafana servisu, lai izmaiņas stātos spēkā:
         ```bash

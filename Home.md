@@ -1,3 +1,5 @@
+# [Par projektu](Par-projektu)
+
 # Raspberry PI vadības centra pilna pamācība
 
 ## Gatava Raspberry image faila uzstādīšana:

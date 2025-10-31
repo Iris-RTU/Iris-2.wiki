@@ -41,7 +41,7 @@ sudo apt upgrade -y
 Instalējiet Node.js un Node-RED, izmantojot oficiālo instalācijas skriptu:
 
 ```bash
-bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-node-red)
+bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/refs/heads/master/deb/update-nodejs-and-nodered)
 ```
 
 Instalācijas laikā skripts var uzdot jautājumus. Apstipriniet instalēšanu (`y`) un, ja tiek piedāvāts, instalējiet papildu Raspberry Pi specifiskos mezglus (`y`). Pamatojoties uz OCR datiem, šie iestatījumi tika konfigurēti *pēc* instalēšanas, iespējams, pirmajā palaišanas reizē caur web UI, ja tika ieslēgta lietotāja drošība:

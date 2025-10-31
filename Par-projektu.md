@@ -99,7 +99,8 @@ Radiomoduļa izvēli stipri iespaido tas, ka šādam pašam radiomodulim ir jāa
 Vienplates datora un radiomoduļa slēguma shēma ir redzama 2-1. att.
 
 <img width="650" height="360" alt="image" src="https://github.com/user-attachments/assets/3d904a37-37c3-4763-8002-afc28630cf06" />
-_Attēls 2 1. PRI-4 un HC-12 slēguma shēma._
+
+*Attēls 2 1. PRI-4 un HC-12 slēguma shēma.*
 
 RPi-4 elektrobarošanai tam tika pievienots komplekta tīkla sprieguma adapteris.
 
@@ -108,7 +109,8 @@ Pēc slēguma shēmas izstrādes tika uzsākts darbs ar nepieciešamā programmn
 ---
 
 <img alt="image" src="https://github.com/user-attachments/assets/7086cdd8-ece9-4ea6-8bab-a335affcec84" />
-_Attēls 2 2. IRIS II sistēmas datu plūsmas diagramma._
+
+*Attēls 2 2. IRIS II sistēmas datu plūsmas diagramma.*
 
 Strādājot pie iepriekš minētā programnodrošinājuma instalacijas un nepieciešamo programmas kodu izstrādes, tikai veiktas sekojošas darbības, piezīmes un secinājumi.
 

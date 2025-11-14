@@ -1,4 +1,4 @@
-Atverot Grafana caur saiti http://iris:1880 nospiest kreisajā pusē uz `Dashboards`
+Atverot Grafana caur saiti http://iris:3000 nospiest kreisajā pusē uz `Dashboards`
 
 <img alt="image" src="https://github.com/user-attachments/assets/b2c5647e-7f06-4f04-b77c-6a154b96bcf5" />
 

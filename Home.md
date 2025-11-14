@@ -1,7 +1,7 @@
 # [Par projektu](Par-projektu)
 
 # Noklusējuma paroles un saites
-* Node-RED
+* Node-RED  
 Username:
 ```
 admin

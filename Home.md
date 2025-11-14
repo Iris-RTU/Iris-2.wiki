@@ -1,5 +1,16 @@
 # [Par projektu](Par-projektu)
 
+# Noklusējuma paroles un saites
+* Node-RED
+Username:
+```
+admin
+```
+Password:
+```
+administrator
+```
+
 # Raspberry PI vadības centra pilna pamācība
 
 ## Gatava Raspberry image faila uzstādīšana:

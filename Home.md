@@ -11,7 +11,7 @@ Password:
 administrator
 ```
 
-## Grafana
+## Grafana http://iris:3000/
 Username:
 ```
 admin

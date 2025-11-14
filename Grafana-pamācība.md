@@ -13,3 +13,9 @@ Augšā izvēlēties kādus datus vēlas iegūt pamainot mainīgos
 Tad nospiest uz trīs punktiņiem savā izvēlētajā grafikā un `Inspect` un `Data`
 
 <img alt="image" src="https://github.com/user-attachments/assets/fa8a07ad-d718-4225-a544-4e446adbe364" />
+
+Tālāk var izvēlēties kādus datus precīzāk vajag un kā tos noformatēt
+
+<img alt="image" src="https://github.com/user-attachments/assets/ee574ef6-5479-4623-877d-4cde8f975461" />
+
+Nospied `Download CSV` un gatavs :)

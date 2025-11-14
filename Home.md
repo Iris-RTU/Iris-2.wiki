@@ -31,6 +31,9 @@ admin
 > **Nav paredzēts Lietotājam** 
 > [Image faila sagatavošana uzstādīšanai](Image-faila-sagatavošana)
 
+## Kā nolādēt csv failu ar datiem
+[Grafana pamācība](Grafana-pamācība)
+
 
 ## Advancētākas Raspberry PI pamācības
 

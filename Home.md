@@ -1,7 +1,7 @@
 # [Par projektu](Par-projektu)
 
 # Noklusējuma paroles un saites
-## Node-RED  
+## Node-RED http://iris:1880/
 Username:
 ```
 admin
@@ -9,6 +9,16 @@ admin
 Password:
 ```
 administrator
+```
+
+## Grafana
+Username:
+```
+admin
+```
+Password:
+```
+admin
 ```
 
 # Raspberry PI vadības centra pilna pamācība

@@ -207,7 +207,7 @@ parametri arduino MK
 
 **18.solis** - Pēdējais sensora iestatījums - seriālajā monitorā rakstam "*OK,0" un spiežam "Enter" (1.37.att.), tas atspējos sensora atbildes ziņas
 
-**19.5 solis** Ja ši ir atkārtota Sensora kalibrēšana, droši instalēt iepriekš uzstādīto kodu MK. Ja nē - tad sekot instrukcijai zemāk.
+**19.5 solis** Ja ši ir atkārtota Sensora kalibrēšana, droši augšuplādēt iepriekš uzstādīto kodu MK. Ja nē - tad sekot instrukcijai zemāk.
 
 <img src="https://github.com/user-attachments/assets/b8838954-5fdc-4726-809c-3728d80d0117" />
 
@@ -216,7 +216,7 @@ parametri arduino MK
 
 **20.solis** - Kolīdz sensors ir nokalibrēts un iestatījumi iestatīti, atveram universālo kodu un koda 22. un 23. rindiņās mainām tā, lai tās atbilstu 1.38.attēlam. "groupID[]" mainīgais uzdot sensora veidu, tāpēc aiz vienādības zīmes rakstām "$EC", bet "sensID[]" mainīgais uzdot sensora kārtas skaitli, tāpēc aiz vienādības zīmes rakstām "0", jo tas ir mūsu pirmais sensors. Ja Jūs siltumnīcā veidosiet vairākus šādus sensorus, tad katram "sensID[]" ir jāuzdod sava vērtība - savs kārtais skaitlis, lai tie savstarpēji nesakristu.
 
-**21.solis OBLIGATI** - Veicam universālā koda ielādi tā pat, kā to darījām ar kalibrācijas kodu (15.-16. soļi).
+**21.solis** - Veicam universālā koda ielādi tā pat, kā to darījām ar kalibrācijas kodu (15.-16. soļi).
 
 **22.solis** - Kolīdz kods ir veiksmīgi ielādēts, atvienojam Arduino MK no programmatora
 

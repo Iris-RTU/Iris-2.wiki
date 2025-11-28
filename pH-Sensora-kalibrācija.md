@@ -1,4 +1,4 @@
-_******Instruktāža paredz, ka ir veikta installācija uz datora, kas tika lietots sensora izveidošanas gadijumā, Ja nav atlassurveyor bibliotēka uztādīta, tad kalibrācijas kods nebūs pieejams/nestrādās. Lūgums instalēt atlassurveyor bibliotēku sekojot. [PH sensora moduļa izstrāde](PH-sensora-moduļa-izstrāde)******_
+_******Instruktāža paredz, ka ir veikta installācija uz datora, kas tika lietots sensora izveidošanas gadijumā, Ja nav atlas_surveyor bibliotēka uztādīta, tad kalibrācijas kods nebūs pieejams/nestrādās. Lūgums instalēt atlas_surveyor bibliotēku sekojot. [PH sensora moduļa izstrāde](PH-sensora-moduļa-izstrāde)******_
 
 
 

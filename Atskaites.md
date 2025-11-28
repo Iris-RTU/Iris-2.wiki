@@ -25,7 +25,7 @@ IRIS-2 projekta otrā darba posma veicamās aktivitātes tika saistītas ar seko
 ## 5. EC sensora moduļa izstrāde
 [EC sensora moduļa izstrāde](EC-sensora-moduļa-izstrāde)
 #### Kalibrācija EC sensora
-
+[EC sensora moduļa kalibrācija](EC-Kalibrēšana-kods)
 ## 6. pH sensora moduļa izstrāde
 [pH sensora moduļa izstrāde](pH-sensora-moduļa-izstrāde)
 #### Kalibrācija pH sensora

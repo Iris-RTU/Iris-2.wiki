@@ -1,7 +1,7 @@
-**13.solis** - iespraužam programmatoru datora USB portā
+**1.solis** - iespraužam programmatoru datora USB portā
 
 
-**14.solis** - ar Arduino datorprogrammu iekopēt kodu jaunā logā no apakša esoša loga iekš programmatūrā, pārrakstot jaunā logā esošo _void setup_ un _void loop_ funkcijas
+**2.solis** - ar Arduino datorprogrammu iekopēt kodu jaunā logā no apakša esoša loga iekš programmatūrā, pārrakstot jaunā logā esošo _void setup_ un _void loop_ funkcijas
 
 
 
@@ -107,63 +107,63 @@ parametri arduino MK
 
 *1.20.att. Arduino datorprogrammas iestatījumi*
 
-**15.solis** - Arduino datorprogrammā pie "rīkiem", jeb angliski "tools" veicam sekojošus iestatījumus (1.20.att.)
+**3.solis** - Arduino datorprogrammā pie "rīkiem", jeb angliski "tools" veicam sekojošus iestatījumus (1.20.att.)
 
 <img src="https://github.com/user-attachments/assets/0c5cc540-81ec-474e-b360-399d5d2a7737" />
 
 *1.21.att. Ielādēt kodu mikrokontrollerī*
 
-**16.solis** - Arduino datorprogrammā spiežam ielādēt kodu - kreisajā augšējā stūrī (1.21.att.) un turam pogu uz Arduino MK (1.11.att.), kolīdz Arduino datorprogrammā apakšējā labajā stūrī koda ielādes process sasniegs aptuveni 90% (1.22.att. 1.punkts) - atlaižam Arduino MK pogu
+**4.solis** - Arduino datorprogrammā spiežam ielādēt kodu - kreisajā augšējā stūrī (1.21.att.) un turam pogu uz Arduino MK (1.11.att.), kolīdz Arduino datorprogrammā apakšējā labajā stūrī koda ielādes process sasniegs aptuveni 90% (1.22.att. 1.punkts) - atlaižam Arduino MK pogu
 
 <img src="https://github.com/user-attachments/assets/18c56cc4-7c5d-40cd-b240-3b5c072d532d" />
 
 *1.22.att. Seriālā monitora atvēršana*
 
-**17.solis** - Arduino datorprogrammā spiežam atvērt seriālo monitoru (1.22.att. 2.punkts)
+**5.solis** - Arduino datorprogrammā spiežam atvērt seriālo monitoru (1.22.att. 2.punkts)
 
 <img src="https://github.com/user-attachments/assets/98b9f745-7f2a-4d7e-9fb1-f7cab13b5194" />
 
 *1.23.att. Seriālā monitora iestatījumi*
 
-**18.solis** - Veicam seriālā monitora iestatījumus atbilstoši 1.23.att. 1.punktam
+**6.solis** - Veicam seriālā monitora iestatījumus atbilstoši 1.23.att. 1.punktam
 
-**19.solis** - Seriālā monitora augšā rakstam "C,0" un spiežam "Enter" 1.23.att. 2.punkts - tas apturēs sensora mērījumus
+**7.solis** - Seriālā monitora augšā rakstam "C,0" un spiežam "Enter" 1.23.att. 2.punkts - tas apturēs sensora mērījumus
 
 <img src="https://github.com/user-attachments/assets/af74f5cb-e2ce-4f08-9c43-bedb20d51346" />
 
 *1.24.att. Sensora iestatījumi*
 
-**20.solis** - Seriālā monitora augšā rakstam "K,0.1" un spiežam "Enter" 1.24.att. - tas iestatīs atbilstošo sensora probi
+**8.solis** - Seriālā monitora augšā rakstam "K,0.1" un spiežam "Enter" 1.24.att. - tas iestatīs atbilstošo sensora probi
 
 <img src="https://github.com/user-attachments/assets/20be3e69-d58c-483a-b0a7-438cb6ad0c06" />
 
 *1.25.att. Sensora iestatījumi*
 
-**21.solis** - Seriālā monitora augšā rakstam "O,TDS,0" un spiežam "Enter" 1.25.att. - tas apturēs vienu no liekajiem mērījumiem
+**9.solis** - Seriālā monitora augšā rakstam "O,TDS,0" un spiežam "Enter" 1.25.att. - tas apturēs vienu no liekajiem mērījumiem
 
 <img src="https://github.com/user-attachments/assets/e89fd0ff-e80d-4427-9404-268f7b0f8a66" />
 
 *1.26.att. Sensora iestatījumi*
 
-**22.solis** - Seriālā monitora augšā rakstam "O,S,0" un spiežam "Enter" 1.26.att. - tas apturēs vienu no liekajiem mērījumiem
+**10.solis** - Seriālā monitora augšā rakstam "O,S,0" un spiežam "Enter" 1.26.att. - tas apturēs vienu no liekajiem mērījumiem
 
 <img src="https://github.com/user-attachments/assets/927bf63d-eb36-4948-ab32-854ee1be550c" />
 
 *1.27.att. Sensora iestatījumi*
 
-**23.solis** - Seriālā monitora augšā rakstam "O,SG,0" un spiežam "Enter" 1.27.att. - tas apturēs vienu no liekajiem mērījumiem
+**11.solis** - Seriālā monitora augšā rakstam "O,SG,0" un spiežam "Enter" 1.27.att. - tas apturēs vienu no liekajiem mērījumiem
 
 <img src="https://github.com/user-attachments/assets/43f348ea-4772-4ac3-96cc-e38e274ccbac" />
 
 *1.28.att. Sensora iestatījumi*
 
-**24.solis** - Seriālā monitora augšā rakstam "C,1" un spiežam "Enter" 1.28.att. - tas atsāks sensora mērījumus ik pēc 1 sekundes
+**12.solis** - Seriālā monitora augšā rakstam "C,1" un spiežam "Enter" 1.28.att. - tas atsāks sensora mērījumus ik pēc 1 sekundes
 
 <img src="https://github.com/user-attachments/assets/8e814e20-30a0-45a6-9095-2ff2906c1c23" />
 
 *1.29.att. Komplekta kalibrācijas šķīdumi*
 
-**25.solis** - Sagatavojam kalibrācijas šķīdumus, kas ir nākuši komplektā ar sensoru
+**13.solis** - Sagatavojam kalibrācijas šķīdumus, kas ir nākuši komplektā ar sensoru
 
 <img src="https://github.com/user-attachments/assets/6db63b7a-300b-4ba9-ae74-e58202f56916" />
 
@@ -173,7 +173,7 @@ parametri arduino MK
 
 *1.31.att. Sensora sausā kalibrēšana*
 
-**26.solis** - Sensora probi pagaidām nekur nemērcam, bet atstājam uz galda (kā 1.30.att.), un seriālajā monitorā rakstam "Cal,dry" un spiežam "Enter" (1.31.att.)
+**14.solis** - Sensora probi pagaidām nekur nemērcam, bet atstājam uz galda (kā 1.30.att.), un seriālajā monitorā rakstam "Cal,dry" un spiežam "Enter" (1.31.att.)
 
 <img src="https://github.com/user-attachments/assets/a6ad75db-5adf-4ddb-919f-7804df36fa07" />
 
@@ -183,7 +183,7 @@ parametri arduino MK
 
 *1.33.att. Sensora kalibrēšana*
 
-**27.solis** - Kolīdz sensors ir nokalibrēts pie sausa režīma, iemērcam sensoru 84 µS šķīdumā (1.32.att.), uzgaidām kādas 20-30 sekundes līdz mērījumi nostabilizējas, un tad seriālajā monitorā rakstam "Cal,low,84" un spiežam "Enter" (1.33.att.)
+**15.solis** - Kolīdz sensors ir nokalibrēts pie sausa režīma, iemērcam sensoru 84 µS šķīdumā (1.32.att.), uzgaidām kādas 20-30 sekundes līdz mērījumi nostabilizējas, un tad seriālajā monitorā rakstam "Cal,low,84" un spiežam "Enter" (1.33.att.)
 
 <img src="https://github.com/user-attachments/assets/59dda6bd-0476-41ae-bf66-871bd04ea2aa" />
 
@@ -193,32 +193,32 @@ parametri arduino MK
 
 *1.35.att. Sensora kalibrēšana*
 
-**28.solis** - Kolīdz sensors ir nokalibrēts pie 84 µS šķīduma, sensoru izņemam no šķīduma, noskalojam ar parastu ūdeni un noslaukam. Pēc tam iemērcam sensoru 1413 µS šķīdumā (1.34.att.), pagaidām 20-30 sekundes līdz mērījumi nostabilizējas, un tad seriālajā monitorā rakstam "Cal,high,1413" un spiežam "Enter" (1.35.att.)
+**16.solis** - Kolīdz sensors ir nokalibrēts pie 84 µS šķīduma, sensoru izņemam no šķīduma, noskalojam ar parastu ūdeni un noslaukam. Pēc tam iemērcam sensoru 1413 µS šķīdumā (1.34.att.), pagaidām 20-30 sekundes līdz mērījumi nostabilizējas, un tad seriālajā monitorā rakstam "Cal,high,1413" un spiežam "Enter" (1.35.att.)
 
 <img src="https://github.com/user-attachments/assets/f5ea6d66-fb53-46c6-a913-dbf2d3b85982" />
 
 *1.36.att. Sensora iestatījumi*
 
-**29.solis** - Kolīdz sensors ir nokalibrēts pie 1413 µS šķīduma, sensoru izņemam no šķīduma, noskalojam ar parastu ūdeni un noslaukam. Pēc tam apturam sensora mērījumus - seriālajā monitorā rakstam "C,0" un spiežam "Enter" (1.36.att.)
+**17.solis** - Kolīdz sensors ir nokalibrēts pie 1413 µS šķīduma, sensoru izņemam no šķīduma, noskalojam ar parastu ūdeni un noslaukam. Pēc tam apturam sensora mērījumus - seriālajā monitorā rakstam "C,0" un spiežam "Enter" (1.36.att.)
 
 <img src="https://github.com/user-attachments/assets/504b9758-6962-4f66-8a04-e535e7b66fca" />
 
 *1.37.att. Sensora iestatījumi*
 
-**30.solis** - Pēdējais sensora iestatījums - seriālajā monitorā rakstam "*OK,0" un spiežam "Enter" (1.37.att.), tas atspējos sensora atbildes ziņas
+**18.solis** - Pēdējais sensora iestatījums - seriālajā monitorā rakstam "*OK,0" un spiežam "Enter" (1.37.att.), tas atspējos sensora atbildes ziņas
 
-**30.5 solis** Ja ši ir atkārtota Sensora kalibrēšana, droši instalēt iepriekš uzstādīto kodu MK. Ja nē - tad sekot instrukcijai zemāk.
+**19.5 solis** Ja ši ir atkārtota Sensora kalibrēšana, droši instalēt iepriekš uzstādīto kodu MK. Ja nē - tad sekot instrukcijai zemāk.
 
 <img src="https://github.com/user-attachments/assets/b8838954-5fdc-4726-809c-3728d80d0117" />
 
 *1.38.att. Universālā koda iestatījumi*
 
 
-**31.solis** - Kolīdz sensors ir nokalibrēts un iestatījumi iestatīti, atveram universālo kodu un koda 22. un 23. rindiņās mainām tā, lai tās atbilstu 1.38.attēlam. "groupID[]" mainīgais uzdot sensora veidu, tāpēc aiz vienādības zīmes rakstām "$EC", bet "sensID[]" mainīgais uzdot sensora kārtas skaitli, tāpēc aiz vienādības zīmes rakstām "0", jo tas ir mūsu pirmais sensors. Ja Jūs siltumnīcā veidosiet vairākus šādus sensorus, tad katram "sensID[]" ir jāuzdod sava vērtība - savs kārtais skaitlis, lai tie savstarpēji nesakristu.
+**20.solis** - Kolīdz sensors ir nokalibrēts un iestatījumi iestatīti, atveram universālo kodu un koda 22. un 23. rindiņās mainām tā, lai tās atbilstu 1.38.attēlam. "groupID[]" mainīgais uzdot sensora veidu, tāpēc aiz vienādības zīmes rakstām "$EC", bet "sensID[]" mainīgais uzdot sensora kārtas skaitli, tāpēc aiz vienādības zīmes rakstām "0", jo tas ir mūsu pirmais sensors. Ja Jūs siltumnīcā veidosiet vairākus šādus sensorus, tad katram "sensID[]" ir jāuzdod sava vērtība - savs kārtais skaitlis, lai tie savstarpēji nesakristu.
 
-**32.solis OBLIGATI** - Veicam universālā koda ielādi tā pat, kā to darījām ar kalibrācijas kodu (15.-16. soļi).
+**21.solis OBLIGATI** - Veicam universālā koda ielādi tā pat, kā to darījām ar kalibrācijas kodu (15.-16. soļi).
 
-**33.solis** - Kolīdz kods ir veiksmīgi ielādēts, atvienojam Arduino MK no programmatora
+**22.solis** - Kolīdz kods ir veiksmīgi ielādēts, atvienojam Arduino MK no programmatora
 
 
 

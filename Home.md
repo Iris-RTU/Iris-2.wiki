@@ -1,5 +1,5 @@
 # Par projektu
-[Par projektu](Par-projektu)
+Informācija par projektu pieejama šajā lapā: [Par projektu](Par-projektu)
 
 # Noklusējuma paroles un saites
 

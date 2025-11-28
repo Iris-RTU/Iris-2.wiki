@@ -5,9 +5,11 @@ Informācija par projektu pieejama šajā lapā: [Par projektu](Par-projektu)
 
 ## Sensoru moduļa pamatplates izstrāde
 
+## Sensoru izstrāde
 
+## Releju moduļa izstrāde
 
-
+## Sistēmas ekspluatācija
 
 ## Raspberry PI vadības centra pamācība
 [Īss apraksts par Raspberry PI vadības centru](Raspberry-PI-vadības-centra-apraksts)

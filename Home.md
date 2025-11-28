@@ -77,6 +77,8 @@ admin
 ### 7. SoilH sensora moduļa izstrāde
 [SoilH sensora moduļa izstrāde](SoilH-sensora-moduļa-izstrāde)
 
+### aSH sensora modula izstrade+testešana
+[analog SoilH izveide lietošana](analog-SoilH-izveide-lietošana)
 
 ## Iekārtu uzstādīšanas pamācības
 

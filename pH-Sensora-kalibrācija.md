@@ -7,7 +7,7 @@ _******Instruktāža paredz, ka ir veikta installācija uz datora, kas tika liet
 **0. solis** Uzlādēt batteriju
 Var nepietikt spriegums USB programmētājam, lai saprastu ka MK atbild. Turklāt Sensori nevar strādāt, ja batterija ir izādējusies.
 
-** 0.5 solis** Savienot USB programmētāju **Nepievienojot VCC pie Strāvas, NEVAR Būt 2 Strāvas avoti, NODEDZINĀS MK un/vai SENSORU** 
+**0.5 solis** Savienot USB programmētāju **Nepievienojot VCC pie Strāvas, NEVAR Būt 2 Strāvas avoti, NODEDZINĀS MK un/vai SENSORU** 
 
 <img src="https://github.com/user-attachments/assets/15576454-746b-4fec-a10d-05558d55a518" />
 

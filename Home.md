@@ -7,7 +7,7 @@
 | Node-RED | http://iris:1880/ | ```admin``` | ```administrator``` | atkarīgs, no tā, ko uzstādīja Node-RED instalēšanas procesā (TIKAI ADVANCĒTIEM LIETOTĀJIEM, ja uzstādīts caur image failu, šo soli izlaist) |
 | Grafana  | http://iris:3000/ | ```admin``` | ```admin```         | Pēc ielogošanās, sistēma prasīs uzstādīt paroli, kas nav `admin`                                                                            |
 
-# Raspberry PI vadības centra pilna pamācība
+# Raspberry PI vadības centra pamācība
 
 ## Gatava Raspberry image faila uzstādīšana:
 * [Image faila uzprogrammēšana uz SD kartes](Image-faila-uzprogrammēšana)
@@ -20,12 +20,16 @@
 ## Kā nolādēt csv failu ar datiem
 [Grafana pamācība](Grafana-pamācība)
 
-
 ## Advancētākas Raspberry PI pamācības
+> **Nav paredzēts Lietotājam** 
+> [Advancētākas Raspberry PI pamācības](Advancētākas-Raspberry-PI-pamācības)
+
+* [Image faila sagatavošana uzstādīšanai](Image-faila-sagatavošana)
 
 ### Manuālā programmatūras uzstādīšana:
 * [Programmatūras instalācija](Programmatūras-instalācija)
 * [Programmatūras konfigurācija](Programmatūras-konfigurācija)
+
 
 #### Node-RED apraksts:
 [Node-RED](Node-RED)

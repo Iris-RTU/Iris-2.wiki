@@ -5,7 +5,7 @@ Informācija par projektu pieejama šajā lapā: [Par projektu](Par-projektu)
 
 | Rīks     | saite             | username    | password            | piezīmes                                                                                                                                    |
 |----------|-------------------|-------------|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| Node-RED | http://iris:1880/ | ```admin``` | ```administrator``` | atkarīgs, no tā, ko uzstādīja Node-RED instalēšanas procesā (TIKAI ADVANCĒTIEM LIETOTĀJIEM, ja uzstādīts caur image failu, šo soli izlaist) |
+| Node-RED | http://iris:1880/ | ```admin``` | ```administrator``` | Atkarīgs, no tā, ko uzstādīja Node-RED instalēšanas procesā (TIKAI ADVANCĒTIEM LIETOTĀJIEM, ja uzstādīts caur image failu, šo soli izlaist) |
 | Grafana  | http://iris:3000/ | ```admin``` | ```admin```         | Pēc ielogošanās, sistēma prasīs uzstādīt paroli, kas nav `admin`                                                                            
 
 ## Raspberry PI vadības centra pamācība

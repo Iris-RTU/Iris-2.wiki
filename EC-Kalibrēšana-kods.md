@@ -101,6 +101,7 @@ void print_EC_data(void) {                            //this function will pars 
 //f_ec= atof(EC);                                     //uncomment this line to convert the char to a float
 }
 ```
+parametri arduino MK
 
 <img src="https://github.com/user-attachments/assets/5e5a966c-acb8-4b6d-b500-f0b9a77bc230" />
 

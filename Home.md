@@ -18,7 +18,7 @@ Informācija par projektu pieejama šajā lapā: [Par projektu](Par-projektu)
 ### Kā nolādēt csv failu ar datiem
 [Grafana pamācība](Grafana-pamācība)
 
-## Advancētākas Raspberry PI pamācības
+### Advancētākas Raspberry PI pamācības
 > **Nav paredzēts Lietotājam** 
 > [Advancētākas Raspberry PI pamācības](Advancētākas-Raspberry-PI-pamācības)
 

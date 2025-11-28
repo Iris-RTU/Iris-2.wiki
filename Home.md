@@ -17,7 +17,7 @@ Informācija par projektu pieejama šajā lapā: [Par projektu](Par-projektu)
 * [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)
 * [Īsa Node-RED pamācība](Node-RED-pamācība)
 
-### Kā nolādēt csv failu ar datiem
+#### Kā nolādēt csv failu ar datiem
 [Grafana pamācība](Grafana-pamācība)
 
 ### Advancētākas Raspberry PI pamācības

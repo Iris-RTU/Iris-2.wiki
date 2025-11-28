@@ -1,4 +1,5 @@
-# [Par projektu](Par-projektu)
+# Par projektu
+[Par projektu](Par-projektu)
 
 # Noklusējuma paroles un saites
 

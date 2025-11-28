@@ -1,7 +1,7 @@
 # Par projektu
 Informācija par projektu pieejama šajā lapā: [Par projektu](Par-projektu)
 
-### Noklusējuma paroles un saites
+## Noklusējuma paroles un saites
 
 | Rīks     | saite             | username    | password            | piezīmes                                                                                                                                    |
 |----------|-------------------|-------------|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------|

@@ -6,6 +6,14 @@ Projekta programmatūra balstās uz atvērtā koda risinājumiem:
 * **Grafana:** Datu vizualizācijai un paneļu (dashboards) izveidei.
 
 ## Node-RED
+### Noklusējuma paroles un saites
+
+| Rīks     | saite             | username    | password            | piezīmes                                                                                                                                    |
+|----------|-------------------|-------------|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| Node-RED | http://iris:1880/ | ```admin``` | ```administrator``` | Atkarīgs, no tā, ko uzstādīja Node-RED instalēšanas procesā (TIKAI ADVANCĒTIEM LIETOTĀJIEM, ja uzstādīts caur image failu, šo soli izlaist) |
+| Grafana  | http://iris:3000/ | ```admin``` | ```admin```         | Pēc ielogošanās, sistēma prasīs uzstādīt paroli, kas nav `admin`                                                                            
+
+
 ### Node-RED datu ievākšanas modulis var apstrādāt šādus datus:
 *   **$TH:** Temperatūra, gaisa mitrums, barošanas spriegums
 *   **$THCO2:** Temperatūra, gaisa mitrums, CO2 līmenis, barošanas spriegums

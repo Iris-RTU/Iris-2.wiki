@@ -16,6 +16,7 @@ Projekta programmatūra balstās uz atvērtā koda risinājumiem:
 
 ### Node-RED dashboard
 <img src="https://github.com/user-attachments/assets/03ffa327-7eae-4288-8824-4da594cbfbdb" />
+
 *   **SENSOR STATUS:**
     Sistēmas "veselības" pārbaude. Šeit vienuviet redzams saraksts ar visiem sensoriem – kad tie pēdējo reizi devuši ziņu un kāds ir to baterijas līmenis. Ja kāds sensors ir "nomiris" vai rāda muļķības, šeit to var redzēt un izdzēst no saraksta.
 

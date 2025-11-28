@@ -10,12 +10,12 @@ Informācija par projektu pieejama šajā lapā: [Par projektu](Par-projektu)
 
 # Raspberry PI vadības centra pamācība
 
-## Gatava Raspberry image faila uzstādīšana:
+### Gatava Raspberry image faila uzstādīšana:
 * [Image faila uzprogrammēšana uz SD kartes](Image-faila-uzprogrammēšana)
 * [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)
 * [Īsa Node-RED pamācība](Node-RED-pamācība)
 
-## Kā nolādēt csv failu ar datiem
+### Kā nolādēt csv failu ar datiem
 [Grafana pamācība](Grafana-pamācība)
 
 ## Advancētākas Raspberry PI pamācības

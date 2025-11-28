@@ -1,6 +1,13 @@
 # Par projektu
 Informācija par projektu pieejama šajā lapā: [Par projektu](Par-projektu)
 
+## IRIS-2 monitoringa un vadības centra moduļa izstrāde
+
+## Sensoru moduļa pamatplates izstrāde
+
+
+
+
 ## Noklusējuma paroles un saites
 
 | Rīks     | saite             | username    | password            | piezīmes                                                                                                                                    |

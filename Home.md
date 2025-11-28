@@ -1,15 +1,15 @@
-# Par projektu
-Informācija par projektu pieejama šajā lapā: [Par projektu](Par-projektu)
+# [1. Par projektu](Par-projektu)
 
-## IRIS-2 monitoringa un vadības centra moduļa izstrāde
 
-## Sensoru moduļa pamatplates izstrāde
+## [2. IRIS-2 monitoringa un vadības centra moduļa izstrāde](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde)
 
-## Sensoru izstrāde
+## [3. Sensoru moduļa pamatplates izstrāde](Sensoru-moduļa-pamatplates-izstrāde)
 
-## Releju moduļa izstrāde
+## [4. Sensoru izstrāde](Sensoru-izstrāde)
 
-## Sistēmas ekspluatācija
+## [5. Releju moduļa izstrāde](Releju-moduļa-izstrāde)
+
+## [6. Sistēmas ekspluatācija](Sistēmasiekspluatācija)
 
 ## Raspberry PI vadības centra pamācība
 [Īss apraksts par Raspberry PI vadības centru](Raspberry-PI-vadības-centra-apraksts)

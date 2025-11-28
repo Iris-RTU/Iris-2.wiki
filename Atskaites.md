@@ -10,25 +10,27 @@ IRIS-2 projekta otrā darba posma veicamās aktivitātes tika saistītas ar seko
 7) SoilH (augsnes mitruma) sensora moduļa programmas koda, elektriskās shēmas un patstāvīgas izstrādes apmācības instrukcijas izstrāde;
 8) Datorredzes (CV) sensora neironu tīkla apmācību materiālu ievākšana.
 
-### 1. Sensoru moduļu testēšana
+## 1. Sensoru moduļu testēšana
 [Sensoru moduļu testēšana mežvidu siltumnīcā](Sensoru-moduļu-testēšana-mežvidu-siltumnīcā)
 
-### 2. Centrālā vadības mezgla izstrāde
+## 2. Centrālā vadības mezgla izstrāde
 [Centrālā vadības mezgla izstrāde](Centrālā-vadības-mezgla-izstrāde)
 
-### 3. Sensora moduļa izveide
+## 3. Sensora moduļa izveide
 [Sensora moduļa izveide](Sensora-moduļa-izveide)
 
-### 4. Releju moduļa izveide
+## 4. Releju moduļa izveide
 [Releju moduļa izveide](Releju-moduļa-izveide)
 
-### 5. EC sensora moduļa izstrāde
+## 5. EC sensora moduļa izstrāde
 [EC sensora moduļa izstrāde](EC-sensora-moduļa-izstrāde)
 #### Kalibrācija EC sensora
-### 6. pH sensora moduļa izstrāde
+
+## 6. pH sensora moduļa izstrāde
 [pH sensora moduļa izstrāde](pH-sensora-moduļa-izstrāde)
 #### Kalibrācija pH sensora
-### 7. SoilH sensora moduļa izstrāde
+
+## 7. SoilH sensora moduļa izstrāde
 [SoilH sensora moduļa izstrāde](SoilH-sensora-moduļa-izstrāde)
 
 ### 7.5 aSH sensora modula izstrade+testešana

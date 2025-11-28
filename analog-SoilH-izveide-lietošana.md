@@ -30,10 +30,11 @@ sensors ar NE555 mitrs 0.563*Vin – 0.99
 Maksimālais spriegums: 3.04V
 Minimālais spriegums: 0.63V
 
-Secinājumi: Lai pilnīgi izmērītu sensoru izejas spriegumu, ja mikrokontrolera ADC reference Vin (arduino tas ir DEFAULT), tad ir labāk izmantot TL555 aprīkoto sensoru. Tas sniedz plašāku diapozonu, jo tas sniedz (35% no ADC, kas sniedz rezolūciju 0.3% uz iedaļu.)
+Tāpat salīdzinot ar sensora ieejas spriegumu  vērtības nobīdes ir minimālas. 3% uz voltu (31 ADC vērtības uz voltu). Tas nozīmē to ka, ja nav nepieciešams uzzināt zemes mitrumu tik precīzi ka gramus var aprēķināt, var pieņemt, ka, salīdzinot ar ieejas spriegumu, mitruma vērtības, kas ir starp 85% un 45~50% no Vin var tieši konvertēt uz 100% un 0% zemes mitrumu.
 
 <img width="894" height="503" alt="image" src="https://github.com/user-attachments/assets/7293ad70-fc82-41bd-9627-3c63a3d1d6d0" />
 
+Secinājumi: Lai pilnīgi izmērītu sensoru izejas spriegumu, ja mikrokontrolera ADC reference Vin (arduino tas ir DEFAULT), tad ir labāk izmantot TL555 aprīkoto sensoru. Tas sniedz plašāku diapozonu, jo tas sniedz (35% no ADC, kas sniedz rezolūciju 0.3% uz iedaļu.)
 
 # arduino koda fragments
 	if (strcmp(groupID, "$aSH") == 0) {
@@ -72,3 +73,4 @@ Secinājumi: Lai pilnīgi izmērītu sensoru izejas spriegumu, ja mikrokontroler
 	dataReady = true;
 
 	} 
+

@@ -24,22 +24,6 @@
 > **Nav paredzēts Lietotājam** 
 > [Advancētākas Raspberry PI pamācības](Advancētākas-Raspberry-PI-pamācības)
 
-* [Image faila sagatavošana uzstādīšanai](Image-faila-sagatavošana)
-
-### Manuālā programmatūras uzstādīšana:
-* [Programmatūras instalācija](Programmatūras-instalācija)
-* [Programmatūras konfigurācija](Programmatūras-konfigurācija)
-
-
-#### Node-RED apraksts:
-[Node-RED](Node-RED)
-
-#### Grafana apraksts:
-[Grafana](Grafana)
-
-#### InfluxDB apraksts:
-[InfluxDB](InfluxDB)
-
 
 ## Atskaites
 

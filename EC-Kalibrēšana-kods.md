@@ -1,3 +1,5 @@
+```
+
 //This code was written to be easy to understand.
 //Modify this code as you see fit.
 //This code will output data to the Arduino serial monitor.
@@ -91,3 +93,4 @@ void print_EC_data(void) {                            //this function will pars 
   
 //f_ec= atof(EC);                                     //uncomment this line to convert the char to a float
 }
+```

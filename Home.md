@@ -9,6 +9,7 @@ Informācija par projektu pieejama šajā lapā: [Par projektu](Par-projektu)
 | Grafana  | http://iris:3000/ | ```admin``` | ```admin```         | Pēc ielogošanās, sistēma prasīs uzstādīt paroli, kas nav `admin`                                                                            
 
 ## Raspberry PI vadības centra pamācība
+[Īss apraksts par Raspberry PI vadības centru](Raspberry-PI-vadības-centra-apraksts)
 
 ### Gatava Raspberry image faila uzstādīšana:
 * [Image faila uzprogrammēšana uz SD kartes](Image-faila-uzprogrammēšana)

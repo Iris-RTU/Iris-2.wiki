@@ -26,6 +26,7 @@
 ## Atskaites
 [Atskaites](Atskaites)
 
+
 ## Iekārtu uzstādīšanas pamācības
 
 ### TODO

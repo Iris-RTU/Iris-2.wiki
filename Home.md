@@ -70,10 +70,10 @@ admin
 
 ### 5. EC sensora moduļa izstrāde
 [EC sensora moduļa izstrāde](EC-sensora-moduļa-izstrāde)
-
+#### Kalibrācija EC sensora
 ### 6. pH sensora moduļa izstrāde
 [pH sensora moduļa izstrāde](pH-sensora-moduļa-izstrāde)
-
+#### Kalibrācija pH sensora
 ### 7. SoilH sensora moduļa izstrāde
 [SoilH sensora moduļa izstrāde](SoilH-sensora-moduļa-izstrāde)
 

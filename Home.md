@@ -76,7 +76,7 @@ Datu plūsmas organizācijai IRIS-2 sistēmā tiek izmantoti elementi un
 programmnodrošinājums, kas redzami zemāk piedāvātajā datu plūsmas
 diagrammā (att. 2.).
 
-<img width="3046" height="631" alt="2" src="https://github.com/user-attachments/assets/520e0717-30d5-459b-a741-21da2ffaf4d1" />
+<img width="3046" height="600" alt="2" src="https://github.com/user-attachments/assets/520e0717-30d5-459b-a741-21da2ffaf4d1" />
 
 **Att. 2. IRIS-2 datu plūsmas diagramma**
 
@@ -115,8 +115,7 @@ kur,
 mainot tikai sensoru elementus. Funkcionālā blokshēma attēlota zemāk
 (att. 3.).
 
-![](media/image3.emf){width="5.583862642169729in"
-height="2.415094050743657in"}
+<img width="2148" height="334" alt="3" src="https://github.com/user-attachments/assets/09038704-d3c5-4b91-8e43-bcbc144c7390" />
 
 **Att. 3. IRIS-2 sistēmas *IoT* sensora funkcionālā blokshēma**
 
@@ -230,5 +229,5 @@ vajadzības, un raksturojama ar lielu uzlabošanas potenciālu pateicoties
 *open-source* un *DIY - Do-It-Yourself* pieejai.
 
 
-<img width="2148" height="1034" alt="3" src="https://github.com/user-attachments/assets/09038704-d3c5-4b91-8e43-bcbc144c7390" />
+
 <img width="2002" height="1027" alt="4" src="https://github.com/user-attachments/assets/e8974676-49fd-4a67-ae65-4c5688d9d9bf" />

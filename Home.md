@@ -49,7 +49,7 @@ no kuriem:
 -   trešais ir releju bloks, slodzes vadībai (sūkņi, ventilatori,
     sildītāji utml).
 
-<img width="3046" height="1925" alt="1" src="https://github.com/user-attachments/assets/973fe704-3497-4a89-9ffa-52244e92ec39" />
+<img width="3046" height="925" alt="1" src="https://github.com/user-attachments/assets/973fe704-3497-4a89-9ffa-52244e92ec39" />
 
 **Att. 1. IRIS-2 funkcionālā blokshēma**
 

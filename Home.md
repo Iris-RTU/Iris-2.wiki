@@ -76,7 +76,7 @@ Datu plūsmas organizācijai IRIS-2 sistēmā tiek izmantoti elementi un
 programmnodrošinājums, kas redzami zemāk piedāvātajā datu plūsmas
 diagrammā (att. 2.).
 
-<img width="3046" height="550" alt="2" src="https://github.com/user-attachments/assets/520e0717-30d5-459b-a741-21da2ffaf4d1" />
+<img width="3046" height="530" alt="2" src="https://github.com/user-attachments/assets/520e0717-30d5-459b-a741-21da2ffaf4d1" />
 
 **Att. 2. IRIS-2 datu plūsmas diagramma**
 
@@ -145,7 +145,7 @@ kur,
 Slodzes vadībai attiecīgi tiek izmantots releju modulis, kas tiek
 veidots pēc sekojošas funkcionālās blokshēmas (att. 4.).
 
-<img width="2002" height="500" alt="4" src="https://github.com/user-attachments/assets/a2f3ea47-49ff-45dd-bcc9-0ea4a65f5901" />
+<img width="2002" height="480" alt="4" src="https://github.com/user-attachments/assets/a2f3ea47-49ff-45dd-bcc9-0ea4a65f5901" />
 
 **Att. 4. IRIS-2 sistēmas slodzes vadības releju moduļa funkcionālā
 blokshēma**

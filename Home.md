@@ -49,8 +49,7 @@ no kuriem:
 -   trešais ir releju bloks, slodzes vadībai (sūkņi, ventilatori,
     sildītāji utml).
 
-![](media/image1.emf){width="7.367925415573054in"
-height="4.640610236220472in"}
+<img width="3046" height="1925" alt="1" src="https://github.com/user-attachments/assets/973fe704-3497-4a89-9ffa-52244e92ec39" />
 
 **Att. 1. IRIS-2 funkcionālā blokshēma**
 
@@ -229,3 +228,7 @@ Izstrādājamā pieeja ir izmantojama gan lielu saimniecību, gan mazu
 siltumnīcu saimniecību gadījumos, un nosedz visas nozares dalībnieku
 vajadzības, un raksturojama ar lielu uzlabošanas potenciālu pateicoties
 *open-source* un *DIY - Do-It-Yourself* pieejai.
+
+<img width="3046" height="1731" alt="2" src="https://github.com/user-attachments/assets/520e0717-30d5-459b-a741-21da2ffaf4d1" />
+<img width="2148" height="1034" alt="3" src="https://github.com/user-attachments/assets/09038704-d3c5-4b91-8e43-bcbc144c7390" />
+<img width="2002" height="1027" alt="4" src="https://github.com/user-attachments/assets/e8974676-49fd-4a67-ae65-4c5688d9d9bf" />

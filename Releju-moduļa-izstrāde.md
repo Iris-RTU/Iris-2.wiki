@@ -240,44 +240,6 @@ Izvēloties **sensor-based** darba režīmu **main** logā, parādās atsevišķ
 
 
 
+**Informācija ekspertiem**
 
-**5.1 Relay Moduļa apraksts**
-
-IRIS-2 sistēma ir paredzēta ne tikai siltumnīcu parametru monitoringam, bet arī dažādu izpildmehānismu (sūkņi, ventilatori, sildītāji utml.) vadībai. Šim nolūkam tiek piedāvāts izmantot atsevišķu releju moduli, ar kura palīdzību varētu tikt vadīta (ieslēgta un izslēgta) augstāk minētie izpildmehānismi, saņemot attiecīgos vadības signālus no centrālā vadības bloka. Signāli var tikt pārsūtīti vai nu pa bezvadu radio sakaru kanālu, vai nu pa badiem (UART interfeisu (tādā gadījumā releju blokam un centrālajam vadības blokam ir jāatrodas tiešā tuvumā, piemēram vienā elektriskās sadales skapī), ja nepieciešama lielāka uzticamība tam, ka vadības signāli tiek tiešām pārsūtīti.
-
-Lai atvieglotu un paātrinātu gala lietotājam šāda moduļa izstrādes procesu, tiek piedāvāts izmantot vienu no gataviem tehniskiem risinājumiem, uzstādot uz to mikrokontrollera platformu ar specifiski IRIS-2 sistēmai izstrādāto vadības algoritma kodu.
-
-Veidojot releju vadības moduli, pirmām kārtām nepieciešams iegādāties un sagatavot uzstādīšanai visas nepieciešamās elektriskās un mehāniskās releju moduļa komponentes. Šo komponenšu saraksts ir redzams zemāk redzamā tabulā.
-
-**5.2 BOM un tehniskās prasības**
-
-<img src="https://github.com/user-attachments/assets/479445ab-4602-41a4-9e4b-f644684df14b" />
-
-*Att. 5.2.1. Nokomplektēts releju modulis*
-
-**Tabula**
-
-**Komponenšu saraksts**
-
-| Komponente | Modelis/nomināls | Skaits |
-| :--- | :--- | :--- |
-| Releju modulis | 8-kanālu releju modulis DN22D08 ar stiprinājumu uz DIN sliedi | 1 |
-| Kontrolleris | ATmega328 (Arduino Nano platforma) | 1 |
-| Radio modulis | HC-12 SI4438/4463 433MHz | 1 |
-| Barošanas bloks | AC/DC barošanas bloks 12V 1.25A ar stiprinājumu uz DIN sliedi | 1 |
-| Vadi | Barošanas vadi (piemēram 1-1.5mm^2) | 1 |
-
-Galvenais Releju elements ir ...pats relejs. Astoņu kanālu relejs ar iespēju uzmontēt to uz DIN sliedēm, jebšu elektrisko slēdžu kastē.
-
-Kontrolleris ir parasts Arduino nano ar usb-c (30pin kopumā), Atmega328pb (kautvai visi nano ar vienādu izeju novietojumu strādātu). Atšķiras no sensoru blokā izvēlēto, jo releju bloks atbalsta tikai šādu izmēru.
-
-Radio modulis HC-12. Parasts un lēts Radio modulis priekš bezvadu UART kommunikācijas. Saziņa notiek 433Mhz frekvenču zonā (bet no praktiskā viedokļa, jo lielāks kanāla cipars, jo augstāka frekvence un tad jau sniedzas uz 470Mhz). izmanto vairākas radio kodēšanas veidus (FSK paveidus).
-
-Barošanas bloks - tehniski var izmantot jebkādu 12V strāvas avotu (kas ir spējīgs sniegt 1A). Tika izvēlēts šāda tipa barošānas bloks, jo viegli pievienojams uz DIN sliedes turpat blakus relejam.
-
-
-1. 
-
-
-**moduļa izveidne**
-[Relay modulu izveidne](Releju-moduļa-izveide)
+Relay kontroles interfaiss ir viss veidots iekš javascript, man tas nepatīk

@@ -1,4 +1,4 @@
-# RELEJU MODUĻA IZSTRĀDE
+# RELEJU MODUĻA IZSTRĀDE - Šis ir lielākoties Andreja rakstītais, vienīgi jāpievieno mazliet detalizētāk.
 
 ## 1. Releju moduļa elektrisko un mehānisko komponenšu izvēles un iegādes komentāri
 

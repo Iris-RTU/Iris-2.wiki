@@ -1,5 +1,6 @@
 # Vadu izveide
         1. Nogriezt 3 maza izmēra vadus 1 metra garumā, lai izmantotu sensora kabelim (ieteicams dzeltens/oranžs, melns, sarkans, lai sakristu ar sensora izejām).
+
         2. Pārgriezt sensoram esošo kabeli uz pusēm, notīrīt izolāciju no abiem vadiem un salodēt krāsu sakrītošos vadus.
     2. Ja vēlas sensoru atstāt bez modifikācijām (strādās līdz 3.3V), tad var turpināt uz programmas ielādi mikrokontrolerī, bet ja nepieciešams darbības spriegums līdz 3.0V tad būs nepieciešams modificēt sensoru, noņemot sprieguma regulatoru.
         1. Noņemt sprieguma regulētāju – Var izmantot karsto gaisa staciju vai lodāmuru, precizitāte nav svarīga. 

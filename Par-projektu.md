@@ -226,8 +226,3 @@ siltumnīcu saimniecību gadījumos, un nosedz visas nozares dalībnieku
 vajadzības, un raksturojama ar lielu uzlabošanas potenciālu pateicoties
 *open-source* un *DIY - Do-It-Yourself* pieejai.
 
-<img width="3046" height="1925" alt="1" src="https://github.com/user-attachments/assets/64435032-1985-454a-bb67-d09f1df71931" />
-<img width="3046" height="1731" alt="2" src="https://github.com/user-attachments/assets/ca7c95dc-b7b5-454c-8bb5-85efa90a4a4b" />
-<img width="2148" height="1162" alt="3" src="https://github.com/user-attachments/assets/3acfb17a-cc06-4121-a368-d6ca623f9504" />
-<img width="2002" height="1027" alt="4" src="https://github.com/user-attachments/assets/f01f3384-0e67-4eb2-a10f-1ab35b109d7b" />
-

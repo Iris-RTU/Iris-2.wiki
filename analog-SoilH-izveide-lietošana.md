@@ -1,15 +1,20 @@
 # Vadu izveide
-        1. Nogriezt 3 maza izmēra vadus 1 metra garumā, lai izmantotu sensora kabelim (ieteicams dzeltens/oranžs, melns, sarkans, lai sakristu ar sensora izejām).
+1. Nogriezt 3 maza izmēra vadus 1 metra garumā, lai izmantotu sensora kabelim (ieteicams dzeltens/oranžs, melns, sarkans, lai sakristu ar sensora izejām).
 
-        2. Pārgriezt sensoram esošo kabeli uz pusēm, notīrīt izolāciju no abiem vadiem un salodēt krāsu sakrītošos vadus.
-    2. Ja vēlas sensoru atstāt bez modifikācijām (strādās līdz 3.3V), tad var turpināt uz programmas ielādi mikrokontrolerī, bet ja nepieciešams darbības spriegums līdz 3.0V tad būs nepieciešams modificēt sensoru, noņemot sprieguma regulatoru.
-        1. Noņemt sprieguma regulētāju – Var izmantot karsto gaisa staciju vai lodāmuru, precizitāte nav svarīga. 
-        2. Salodēt “augšējo” un “labo” savienojumu. “kreiso” atstāt nemodificētu.
-        3. Pievienot sensoram kabeli un turpināt ielādēt programmatūru.
-    3. Programmatūras ielāde izmantojot ArduinoIDE
-        1. savienot mikrokontroleri ar datoru, ar kuru veiksiet ielādi un atvērt ArduinoIDE
-        2. izvēlēties “Arduino pro or pro mini” mikrokontrolera izvēlni
-        3. izvēlēties SensorID (40-49) un Sensor nosaukumu “asoilH” 
+<img width="464" height="347" alt="sensora vads" src= "https://github.com/user-attachments/assets/acf3056e-4cf5-4dce-9063-495cc94525fb" />
+
+2. Pārgriezt sensoram esošo kabeli uz pusēm, notīrīt izolāciju no abiem vadiem un salodēt krāsu sakrītošos vadus.
+
+<img width="347" height="464" alt="Analog sensor + MK" src="https://github.com/user-attachments/assets/4654354d-57e9-4023-a247-738a1ed01861"/>
+
+#2. Ja vēlas sensoru atstāt bez modifikācijām (strādās līdz 3.3V), tad var turpināt uz programmas ielādi mikrokontrolerī, bet ja nepieciešams darbības spriegums līdz 3.0V tad būs nepieciešams modificēt sensoru, noņemot sprieguma regulatoru.
+1. Noņemt sprieguma regulētāju – Var izmantot karsto gaisa staciju vai lodāmuru, precizitāte nav svarīga. 
+#2. Salodēt “augšējo” un “labo” savienojumu. “kreiso” atstāt nemodificētu.
+3. Pievienot sensoram kabeli un turpināt ielādēt programmatūru.
+#3. Programmatūras ielāde izmantojot ArduinoIDE
+1. savienot mikrokontroleri ar datoru, ar kuru veiksiet ielādi un atvērt ArduinoIDE
+2. izvēlēties “Arduino pro or pro mini” mikrokontrolera izvēlni
+3. izvēlēties SensorID (40-49) un Sensor nosaukumu “asoilH” 
 # Analogs SoilH izejas spriegums atkarība no ieejas sprieguma
 plaši pieejamie, lētie zemes mitruma sensori izmanto NE555 taimeri, kurš darbības spriegums ir līdz 2.7V, pie zemāka to izvades spriegums strauji krīt (nav iekļauts grafikā).
 
@@ -22,6 +27,10 @@ Mērījums tika veikts sensoriem esot gaisā un ūdenī. Ieejas spriegums no 4.2
 
 Novērojumi: Izejas spriegums ir lineāri atkarīgs no ieejas sprieguma, kur 
 sensors ar TL555 sauss: 0.9533*Vin-0.321
+
+
+
+
 sensors ar TL555 mitrs: 0.568*Vin-0.407
 maksimālais spriegums: 3.69V
 Minimālais spriegums 1.26V

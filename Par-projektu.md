@@ -1,118 +1,233 @@
-## 1 Pirmā posma darba uzdevumi
+**IRIS-2 PROJEKTA APRAKSTS**
 
-Projekta pirmā darba posma uzdevumi tika definēti pamatojoties uz iepriekš projekta pieteikuma izveides laikā izstrādāto IRIS II sistēmas funkcionālo blokshēmu (att. 1-1.).
+**Ievads:**
 
-<img alt="image" src="https://github.com/user-attachments/assets/37b21751-b6be-4cb8-847c-eab8dddcabc0" />
+Automatizācija un mehanizācija ir būtiska ikvienas nozīmīgas nozares
+progresa sastāvdaļa. Šajā projektā tiek izstrādāti automātiskās vadības
+un monitoringa open-source tipa risinājumi uzdevumiem, kas pašlaik tiek
+veikti manuāli, vai arī ar kompleksu industriālu sistēmu palīdzību, kas
+vairumā ir ražotas un aprobētas citiem klimatiskajiem un ekonomiskajiem
+apstākļiem. Darbaspēka trūkums un nepārtraukta izmaksu pieaugums
+lauksaimniecības nozarē ir kļuvuši par izteiktiem izaicinājumiem, kurus
+nevar ignorēt nākotnes attīstības un ilgtermiņa izdzīvošanas
+perspektīvā, gan Latvijā, gan visā Eiropā. Šie divi faktori kopā veido
+sarežģītu vidi, kurā lauksaimniecības uzņēmumiem ir jāizstrādā radošas
+un efektīvas stratēģijas, lai pielāgotos mainīgajiem tirgus apstākļiem
+un saglabātu konkurētspēju gan Latvijas, gan Eiropas mērogā.
 
-*Attēls 1 1. IRIS II sistēmas funkcionālā blokshēma.*
+**Projekta mērķis:**
+
+Projekta mērķis ir izstrādāt jaunu decentralizētu automatizētās vadības
+un IoT sensoru sistēmu *IRIS-2*, kura būtu neatkarīga no ārējiem vadības
+un monitoringa pakalpojumu sniedzējiem, ar lauksmainiecības nozarē
+inovatīvu brīvas pieejamības (*open-source*) un izdari-pats (*DIY -
+Do-It-Yourself*) pieeju. Tai skaitā projekta ietvaros izstrādāts
+datorredzes (CV - Computer Vision) sensora prototips un veikta tā
+mašīnapmācība kukaiņu-kaitekļu atpazīšanai, kā arī jauns augsnes mitruma
+sensors.
+
+Jaunāko sasniegumu izmantošana gan siltumnīcu vadības un monitoringa
+tehnoloģijās, gan skaitļošanas un datu apstrādes algoritmos, tai skaitā
+mākslīgā intelekta un datorredzes tehnoloģijās, ļaus nodrošināt pirmām
+kārtām Latvijas vietējiem ražotājiem konkurētspēju, videi draudzīgu un
+efektīvāku saimniekošanu.
+
+**IRIS-2 sistēmas uzbūve un funcijas:**
+
+Izstrādājamā sistēma *IRIS-2* satur trīs pamatelementu veidus (att. 1.),
+no kuriem:
+
+-   pirmais ir pats centrālā iekārta (vadības bloks), kas tiek būvēta uz
+    atvērta koda un brīvi pieejamo elektronisko komponenšu bāzes;
+
+-   otrais ir energoneatkarīga un mobila (neskaitot *CV* sensoru) *IoT*
+    sensoru monitoringa sistēma gaisa, laistīšanas šķīduma un augsnes
+    parametru mērīšanai, kā arī dažādu kaitēkļu vai slimību klātbūtnes
+    atpazīšanai un siltumnīcas mikroklimata un citu tehnisko un
+    bioloģisko parametru mērīšanai.
+
+-   trešais ir releju bloks, slodzes vadībai (sūkņi, ventilatori,
+    sildītāji utml).
+
+<img width="3046" height="550" alt="1" src="https://github.com/user-attachments/assets/973fe704-3497-4a89-9ffa-52244e92ec39" />
+
+**Att. 1. IRIS-2 funkcionālā blokshēma**
 
 kur,
-*   **CENTRĀLĀ IEKĀRTA** – ir uz vienplates datora bāzēta shēma, kura satur papildus radiomoduļus bezvadu sakariem ar sensoriem
-*   **SENSORI** – bezvadu sakaru IoT sensoru sistēma, ieskaitot jaunus datorredzes (CV) sensorus, augsnes RH sensorus u.c.
-*   **VADĪBA (RELEJU)** – slodzes vadības releju shēma.
-*   **VADĪBA DIGITĀLĀ** – speciālās vadības un datu nolasīšanas shēmas, izmantojot opcionālu MK ar brīvi konfigurējamu programmnodrošinājumu ar jebkuru nepieciešamo interfeisu salāgošanu (Dry Contact, Extra I/O, dažādi industriālo PLC interfeisi utt)
-*   **UI** – opcionāls lokālais lietotāja interfeiss, kas ir pieejams arī lietotājiem attālināti (ieskaitot lokāli uz jebkuriem datoriem, telefoniem utt.), pateicoties izmantotajam programmnodrošinājumam
 
-Balstoties uz minēto blokshēmu pirmo iekārtu prototipu izstrādei pirmajam darba posmam tika izvirzīti sekojoši uzdevumi:
-*   Centrālās iekārtas slēguma shēmas un programmas koda izstrāde;
-*   Sensoru iekārtu slēguma shēmas un programmas koda izstrāde:
-    *   Gaista temperatūras un mitruma sensors (TH);
-    *   Gaisa temperatūras, mitruma un CO2 sensors (THCO2);
-    *   Laistīšanas šķīduma PH sensors (PH);
-    *   Laistīšanas šķīduma elektrovadītspējas sensors (EV);
-    *   Kaitēkļu datorredzes sensora izstrāde (CV).
-*   Releju moduļa shēmas izvēle un programnodrošinājuma izstrāde siltumnīcas elektrisko elementu vadībai;
-*   Radiosakaru moduļu, elektriskās shēmas un datu pārsūtīšanas algoritma izstrāde;
-*   Sistēmas pirmo iekārtu prototipu testēšana laboratorijas apstākļos;
-*   Sistēmas pirmo iekārtu prototipu testēšana industriālās siltumnīcas apstākļos.
+-   *CENTRĀLĀ IEKĀRTA* -- ir uz vienplates datora bāzēta shēma, kura
+    satur papildus radiomoduļus bezvadu sakariem ar sensoriem
 
-Zemāk atskaitē seko apskatāmā projekta darba posmā realizēto darbu apraksts pie minēto elementu izstrādes.
+-   *SENSORI* -- bezvadu sakaru IoT sensoru sistēma, ieskaitot jaunus
+    datorredzes (CV) sensorus, augsnes RH sesnorus u.c.
 
----
+-   *VADĪBA (RELEJU)* -- slodzes vadības releju shēma.
 
-## 2 Centrālās iekārtas slēguma shēmas un programmas koda izstrāde
+-   *VADĪBA DIGITĀLĀ* -- speciālās vadības un datu nolasīšanas shēmas,
+    izmantojot opcionālu MK ar brīvi konfigurējamu programmnodrošinājumu
+    ar jebkuru nepieciešamo interfeisu salāgosānu (*Dry Contact, Extra
+    I/O, dažādi industriālo PLC interfeisi utt)*
 
-Atbilstoši minētajai IRIS II sistēmas funkcionālā blokshēmai, centrālā iekārta tiek veidota uz vienplates datora bāzes, kura lomu pilda iegādātie vienplates datori RPi-4 8Gb (turpmāk RPi).
+-   *UI* -- opcionāls lokālais lietotāja interfeiss, kas ir piejams arī
+    lietotājiem attālināti (ieskaitot lokāli uz jebkuriem datoriem,
+    telefoniem utt.), pateicoties izmantotajam programmnodrošinājumam
 
-**2.1. Tabula**
-**Izvēlētā vienplates datora RPi-4 tehniskie parametri**
+Datu plūsmas organizācijai IRIS-2 sistēmā tiek izmantoti elementi un
+programmnodrošinājums, kas redzami zemāk piedāvātajā datu plūsmas
+diagrammā (att. 2.).
 
-| Komponente | Specifikācija |
-| :--- | :--- |
-| Procesors | Broadcom BCM2711, Quad-Core Cortex-A72 (ARM v8) 64-bit SoC, 1.5GHz |
-| Operatīvā atmiņa | 8GB LPDDR4-3200 SDRAM |
-| GPU | VideoCore VI, atbalsta OpenGL ES 3.0 |
-| USB porti | 2 × USB 3.0, 2 × USB 2.0 |
-| Ethernet | Gigabit Ethernet |
-| Wi-Fi | 802.11ac (2.4GHz un 5GHz) |
-| Bluetooth | Bluetooth 5.0, BLE |
-| Displeja pieslēgumi | 2 x micro-HDMI (atbalsta līdz 4K@60Hz) |
-| Audio izvade | 3.5mm audio/video savienotājs, HDMI audio |
-| GPIO | 40-pin GPIO savienotājs |
-| Uzglabāšana | microSD karte (UHS-I atbalsts) |
-| Barošana | USB-C, 5V/3A |
-| Savienojamība | CSI (kamera), DSI (displejs) |
-| Izmēri | 85.6 mm × 56.5 mm |
-| Svars | ~46 g |
+<img width="3046" height="510" alt="2" src="https://github.com/user-attachments/assets/520e0717-30d5-459b-a741-21da2ffaf4d1" />
 
-RPi-4 ir laba izvēle siltumnīcas sensoru monitoringa sistēmai, pateicoties tā veiktspējai, energoefektivitātei un plašajam atbalstam dažādiem datu apstrādes un vizualizācijas rīkiem. To raksturo sekojošas priekšrocības:
+**Att. 2. IRIS-2 datu plūsmas diagramma**
 
-*   **Laba veiktspēja** - 8GB RAM un 4 kodolu Cortex-A72 procesors ļauj efektīvi darbināt nepieciešamo programmnodrošinājumu, tai skaitā InfluxDB, Node-RED un Grafana vienlaikus.
-*   **Zems enerģijas patēriņš** - patērē tikai aptuveni 3-7 W, kas ir būtiski ilgtspējīgai siltumnīcas sistēmai.
-*   **Pilnībā lokāla datu apstrāde** - var saglabāt un apstrādāt datus lokāli, samazinot atkarību no mākoņpakalpojumiem un nodrošinot lielāku datu drošību.
-*   **Plašs savienojamības klāsts** - atbalsta Wi-Fi, Ethernet un Bluetooth, ļaujot pieslēgt sensorus dažādos veidos.
-*   **InfluxDB datubāzes atbalsts** - šī datubāze ir optimizēta lielām datu plūsmām un nodrošina efektīvu glabāšanu un piekļuvi vēsturiskajiem datiem.
-*   **Node-RED programmatūras atbalsts** - grafiskā programmēšanas vide ļauj viegli veidot loģiku, piemēram, iedarbināt ventilatorus vai apūdeņošanas sistēmu atkarībā no sensora rādījumiem.
-*   **Grafana programmatūras atbalsts** - ļauj veidot interaktīvus grafikus, lai ērti sekotu temperatūras, mitruma un citu parametru izmaiņām laika gaitā.
-*   **Modularitāte un paplašināšanas iespējas** - iespēja pieslēgt dažādus paplašinājuma moduļus (radiomoduļus, sensorus, videokameras utt. pateicoties plašam pieejamā sakaru interfeisu klāstam) un integrēt to ar citiem viedās lauksaimniecības risinājumiem.
-*   **Uzticams 24/7 darbības režīmā** - var darboties kā serveris ilgstoši bez uzraudzības, ja nodrošināta stabila barošana un dzesēšana.
+kur,
 
----
+-   *VIENPLATES DATORA PROGRMMATŪRA* -- *RPi OS*, kas nodrošina visas
+    pārējās programmatūras darbību, aks tiek izmantota vienplates
+    datorā.
 
-Centrālās iekārtas RPi-4 vienplates datoram tika pieslēgts izvēlētais radiomodulis HC-12.
+-   *NODE RED* -- atvērtā pirmkoda vizuālās programmēšanas rīks, ļauj
+    lietotājiem izveidot straumes (*flows*) un savienot dažādus *IoT*
+    sensorus, ierīces un servisus vienā sistēmā, izmantojot *Node.js*
+    servera pusē, kā arī modernu tīmekļa pārlūka interfeisu.
 
-HC-12 ir zemas jaudas, garas distances bezvadu radiosakaru modulis, kas darbojas 433 MHz frekvencē. Tas ir piemērots siltumnīcas sensoru tīklam, jo nodrošina stabilu datu pārraidi lielos attālumos pat caur šķēršļiem, piemēram, stikla, koka un plastmasas konstrukcijām. Spēj raidīt signālu arī retu metāla konstrukciju apstākļos, kas reizēm ir raksturīgi mazām un biežāk industriālu siltumnīcu konstrukcijām.
+-   *GRAFANA* -- atvērtā koda datu analīzes un vizualizācijas rīks, kas
+    ļauj izveidot dinamiskus un interaktīvas paneļus, lai uzraudzītu
+    sistēmu darbību, analizētu datus, identificētu tendences un veiktu
+    prognozes.
 
-Radiomoduļa tehniskie parametri ir apkopoti zemāk redzamā tabulā.
+-   *InfluxDB, SQlite, MySQL* - atvērtā koda laika sērijas datu bāzes
+    sistēmas, kas ir izstrādāta, lai uzglabātu, apstrādātu un analizētu
+    laika sērijas datus.
 
-**2.2. Tabula**
-**HC-12 radiomoduļa tehniskie parametri**
+-   *SENSORI* -- bezvadu sakaru vadības mikrokontrolleru
+    programnodrošinājums.
 
-| Parametrs | Specifikācija |
-| :--- | :--- |
-| Darbības frekvence | 433.4-473.0 MHz (var pielāgot) |
-| Maksimālā jauda | 100 mW (20 dBm) |
-| Darbības spriegums | 3.2V-5.5V |
-| Maksimālā datu pārraides distance | Līdz 1.8 km atklātā laukā ar 5dBi antenu |
-| Datu pārraides ātrums (UART) | 1200-115200 bps |
-| Bezvadu pārraides ātrums | 500-250000 bps |
-| Modulācija | GFSK (Gaussian Frequency Shift Keying) |
-| Antenas savienojums | IPEX vai caur caurumu lodējamai antenai |
-| Savienojamība ar MCU | UART (RX/TX) |
-| Strāvas patēriņš | < 16 mA uztveršanas režīmā, < 100 mA pārraides režīmā (maks. jaudā) |
-| Gaidīšanas režīma patēriņš | < 22 µA (ja tiek izmantots zema enerģijas patēriņa režīms) |
-| Darba temperatūra | -40°C līdz +85°C |
-| Izmēri | 27.8 x 14.4 mm |
+-   *VADĪBA* -- vadības shēmas moduļa mikrokotrollera
+    programmnodrošinājums.
 
-Radiomoduļa izvēli stipri iespaido tas, ka šādam pašam radiomodulim ir jāatrodas arī uz sensoru iekārtām, kuras savukārt pēc projekta plāna ir energoneatkarīgas un darbojas uz akumulatoru baterijām, kas izvirza ievērojamas prasības visu sensora iekārtas elementu energoefektivitātes līmenim.
+-   *DIGITĀLIE KONTAKTI* -- ārējo interfeisu iespējamais
+    programndodrošinājums, vai datu protokoli.
 
-Vienplates datora un radiomoduļa slēguma shēma ir redzama 2-1. att.
+-   Opcionālais *MK* - Opcionālā *MK* programmatūra.
 
-<img width="650" height="360" alt="image" src="https://github.com/user-attachments/assets/3d904a37-37c3-4763-8002-afc28630cf06" />
+*IoT* monitoringa sensori tiek veidoti uz vienas kopējās shēmas pamata,
+mainot tikai sensoru elementus. Funkcionālā blokshēma attēlota zemāk
+(att. 3.).
 
-*Attēls 2 1. PRI-4 un HC-12 slēguma shēma.*
+<img width="2148" height="500" alt="3" src="https://github.com/user-attachments/assets/acf258ac-427c-4b3a-973a-3c078d6f3a78" />
+**Att. 3. IRIS-2 sistēmas *IoT* sensora funkcionālā blokshēma**
 
-RPi-4 elektrobarošanai tam tika pievienots komplekta tīkla sprieguma adapteris.
+kur,
 
-Pēc slēguma shēmas izstrādes tika uzsākts darbs ar nepieciešamā programmnodrošinājuma instalāciju un programmas kodu izstrādi, kas ir visdarbietilpīgākais posms šīs iekārtas izstrādē. Programmnodrošinājuma izvēle, ar nelielām korekcijām kas parādījās pirmo eksperimentu laikā, tika veikta pēc projekta pieteikuma izveides laikā izstrādātās IRIS II sistēmas datu plūsmas diagrammas (skat. att. 2-2.)
+-   *MK* -- vadības mikrokontrolleris,
 
----
+-   *Interfeiss* -- mikrokontrollera un sensora interfeisa mikroshēma
+    (piemēram *ADC*), kas nepieciešama signāla salāgošanai,
 
-<img alt="image" src="https://github.com/user-attachments/assets/7086cdd8-ece9-4ea6-8bab-a335affcec84" />
+-   *Sensors* -- sensors konkrētajā sensora modulī (gaisa TH, *THCO2*,
+    PH, EC, augsnes mitruma SH utt.),
 
-*Attēls 2 2. IRIS II sistēmas datu plūsmas diagramma.*
+-   *Radiomodulis* -- radiomodulis datu pārsūtīšanai ar darba frekvenci
+    2.4GHz vai 433MHz,
 
-Strādājot pie iepriekš minētā programnodrošinājuma instalacijas un nepieciešamo programmas kodu izstrādes, tikai veiktas sekojošas darbības, piezīmes un secinājumi.
+-   *Akumulatoru baterija* -- akumulatoru baterija sensoru moduļa
+    energoneatkarīgai barošanai vismaz vienas sezonas garumā,
 
-**RPi-4 8 vienplates dators un tā izvēles specifiskie nosacījumi:**
-No RPi-3 bija jāpāriet uz RPi-4, lai datu apstrādāšanas veiktspēja būtu lielāka un, lai nākotnē varētu pāriet no InfluxDB v1 uz InfluxDB v2, jo tā ir pieejama tikai RPi-4+ vienplates datoru saimei. Barošanas avota izejas strāvai ir jābūt vismaz 3 ampēru lielumā, pretējā gadījumā var tikt novērota nestabila darbība RPi-4 un HC-12 kopējā shēmā.
+-   *Saules panelis* -- opcionāls saules paneļa elements ar atbilstošo
+    kontroles shēmu akumulatoru baterijas uzlādei, nodrošinot ilgāku
+    laika period starp akumulatoru bateriju nomaiņu vai uzlādi.
+
+-   *Barošanas stabilizācijas shēma* -- opcionāla shēma barošanas
+    sprieguma nodrošināšanai nepieciešamajā līmenī atsevišķiem shēmas
+    elementiem.
+
+Slodzes vadībai attiecīgi tiek izmantots releju modulis, kas tiek
+veidots pēc sekojošas funkcionālās blokshēmas (att. 4.).
+
+<img width="2002" height="480" alt="4" src="https://github.com/user-attachments/assets/a2f3ea47-49ff-45dd-bcc9-0ea4a65f5901" />
+
+**Att. 4. IRIS-2 sistēmas slodzes vadības releju moduļa funkcionālā
+blokshēma**
+
+kur,
+
+-   *MK* -- vadības mikrokontrolleris,
+
+-   *Barošanas bloks* -- mikrokontrollera un releju moduļa barošanas
+    bloks no elektriskā tīkla sprieguma,
+
+-   *Releju modulis* -- releju grupa slodzes vadībai ar *NO/NC*
+    kontaktiem.
+
+IRIS-2 sistēma papildus tiek nodrošināta ar konfigurējamu intuitīvo
+lietotāju saskarni, ar kuras palīdzību lokāli vai attālināti lietotajam
+ir iespēja manuāli vadīt vai regulēt automātisko darba režīmu
+parametrus, kā arī sekot līdzi un izgūt visus monitoringa datus, kuru
+saglabāšana tiks veikta attiecīgajā datubāzē, ar iespēju ergonomiski
+jebkurā laikā tos vizualizēt un analizēt sistēmas darba režīmu
+pielāgošanai.
+
+Papildus lietotāja saskarne nodrošina automātisko apziņošanu situācijās,
+ja kādi no kritiskiem sistēmas parametriem pārsniedz savas uzdototās
+robežvērtības, kādam energoneatkarīgam sensoram ir nepieciešama
+akumulatoru baterijas uzlāde vai nomaiņa, vai arī no tā noteiktu laiku
+nav saņemti jebkādi dati, kas ļauj operatīvi novērst visas iespējamās
+kļūmes un nezaudēt svarīgos monitoringa datus.
+
+Projekta ietvaros ir izveidota tehniskā dokumentācija, instrukcijas un
+pāmācības, nodrošināti apmācību semināri, kas nodrošina nepieciešamo
+publicitāti visiem interesentiem, rezultātā nodrošinot tiem iespēju
+patstāvīgi no sagatavotām atvērtas pieejamības komponentēm izveidot un
+ekspluatēt minēto sistēmu.
+
+**Projekta ekonomiskās lietderības novērtējums:**
+
+Šobrīd tirgū nav zināmi brīvas pieejamības un atvērta koda
+decentralizētas IoT sensoru sistēmas lauksaimnieciskās darbības
+vajadzībām. Analizējot tirgu pēc līdzīgiem risinājumiem, var atrast
+dažādus piedāvājumu, bet tiem ir noteikti trūkumi, salīdzinot ar
+izstrādājamo decentralizēto sistēmu.
+
+Veiktā tirgū pieejamo risinājumu izpēte ļauj secināt, ka esošo
+risinājumu ieviešana var būt problēmatiskā un neizdevīga īpaši mazo
+siltumnīcu īpašniekiem.
+
+Savukārt, šī projektā izstrādājamā open-source DIY sistēma piedāvā
+ekonomiski lietdērīgu un ērtu risinājumu saimniekiem veidojot pašiem
+savām vajadzībām piemēroto sistēmu ar atvērta koda komponentēm pēc
+shēmām, instrukcijām un apmācības bez obligātām IT un programmēšanas
+zināšanu prasībām. Papildus iespēja pašiem integrēt savā sistēmā
+projektā izstrādāto jaunu datorredzes sensora moduli palielina
+lietdērību.
+
+Salīdzinājumam pievienotas arī dažādu sensoru izmaksu salīdzinājums.
+
+Industriālo sensoru izmaksas:
+
+-   PAR sensors - 1520 Eur
+
+-   Kompleksais T+RH+CO2 sensoru bloks - 3000 Eur
+
+-   T+RH bloks - 637 Eur
+
+DIY projektā izmantojamo sensoru izmaksas:
+
+-   NTC temperatūras sensors - 76 Eur
+
+-   ePAR sensors - 400 Eur
+
+-   Kompleksais T+RH+CO2 sensoru bloks - 85-100 Eur
+
+-   T+RH bloks - 80 Eur
+
+Izstrādājamā pieeja ir izmantojama gan lielu saimniecību, gan mazu
+siltumnīcu saimniecību gadījumos, un nosedz visas nozares dalībnieku
+vajadzības, un raksturojama ar lielu uzlabošanas potenciālu pateicoties
+*open-source* un *DIY - Do-It-Yourself* pieejai.
+
+<img width="3046" height="1925" alt="1" src="https://github.com/user-attachments/assets/64435032-1985-454a-bb67-d09f1df71931" />
+<img width="3046" height="1731" alt="2" src="https://github.com/user-attachments/assets/ca7c95dc-b7b5-454c-8bb5-85efa90a4a4b" />
+<img width="2148" height="1162" alt="3" src="https://github.com/user-attachments/assets/3acfb17a-cc06-4121-a368-d6ca623f9504" />
+<img width="2002" height="1027" alt="4" src="https://github.com/user-attachments/assets/f01f3384-0e67-4eb2-a10f-1ab35b109d7b" />
+

@@ -1,3 +1,8 @@
+# Apraksts
+
+Zemes mitruma sensors, pašsaprotami, mēra zemes mitrumu. Tas ir analogs sensors, kurš mēra zemes kapacitāti. pagaidām tikai relatīvi no 0% līdz 100% (gaiss un ūdens). 
+
+
 # Vadu izveide
 1. Nogriezt 3 maza izmēra vadus 1 metra garumā, lai izmantotu sensora kabelim (ieteicams dzeltens/oranžs, melns, sarkans, lai sakristu ar sensora izejām).
 
@@ -12,7 +17,7 @@
 #2. Salodēt “augšējo” un “labo” savienojumu. “kreiso” atstāt nemodificētu.
 3. Pievienot sensoram kabeli un turpināt ielādēt programmatūru.
 #3. Programmatūras ielāde izmantojot ArduinoIDE
-1. savienot mikrokontroleri ar datoru, ar kuru veiksiet ielādi un atvērt ArduinoIDE
+1. savienot mikrokontroleri ar datoru, ar kuru veiksiet ielādi, un atvērt ArduinoIDE
 2. izvēlēties “Arduino pro or pro mini” mikrokontrolera izvēlni
 3. izvēlēties SensorID (40-49) un Sensor nosaukumu “asoilH” 
 # Analogs SoilH izejas spriegums atkarība no ieejas sprieguma

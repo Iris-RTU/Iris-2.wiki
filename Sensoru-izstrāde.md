@@ -276,7 +276,33 @@ EC Sensors Mēra jonu (sāls) apjomu zemē.
 
 [EC sensora kalibracija](EC-Kalibrēšana-rutīna)
 
-**4.5**
-Mēra zemes mitrumu.
+# Zemes mitruma sensors
+
+# Apraksts
+
+Zemes mitruma sensors, pašsaprotami, mēra zemes mitrumu. Tas ir analogs sensors, kurš mēra zemes kapacitāti. pagaidām tikai relatīvi no 0% līdz 100% (gaiss un ūdens). 
+
+
+# Sensora konstruēšana.
+
+# 1. Nogriezt 3 maza izmēra vadus 1 metra garumā, lai izmantotu sensora kabelim (ieteicams dzeltens/oranžs, melns, sarkans, lai sakristu ar sensora izejām).
+
+<img width="464" height="347" alt="sensora vads" src= "https://github.com/user-attachments/assets/acf3056e-4cf5-4dce-9063-495cc94525fb" />
+
+2. Pārgriezt sensoram esošo kabeli uz pusēm, notīrīt izolāciju no abiem vadiem un salodēt krāsu sakrītošos vadus.
+
+<img width="347" height="464" alt="Analog sensor + MK" src="https://github.com/user-attachments/assets/4654354d-57e9-4023-a247-738a1ed01861"/>
+
+3. Noņemt sprieguma regulētāju – Var izmantot karsto gaisa staciju vai lodāmuru, precizitāte nav svarīga. 
+
+4. Salodēt “augšējo” un “labo” savienojumu. “kreiso” atstāt nemodificētu.
+
+5. Pievienot sensoram kabeli ar datoru.
+# 3. Programmatūras ielāde izmantojot ArduinoIDE
+
+1. savienot mikrokontroleri ar datoru, ar kuru veiksiet ielādi, un atvērt ArduinoIDE
+2. izvēlēties “Arduino pro or pro mini” mikrokontrolera izvēlni
+3. izvēlēties SensorID (40-49) un Sensor nosaukumu “$aSH” 
+<img width="513" height="108" alt="image" src="https://github.com/user-attachments/assets/169919b8-706d-4263-80aa-599d469cba6c" />
 
 [SH sensors](analog-SoilH-izveide-lietošana)

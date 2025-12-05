@@ -9,11 +9,11 @@
 ## 4. [Sensoru izstrāde](Sensoru-izstrāde)
 
 * 4.3. [PH-sensors](4.3‐PH‐sensors)
-* 4.3.1 [PH-sensora kalibrācija](pH-Sensora-kalibracija)
+* 4.3.1. [PH-sensora kalibrācija](pH-Sensora-kalibracija)
 
 * 4.4. [EC-sensors](4.4-EC-Sensors)
 
-* 4.4.1 [EC-sensora kalibrācija](EC-Kalibrēšana-rutīna)
+* 4.4.1. [EC-sensora kalibrācija](EC-Kalibrēšana-rutīna)
 * 4.5. [SH-sensors](4.5-SH-sensors)
 
 ## 5. [Releju moduļa izstrāde](Releju-moduļa-izstrāde)

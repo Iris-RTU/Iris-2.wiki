@@ -6,9 +6,9 @@
 
 ## 3. [Sensoru moduļa pamatplates izstrāde](Sensoru-moduļa-pamatplates-izstrāde)
 
-* 3.1 [Funkcionālais apraksts]()
+* 3.1 [Funkcionālais apraksts](Funkcionālais-apraksts)
 * 3.2 [Komponenšu apraksts un tehniskās prasības](Komponenšu-apraksts-un-tehniskās-prasības)
-* 3.3 [Moduļa izstrāde, lodēšana, montāža]()
+* 3.3 [Moduļa izstrāde, lodēšana, montāža](Moduļa-izstrāde-lodēšana-montāža)
 * 3.4 [Programmēšana un iestatījumi](Programmēšana-un-iestatījumi)
 
 ## 4. [Sensoru izstrāde](Sensoru-izstrāde)

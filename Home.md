@@ -4,7 +4,7 @@
 
 ## 2. [IRIS-2 monitoringa un vadības centra moduļa izstrāde](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde)
 
-## 3. [Sensoru moduļa pamatplates izstrāde](Sensoru-moduļa-pamatplates-izstrāde)
+## 3. [Sensoru moduļa pamatplates izstrāde](Funkcionālais-apraksts)
 
 * 3.1 [Funkcionālais apraksts](Funkcionālais-apraksts)
 * 3.2 [Komponenšu apraksts un tehniskās prasības](Komponenšu-apraksts-un-tehniskās-prasības)

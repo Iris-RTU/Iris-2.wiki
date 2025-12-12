@@ -12,6 +12,9 @@
 
 ### 1.3 Vadības centra moduļa izstrāde
 
+<img src="https://github.com/user-attachments/assets/7edb7b3a-a88d-4a90-b3c4-5e25cccd1980" />
+
+
 ### 1.4 Gatava Raspberry image faila uzstādīšana:
 * 1.4.1 [Image faila uzprogrammēšana uz SD kartes](Image-faila-uzprogrammēšana)
 * 1.4.2 [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)

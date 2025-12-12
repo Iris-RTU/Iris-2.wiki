@@ -26,10 +26,17 @@ Projekta programmatūra balstās uz atvērtā koda risinājumiem:
 <img src="https://github.com/user-attachments/assets/03ffa327-7eae-4288-8824-4da594cbfbdb" />
 
 *   **SENSOR STATUS:**
+Iespējams redzēt jaunākos datus no katra sensora un problēmas ar sensoriem.
+<img src="https://github.com/user-attachments/assets/16ffc3d9-287a-4dd2-b6a0-2320d2cf0d3d" />
 
 *   **LIVE DATA:**
+Redzami grafiki par pēdējo dienu no katra sensora. (Nav saistīts ar InfluxDB vai Grafana)
+<img src="https://github.com/user-attachments/assets/2e358e89-f8c8-4a53-a288-8a77bf4f70a2" />
 
 *   **Data select grafiks / SensorID grafiks:**
+<img src="https://github.com/user-attachments/assets/ec10eb5f-bf5e-4e4b-addd-7742eff62d7f" />
+<img src="https://github.com/user-attachments/assets/99316c17-5814-4ce5-b4f8-6a7b4c770646" />
+
 
 *   **relay-control:**
 

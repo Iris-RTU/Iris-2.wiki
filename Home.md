@@ -3,9 +3,9 @@
 * 1.2. [Centrālās iekārtas slēguma shēmas un programmas koda izstrāde](Par-projektu#2-centrālās-iekārtas-slēguma-shēmas-un-programmas-koda-izstrāde)
 
 ## 2. [IRIS-2 monitoringa un vadības centra moduļa izstrāde](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde)
-* 1.1 [Īss apraksts par Raspberry PI vadības centru](https://github.com/Iris-RTU/Iris-2/wiki/Raspberry-PI-vad%C4%ABbas-centra-apraksts)
-* 1.2 [Bill of Materials](https://github.com/Iris-RTU/Iris-2/wiki/Rasperrby-Pi-Bill-of-Materials)
-* 1.3 [Vadības centra moduļa izstrāde](https://github.com/Iris-RTU/Iris-2/wiki/Raspberry-Pi-vad%C4%ABbas-centra-modu%C4%BCa-izstr%C4%81de)
+* 1.1 [Īss apraksts par Raspberry PI vadības centru](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde#11-īss-apraksts-par-raspberry-pi-vadības-centru)
+* 1.2 [Bill of Materials](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde#12-bill-of-materials)
+* 1.3 [Vadības centra moduļa izstrāde](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde#13-vadības-centra-moduļa-izstrāde)
 * 1.4 [Gatava Raspberry image faila uzstādīšana](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde#14-gatava-raspberry-image-faila-uzstādīšana)
 
 ## 3. [Sensoru moduļa pamatplates izstrāde](Funkcionālais-apraksts)

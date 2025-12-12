@@ -1,7 +1,7 @@
 ## Raspberry PI vadības centra pamācība
 ### 1.1 [Īss apraksts par Raspberry PI vadības centru](Raspberry-PI-vadības-centra-apraksts)
 
-### 1.2 Bill of Materials
+### 1.2 Komponenšu saraksts
 
 | Komponente | Daudzums | Apraksts un Piezīmes |
 | :--- | :---: | :--- |

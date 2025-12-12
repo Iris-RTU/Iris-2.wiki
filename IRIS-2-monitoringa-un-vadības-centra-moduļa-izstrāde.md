@@ -7,7 +7,7 @@
 
 ### 1.4 Gatava Raspberry image faila uzstādīšana:
 * 1.4.1 [Image faila uzprogrammēšana uz SD kartes](Image-faila-uzprogrammēšana)
-* 1.4.2[Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)
+* 1.4.2 [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)
 * 1.4.3 [Īsa Node-RED pamācība](Node-RED-pamācība)
 
 #### Kā nolādēt csv failu ar datiem

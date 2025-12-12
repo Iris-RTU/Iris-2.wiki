@@ -4,7 +4,7 @@
 
 ## 2. [IRIS-2 monitoringa un vadības centra moduļa izstrāde](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde)
 * 1.1 [Īss apraksts par Raspberry PI vadības centru](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde#11-īss-apraksts-par-raspberry-pi-vadības-centru)
-* 1.2 [Bill of Materials](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde#12-bill-of-materials)
+* 1.2 [Komponenšu saraksts](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde#12-komponenšu-saraksts)
 * 1.3 [Vadības centra moduļa izstrāde](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde#13-vadības-centra-moduļa-izstrāde)
 * 1.4 [Gatava Raspberry image faila uzstādīšana](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde#14-gatava-raspberry-image-faila-uzstādīšana)
 

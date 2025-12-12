@@ -36,6 +36,7 @@ Redzami grafiki par pēdējo dienu no katra sensora. (Nav saistīts ar InfluxDB 
 *   **Data select grafiks / SensorID grafiks:**
 <img src="https://github.com/user-attachments/assets/ec10eb5f-bf5e-4e4b-addd-7742eff62d7f" />
 <img src="https://github.com/user-attachments/assets/99316c17-5814-4ce5-b4f8-6a7b4c770646" />
+<img src="https://github.com/user-attachments/assets/101d83f8-af4e-4040-886f-889d45cd5a19" />
 
 
 *   **relay-control:**

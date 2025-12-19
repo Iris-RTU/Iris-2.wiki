@@ -1,19 +1,19 @@
 ## Raspberry PI vadības centra pamācība
 ### 1.1 Īss apraksts par Raspberry PI vadības centru
 ### 1.1.1 Kas ir vadības centrs?
-IRIS-2 projektā Vadības centrs ir centrālais sistēmas mezgls (Gateway), kas realizēts uz Raspberry Pi vienplates bāzes. Tas apvieno bezvadu komunikācijas radio moduļus un datu apstrādes programmatūru. Vadības centrs darbojas kā serveris, kas nodrošina sensoru datu saņemšanu, apstrādi, glabāšanu un nodrošina lietotājam grafisko atgriezenisko saikni.
+IRIS-2 projektā Vadības centrs ir centrālais sistēmas mezgls (Gateway), kas realizēts uz **Raspberry Pi vienplates datora** bāzes. Tas apvieno bezvadu komunikācijas radio moduļus un datu apstrādes programmatūru. Vadības centrs darbojas kā serveris, kas nodrošina sensoru datu saņemšanu, apstrādi, glabāšanu un nodrošina lietotājam grafisko atgriezenisko saikni.
 
 ### 1.1.2 Kāpēc tas ir vajadzīgs?
 Sistēmā, kurā sensoru moduļi ir izvietoti attālināti un darbojas autonomi, Vadības centrs pilda trīs pamatfunkcijas:
 - **Datu apkopošana:** Sistēma automātiski vāc mērījumus no vairākiem neatkarīgiem sensoriem, novēršot nepieciešamību fiziski piekļūt katram sensoram, lai nolasītu datus.
-- **Vēsturisko datu uzkrāšana:** Vadības centrs saglabā saņemtos mērījumus InfluxDB laika rindu datubāzē. Tas ļauj apskatīt datus ar precīzu laika zīmogu no jebkura laika un ļauj veikt parametru analīzi ilgtermiņā, identificējot izmaiņu tendences, ko nav iespējams izdarīt ar momentānajiem rādījumiem.
-- **Attālināta uzraudzība:** Visai sistēmai ir pieejams piekļūt internetā no jebkuras vietas ar programmas Tailscale palīdzību, ļaujot operatoram uzraudzīt sistēmas stāvokli un sensoru rādījumus no jebkura datora vai telefona.
+- **Vēsturisko datu uzkrāšana:** Vadības centrs saglabā saņemtos mērījumus **InfluxDB** laika rindu datubāzē. Tas ļauj apskatīt datus ar precīzu laika zīmogu no jebkura laika un ļauj veikt parametru analīzi ilgtermiņā, identificējot izmaiņu tendences, ko nav iespējams izdarīt ar momentānajiem rādījumiem.
+- **Attālināta uzraudzība:** Visai sistēmai iespējams piekļūt attālināti caur internetu, izmantojot **Tailscale** VPN risinājumu, kas ļauj operatoram uzraudzīt sistēmas stāvokli un sensoru rādījumus no jebkura datora vai telefona neatkarīgi no atrašanās vietas.
 
 ### 1.1.3 Darbības princips
 Sistēmas arhitektūra nodrošina datu plūsmu trīs secīgos līmeņos:
-1. **Datu uztveršana:** Notiek izmantojot HC-12 radio moduli caur seriālo (UART) saskarni. Raspberry Pi uztver datus, ko 433.4—473.0MHz frekvencē pārraida sensoru moduļi.
-2. **Datu apstrāde:** Pēc Raspberry-Pi datu uztveres, Node-RED programmatūra apstrādā ienākošos datus, veicot teksta virkņu sintaktisko analīzi (sadalīšanu strukturētos mainīgajos) un filtrē kļūdainos datus.
-3. **Datu glabāšana un vizualizācija:** Validētie dati tiek nosūtīti uz InfluxDB datubāzi pastāvīgai glabāšanai. Vienlaikus šie dati ir uzreiz pieejami, lai tos apskatītu. Grafana vai Node-RED Dashboard attēlo tos grafiskā veidā (kā skaitliskas vērtības un laika grafikus) jebkurā pārlūkprogrammā.
+1. **Datu uztveršana:** Notiek izmantojot **HC-12** radio moduli caur seriālo (UART) saskarni. Raspberry Pi uztver datus, ko 433.4—473.0MHz frekvencē pārraida sensoru moduļi.
+2. **Datu apstrāde:** Pēc Raspberry-Pi datu uztveres, **Node-RED** programmatūra apstrādā ienākošos datus, veicot teksta virkņu sintaktisko analīzi (sadalīšanu strukturētos mainīgajos) un filtrē kļūdainos datus.
+3. **Datu glabāšana un vizualizācija:** Validētie dati tiek nosūtīti uz **InfluxDB** datubāzi pastāvīgai glabāšanai. Vienlaikus šie dati ir uzreiz pieejami, lai tos apskatītu. **Grafana** vai **Node-RED Dashboard** attēlo tos grafiskā veidā (kā skaitliskas vērtības un laika grafikus) jebkurā pārlūkprogrammā.
 
 [Detalizātāks vadības centra apraksts](Raspberry-PI-vadības-centra-apraksts)
 

@@ -11,9 +11,9 @@ Sistēmā, kurā sensoru moduļi ir izvietoti attālināti un darbojas autonomi,
 
 ### 1.1.3 Darbības princips
 Sistēmas arhitektūra nodrošina datu plūsmu trīs secīgos līmeņos:
-- **Datu uztveršana:** Notiek izmantojot HC-12 radio moduli caur seriālo (UART) saskarni. Raspberry Pi uztver datus, ko 433.4—473.0MHz frekvencē pārraida sensoru moduļi.
-- **Datu apstrāde:** Pēc Raspberry-Pi datu uztveres, Node-RED programmatūra apstrādā ienākošos datus, veicot teksta virkņu sintaktisko analīzi (sadalīšanu strukturētos mainīgajos) un filtrē kļūdainos datus.
-- **Datu glabāšana un vizualizācija:** Validētie dati tiek nosūtīti uz InfluxDB datubāzi pastāvīgai glabāšanai. Vienlaikus šie dati ir uzreiz pieejami, lai tos apskatītu. Grafana vai Node-RED Dashboard attēlo tos grafiskā veidā (kā skaitliskas vērtības un laika grafikus) jebkurā pārlūkprogrammā.
+1. **Datu uztveršana:** Notiek izmantojot HC-12 radio moduli caur seriālo (UART) saskarni. Raspberry Pi uztver datus, ko 433.4—473.0MHz frekvencē pārraida sensoru moduļi.
+2. **Datu apstrāde:** Pēc Raspberry-Pi datu uztveres, Node-RED programmatūra apstrādā ienākošos datus, veicot teksta virkņu sintaktisko analīzi (sadalīšanu strukturētos mainīgajos) un filtrē kļūdainos datus.
+3. **Datu glabāšana un vizualizācija:** Validētie dati tiek nosūtīti uz InfluxDB datubāzi pastāvīgai glabāšanai. Vienlaikus šie dati ir uzreiz pieejami, lai tos apskatītu. Grafana vai Node-RED Dashboard attēlo tos grafiskā veidā (kā skaitliskas vērtības un laika grafikus) jebkurā pārlūkprogrammā.
 
 [Detalizātāks vadības centra apraksts](Raspberry-PI-vadības-centra-apraksts)
 

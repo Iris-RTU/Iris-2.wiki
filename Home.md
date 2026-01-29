@@ -14,7 +14,7 @@
 * 3.4 [Programmēšana un iestatījumi](Programmēšana-un-iestatījumi)
 
 ## 4. [Sensoru izstrāde](Sensoru-izstrāde)
-
+* 4.1 [4.1 TH sensors](4.1 TH sensors)
 * 4.3. [PH-sensors](4.3‐PH‐sensors)
 * 4.3.1. [PH-sensora kalibrācija](pH-Sensora-kalibracija)
 

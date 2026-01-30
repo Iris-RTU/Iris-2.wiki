@@ -53,22 +53,23 @@ Ievadīt WIFI tīkla nosaukumu
 Ievadīt WIFI tīkla paroli
 <img width="1007" height="667" alt="image" src="https://github.com/user-attachments/assets/4efb17c3-ef5e-4cd7-923c-0c31d35416e4" />
 
-#### Iziet ārā no konfigurācijas izvēloties `back` vai arī spiežot `esc`
+Iziet ārā no konfigurācijas izvēloties `back` vai arī spiežot `esc`
 
-### Tagad viss darbojas un var pieslēgties pie sava Raspberry Pi no tā wifi pie kura tas tikko tika pieslēgts iepriekšējā solī.
+#### Tagad viss darbojas un var pieslēgties pie sava Raspberry Pi no tā wifi pie kura tas tikko tika pieslēgts iepriekšējā solī.
 
 Node-RED dashboard var pieslēgties atverot interneta pārlūku vietnē
-### http://iris:1880/ui
+#### http://iris:1880/ui
+
+---
 
 ## Tailscale instalēšana **(Šis solis nav obligāts. Šis ir nepieciešams tikai tad, ja vēlies pieslēgties savam Raspberry Pi attālināti no jebkuras citas ierīces pie jebkura WIFI vai mobilajiem datiem.)**
 
 >[!IMPORTANT]
 >Pirms mēģini uzstādīt tailscale uz Raspberry PI, pārliecinies, ka esi instalējis tailscale uz sava datora vietnē https://tailscale.com/download lai varētu pievienot Raspberry PI pie sava profila izveidotā tailnet 
 
-> [!NOTE]
-> Instalē tailscale uz sava datora vai telefona, no kā vēlies pieslēgties attālināti ārpus lokālā WIFI tīkla https://tailscale.com/download
+Instalē tailscale uz sava datora vai telefona, no kā vēlies pieslēgties attālināti ārpus lokālā WIFI tīkla https://tailscale.com/download
 
-
+Jāpieslēdzas savam Raspberry Pi kā [iepriekš](Pieslēgšanās-Raspberry-PI) (var arī turpināt darboties jau atvērtajā terminālī no WIFI uzstādīšanas.)
 jāielādē Tailscale izmantojot sekojošo komandu
 ```
 curl -fsSL https://tailscale.com/install.sh | sh

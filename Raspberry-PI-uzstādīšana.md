@@ -37,6 +37,9 @@ jāuzstāda wifi izmantojot komandu
 sudo raspi-config
 ```
 
+<img src="https://github.com/user-attachments/assets/153c81fb-bea1-4374-b187-832fed0517bd" />
+
+
 Izmantojot bultiņas un `enter`, lai izvēlētos vai `esc`, lai dotos atpakaļ:
 Izvēlēties `System Options`
 <img width="1169" height="671" alt="image" src="https://github.com/user-attachments/assets/150f0ac7-3465-48d4-9de8-cc23584d9957" />

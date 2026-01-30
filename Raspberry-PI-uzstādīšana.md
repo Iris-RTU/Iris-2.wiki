@@ -12,14 +12,23 @@ Uz datora atver termināli
 - Uz MacOS meklētājā ieraksta `Terminal`
 - Uz linux tu jau zini kā
 
+<img src="https://github.com/user-attachments/assets/70567d04-0865-4c01-a9ea-e27858f17b30" />
+
+<img src="https://github.com/user-attachments/assets/eb40fb4a-e13d-40aa-b53d-3b6201a0b47b" />
+
 un ievada komandu:
 ```bash
 ssh raspberry@iris
 ```
+
+<img src="https://github.com/user-attachments/assets/f8ce9b38-4423-4448-bea5-623ab82e24d6" />
+
 Ievada paroli (**Jāievēro lielie burti**)
 ```
 Iris2
 ```
+
+<img src="https://github.com/user-attachments/assets/6fd8523b-e88f-49a2-a2d7-66b7120dcf3e" />
 
 ## WIFI tīkla uzstādīšana
 

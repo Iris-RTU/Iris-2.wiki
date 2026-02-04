@@ -99,6 +99,12 @@ Arduino IDE izvēlieties pareizo mikrokontrolleri un konfigurāciju, izmantojot 
     *   **Variant:** "328P/328PA"
     *   **Bootloader:** Yes (UART0)
     *   **Baud rate:** "Default"
+
+
+>[!NOTE]  
+`Var arī sanākt ka "default" baud rate neielāde kodu, ja nesanāk - lietot 57600 baud rate.
+
+
     *   **Port:** to kuram pieslēgts programmators (programmējošā mikrokontrollera platforma)
 3.  Turpat `Tools` sadaļā izvēlaties arī pareizo `Programmer` – ja izmantojat citu Arduino platformu, tad `Arduino as ISP`.
 4.  Ierakstiet jauno kodolu/bootloader.

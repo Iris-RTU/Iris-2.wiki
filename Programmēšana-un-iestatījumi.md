@@ -110,7 +110,7 @@ Veiksmīga `Bootloader`/kodola ielāde tiks apstiprināta ar uzrakstu `"Burning 
 `Burn Bootloader` **neielādē** jūsu programmas kodu. Tas tikai ieraksta MiniCore kodolu un konfigurāciju mikrokontrollerī.
 
 >[!WARNING]
-`Var arī sanākt ka "default" baud rate neielāde kodu, ja nesanāk - lietot 57600 baud rate.
+`Var arī sanākt ka "default" baud rate neielāde bootloader, ja nesanāk - lietot 57600 baud rate.
 
 Turpmāk programmas kodu varēs ielādēt ar standartu `USB/TTL UART` programmatoru (slēguma shēma un programmas koda ielādes process norādīts instrukcijā zemāk).
 

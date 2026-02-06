@@ -145,21 +145,47 @@ Attiecībā uz **JP7, JP6** un **I2C1**, jums ir divas izvēles iespējas:
   <br>
   <em>Att. 3.3. PCB plate ar pielodētām kontaktligzdām un J5 kontaktu rindu</em>
 </p>
+---
 
-### 3. TC4056A Moduļa pielodēšana
+## 3.3.5. TP4056 lādēšanas moduļa uzstādīšana
 
-TC4056A barošanas modulis jāpielodē tālākajā pozīcijā no arduino - plates kreisajā pusē. Modulis jānovieto tā, lai viss atrastos uz plates, un B- kontaktas atrastos, tur, kur uz plates atzīmēts ***-1*** (skat attēlu 3.4)
+TP4056 lādēšanas modulis ir jāuzstāda plates kreisajā pusē (tālākajā pozīcijā no Arduino). 
+
+**Svarīgi:** Modulis jānovieto tā, lai tā korpuss pilnībā atrastos virs galvenās PCB plates un **B-** kontakts sakristu ar atzīmi **-1** uz pamatplates (skat. Att. 3.4).
 
 <p align="center">
   <img src="" width="400" />
   <br>
-  <em>Att. 3.4. Pareizi novietots TC4056A modulis</em>
+  <em>Att. 3.4. Pareiza TP4056 moduļa pozicionēšana</em>
 </p>
 
-Lai pielodētu moduli pie plates, ir divi varianti. 
+### Montāžas metodes
 
-1. - izmantot maza šķērsgriezuma cietsedres vadu ar izolāciju novilktu
-2. - divas indivuduālas kontakt nūjas izlaist cauri modulim ar nogriezstām plastmasas apmalēm (ietiecams) (skat. att. 3.5, 3.6)
+Lai nodrošinātu stabilu savienojumu starp lādēšanas moduli un pamatplati, var izmantot vienu no divām metodēm:
+
+1. **Vada gabaliņi:** Izmantot maza šķērsgriezuma cietstieples vadus ar noņemtu izolāciju.
+2. **Kontaktu adatas (Ieteicams):** Izmantot standarta kontaktu rindas (pin headers) adatas, kurām noņemtas plastmasas apmales. Šī metode nodrošina labāku mehānisko stabilitāti (skat. Att. 3.5–3.7).
 
 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0cbe0f13-0816-43f2-b314-836a5e2209cb" width="200" />
+  <img src="https://github.com/user-attachments/assets/0b0da1a3-5349-46aa-a45f-6c826f695b01" width="200" />
+  <img src="https://github.com/user-attachments/assets/0d5491d9-4273-430b-82e5-437b3f99567d" width="200" />
+  <br>
+  <em>Att. 3.5. un 3.6. Moduļa fiksācija un lodēšana, izmantojot kontaktu adatas</em>
+</p>
+
+### Izolācija
+
+Kad modulis ir pielodēts, tā virspusi obligāti nepieciešams pārklāt ar izolācijas lenti vai karstumizturīgo Kapton lenti. Tas ir kritiski svarīgi, lai novērstu īssavienojuma risku, kad virsū tiks montēti citi moduļi vai korpusa daļas.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/47b390b5-2921-4064-8821-879862756fcf" width="400" />
+  <br>
+  <em>Att. 3.8. Izolēts lādēšanas modulis</em>
+</p>
+
+> [!WARNING]
+> Nepietiekama izolācija uz lādēšanas moduļa var izraisīt neatgriezeniskus bojājumus visai sistēmai, tiklīdz tiks pieslēgts akumulators.
  

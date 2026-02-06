@@ -3,7 +3,6 @@
 >
 > 🔗 [Kodola augšupielādes procedūra](Programmēšana-un-iestatījumi)
 
----
 
 ## 3.3.1. Arduino plates sagatavošana
 
@@ -188,4 +187,17 @@ Kad modulis ir pielodēts, tā virspusi obligāti nepieciešams pārklāt ar izo
 
 > [!WARNING]
 > Nepietiekama izolācija uz lādēšanas moduļa var izraisīt neatgriezeniskus bojājumus visai sistēmai, tiklīdz tiks pieslēgts akumulators.
+
+### Akumulatora vadu pievienošana
+
+Pirms turpināt montāžu, pie lādēšanas moduļa izvadiem **B-** un **B+** ir jāpielodē vadi, kas savienosies ar akumulatoru. 
+
+* **B+ (Sarkanais vads):** Pozitīvais pols.
+* **B- (Melnais vads):** Negatīvais pols.
+
+Pēc vadu pielodēšanas pārliecinieties, ka lodējuma vietas ir tīras un neizveido īssavienojumu ar blakus esošajiem komponentiem. Tikai pēc tam veiciet iepriekš minēto moduļa izolāciju ar lenti.
+
+### HC-12 moduļa uzstādīšana
+
+Sagatavoto HC-12 moduli (skat att. 3.9.) ir jāievieto un jāpielodē kontaktu
  

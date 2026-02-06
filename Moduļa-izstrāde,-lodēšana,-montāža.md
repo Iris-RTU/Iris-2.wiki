@@ -90,3 +90,76 @@ Atkarībā no pieejamajiem instrumentiem un korpusa specifikas, var izmantot vie
 
 ## 3.3.4. Sensora plates sagatavošana
 
+Nākamais solis ir PCB (iespiedplates) sagatavošana komponentu montāžai.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5e4fbe80-f104-4714-bc72-bf8bcbc9dc5f" width="300" />
+  <br>
+  <em>Att. 3.1. Jauna, neapstrādāta sensora moduļa PCB plate</em>
+</p>
+
+### 1. SMD komponentu pielodēšana
+
+Pirms lielāko moduļu (Arduino, HC-12, utt) uzstādīšanas, obligāti jāsāk ar **SMD komponentu** pielodēšanu. Tās atrodas plates otrā pusē (skat. Att. 3.1).
+
+**Komponentu apzīmējumi uz plates:**
+* **Rezistori:** Apzīmēti ar burtu **R** un kārtas numuru (piemēram, *R5-33k* norāda uz 33 kΩ rezistoru).
+* **Tranzistori:** Apzīmēti ar burtu **Q**.
+
+
+
+Sekojot marķējumam uz plates, pielodējiet visas paredzētās SMD detaļas. Pēc šī soļa pabeigšanas platei jāizskatās tā, kā parādīts attēlā 3.2.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dde8c19c-9dca-4dd9-a8b7-40177deb7884" width="300" />
+  <br>
+  <em>Att. 3.2. PCB plate ar veiksmīgi uzstādītām SMD komponentēm</em>
+</p>
+
+> [!TIP]
+> SMD komponentu lodēšanai ieteicams izmantot smalku lodāmura uzgali un lodalvu ar kušņu (flux) pildījumu. Ja iespējams, izmantojiet pinceti detaļu fiksēšanai.
+
+### 2. Kontaktligzdu un džemperu uzstādīšana
+
+Nākamais solis ir pielodēt kontaktligzdas (female headers) Arduino modulim, kā arī barošanas tiltslēga (jumper) kontaktus.
+
+**Uz plates tie ir apzīmēti šādi:**
+* **JP7, JP6 un I2C1:** Arduino moduļa savienojuma vietas.
+* **J5:** Barošanas izvēles kontakti.
+
+> [!IMPORTANT]
+> Uzmanību! Pieslēgvietai **J1** kontakti **NAV** jālodē. Tas ir paredzēts sensoru ievadiem.
+
+
+
+#### Izvēle starp kontaktligzdām un tiešo lodēšanu:
+Attiecībā uz **JP7, JP6** un **I2C1**, jums ir divas izvēles iespējas:
+
+1. **Kontaktligzdu izmantošana (ieteicams):** Pielodējot kontaktligzdas, Arduino modulis būs viegli izņemams. Tas ir noderīgi, ja nākotnē moduli nepieciešams nomainīt vai pārprogrammēt ārpus plates.
+2. **Tiešā lodēšana:** Ja esat pārliecināti par konstrukciju un vēlaties maksimāli zemu moduļa profilu, Arduino var lodēt pa tiešo pie PCB. 
+
+*Ja izvēlēsieties Arduino lodēt pa tiešo, šo soli šobrīd izlaidiet – to aprakstīsim tālākajās instrukcijās.*
+
+<p align="center">
+  <img src="" width="400" />
+  <br>
+  <em>Att. 3.3. PCB plate ar pielodētām kontaktligzdām un J5 kontaktu rindu</em>
+</p>
+
+### 3. TC4056A Moduļa pielodēšana
+
+TC4056A barošanas modulis jāpielodē tālākajā pozīcijā no arduino - plates kreisajā pusē. Modulis jānovieto tā, lai viss atrastos uz plates, un B- kontaktas atrastos, tur, kur uz plates atzīmēts ***-1*** (skat attēlu 3.4)
+
+<p align="center">
+  <img src="" width="400" />
+  <br>
+  <em>Att. 3.4. Pareizi novietots TC4056A modulis</em>
+</p>
+
+Lai pielodētu moduli pie plates, ir divi varianti. 
+
+1. - izmantot maza šķērsgriezuma cietsedres vadu ar izolāciju novilktu
+2. - divas indivuduālas kontakt nūjas izlaist cauri modulim ar nogriezstām plastmasas apmalēm (ietiecams) (skat. att. 3.5, 3.6)
+
+
+ 

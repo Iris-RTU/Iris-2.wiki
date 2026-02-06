@@ -227,6 +227,35 @@ HC-12 modulis ir jānovieto tā, lai tā korpuss atrastos virs iepriekš uzstād
   <em>Att. 3.11. Pareizi ielodēts HC-12 modulis virs lādēšanas plates</em>
 </p>
 
+---
+
+---
+
+## 3.3.7. Arduino moduļa uzstādīšana
+
+Atkarībā no iepriekš izvēlētās metodes (skat. sadaļu 3.3.4), Arduino modulis ir vai nu jāievieto ligzdās, vai jāpielodē tieši pie plates.
+
+### Svarīga piezīme par I2C kontaktiem
+Neatkarīgi no montāžas veida, īpašu uzmanību pievērsiet diviem atsevišķajiem kontaktiem (I2C rindai), kas atrodas moduļa iekšpusē. Tiem ir precīzi jāieiet tiem paredzētajās vietās uz sensora pamatplates.
+
+#### A variants: Ievietošana kontaktligzdās
+Ja izmantojat ligzdas, vienkārši ievietojiet moduli, pārliecinoties, ka visi kontakti (ieskaitot I2C) ir pilnībā nofiksēti.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/af85e634-fa5a-4234-b04b-c121139e3fdc" width="400" />
+  <br>
+  <em>Att. 3.12. Arduino modulis, kas ievietots kontaktligzdās</em>
+</p>
+
+#### B variants: Tiešā lodēšana
+Ja izvēlējāties moduli lodēt, ievietojiet kontaktu rindas pamatplatē, uzlieciet virsū Arduino moduli un veiciet lodēšanu. Arī šajā gadījumā sekojiet, lai I2C rinda sakristu ar marķējumu uz plates.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e5809b28-b7e1-4bb0-8cd0-eac1a0a90b4d" width="400" />
+  <br>
+  <em>Att. 3.13. Arduino modulis, kas ielodēts tieši pamatplatē</em>
+</p>
+
 
 
 ---

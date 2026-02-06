@@ -256,6 +256,30 @@ Ja izvēlējāties moduli lodēt, ievietojiet kontaktu rindas pamatplatē, uzlie
   <em>Att. 3.13. Arduino modulis, kas ielodēts tieši pamatplatē</em>
 </p>
 
+---
 
+## 3.3.8. Sensora pievienošana un montāža korpusā
+
+Galvenā moduļa plate tagad ir pabeigta. Atliek pievienot izvēlēto sensoru un ievietot visu konstrukciju korpusā.
+
+### Sensora pieslēgšana
+Pirms galīgās montāžas korpusā, pievienojiet nepieciešamo sensoru pamatplatei. Sīkāku informāciju par specifisku sensoru pieslēguma shēmām meklējiet šeit:
+🔗 [Sensoru pieslēgšanas pamācība](https://github.com/Iris-RTU/Iris-2/wiki#4-sensoru-izstr%C4%81de)
+
+### Montāža korpusā
+1. **Korpusa sagatavošana:** Noņemiet korpusa apakšējo vāku, viegli pavelkot to uz leju. Šī ir vieta, kur tiks novietots pats sensors.
+2. **Baterijas novietojums:** Akumulatoru baterija ir jānovieto tieši virs sensora atvērtā nodalījuma (kompartimenta).
+3. **PCB fiksācija:** Ievietojiet sagatavoto PCB plati korpusā un pieskrūvējiet to pie zemākajiem stiprinājuma punktiem.
+
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0d542448-2b30-4cb1-acaa-9b76125360e4" width="400" />
+  <br>
+  <em>Att. 3.14. Sensora moduļa izvietojums un fiksācija korpusā</em>
+</p>
+
+> [!TIP]
+> Pirms korpusa vāka aizvēršanas pārliecinieties, ka neviens vads nav iespiests starp korpusa sienām un ka antena ir novietota tā, kā aprakstīts sadaļā 3.3.2.
 
 ---

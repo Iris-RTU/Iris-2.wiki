@@ -12,7 +12,7 @@ Pirmais solis ir sagatavot Arduino plati uzstādīšanai sensora moduļa iespied
 
 1. **Kontaktu pielodēšana** Ja Arduino plate ir piegādāta bez pielodētiem kontaktiem (skat. attēlu), tie ir jāpielodē pašrocīgi.
    
-   <img src="https://github.com/user-attachments/assets/d6251567-4bc6-4604-b133-e4eba7c9758e" width="400" />
+   <img src="https://github.com/user-attachments/assets/d6251567-4bc6-4604-b133-e4eba7c9758e"  />
 
    Att. 1.1 Arduino PRO mini mikrokontrollera platforma bez pielodētiem kontaktiem
 
@@ -20,19 +20,40 @@ Pirmais solis ir sagatavot Arduino plati uzstādīšanai sensora moduļa iespied
 >**Neizmantojiet 90 grādu leņķa kontaktus!**
 >Lai gan tie bieži ir komplektā, tie padara plati par garu un vēlāk **traucēs moduli ievietot korpusā**.
 
-2. **Energoefektivitātes nodrošināšana**
+### 2. **Energoefektivitātes nodrošināšana**
 
-2.1 **Orģinālajai platformai**
+ 2.1 **Orģinālajai platformai**
 
 Izmantojot ieteicamo oriģinālo platformas versiju (skat att. zemāk), tās maksimālai darbības energoefektivitātei ir nepieciešams pārliecināties, ka kontakts SJI ir brīvs (atlodēts).
 
-<img src="https://github.com/user-attachments/assets/5739ad8b-c8c0-45a3-a4ca-945c2acda1a9" />
+<img src="https://github.com/user-attachments/assets/19c38e80-c281-40db-966c-ea867f7f93dc" width="400" />
 
 *Att. 2.1 Oriģinālā Arduino PRO mini mikrokontrollera platforma*
 
 Tas atslēdz barošanas shēmas daļu (skat. att. zemāk) un indikācijas gaismas diodi no mikrokontrollera, tādējādi barojot mikrokontrolleri caur Vcc kontaktu mikrokontrollera dziļā miega režīmā tiek iegūta maksimālā visas mikrokontrollera platformas shēmas darbības energoefektivitāte bez liekiem patērētājiem.
 
-<img src="https://github.com/user-attachments/assets/be8cf183-ab86-45d1-a80c-436fd7b4b1f5" /> 
+<img src="https://github.com/user-attachments/assets/ccde1c2e-08e3-4a77-988d-105d521d1141" width="800" /> 
+
+2.2. **Modifikācijas neoriģinālajām platformām**
+
+Izmantojot neoriģinālos Arduino moduļus (klonus), bieži vien nav paredzēts speciāls tiltslēgs enerģijas patēriņa samazināšanai. Šādā gadījumā, lai nodrošinātu ilgu akumulatora darbības laiku, ir veicamas divas modifikācijas (skat. attēlu zemāk):
+
+### Veicamās darbības:
+
+1. **Indikācijas diodes atslēgšana:** Jāatlodē barošanas indikācijas gaismas diode vai tās rezistors. Tas pārtrauks gaismas diodes barošanas ķēdi, kas citādi spīdētu visu laiku un lieki tērētu enerģiju.
+2. **Sprieguma stabilizatora atslēgšana:** Jāatlodē visa sprieguma stabilizatora mikroshēma vai, kā minimums, tās izejas kontakts (VOUT). Tas ir nepieciešams, jo pat dīkstāvē regulators patērē strāvu, kas ir ievērojama attiecībā pret sensora miega režīmu.
+
+<p align="center">
+  <img width="500" alt="Arduino Pro Mini modifikācija" src="https://github.com/user-attachments/assets/520ceb10-3d27-47b8-9a51-c1836603cc23" />
+  <br>
+  <em>Att. 2.1. Gaismas diodes un sprieguma regulatora noņemšana no Arduino Pro Mini</em>
+</p>
+
+
+
+> [!CAUTION]
+> Šīs darbības prasa precīzu lodēšanu. Uzmanieties, lai nesabojātu blakus esošos celiņus vai mikrokontrollera kājiņas. Ja neesat droši par savām lodēšanas prasmēm, ieteicams izmantot karstā gaisa lodēšanas staciju (Hot Air).
+
 
 ---
 

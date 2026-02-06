@@ -118,7 +118,7 @@ Turpmāk programmas kodu varēs ielādēt ar standartu `USB/TTL UART` programmat
 
 Lai atvērtu sensora moduļa programmas kodu Arduino IDE vidē sekojiet zemāk redzamajām norādēm:
 
-1.  Ja vēl nav lejuplādēts sensora moduļa unversālais kods, tad to var lejupielādēt [šeit]()
+1.  Ja vēl nav lejuplādēts sensora moduļa unversālais kods, tad to var lejupielādēt šeit: [Sensoru kods](https://github.com/Iris-RTU/Iris-2/blob/main/SensorCodeFinal_060226.ino)
 2.  Atveriet Arduino IDE programmēšanas vidi.
 3.  Izvēlieties: `File` → `Open` un atveriet lejuplādēto `.ino` .
 

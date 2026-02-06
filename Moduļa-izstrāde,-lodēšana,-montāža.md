@@ -197,7 +197,36 @@ Pirms turpināt montāžu, pie lādēšanas moduļa izvadiem **B-** un **B+** ir
 
 Pēc vadu pielodēšanas pārliecinieties, ka lodējuma vietas ir tīras un neizveido īssavienojumu ar blakus esošajiem komponentiem. Tikai pēc tam veiciet iepriekš minēto moduļa izolāciju ar lenti.
 
-### HC-12 moduļa uzstādīšana
+---
 
-Sagatavoto HC-12 moduli (skat att. 3.9.) ir jāievieto un jāpielodē kontaktu
- 
+## 3.3.6. HC-12 radio moduļa uzstādīšana
+
+Sagatavotais HC-12 modulis (skat. Att. 3.9) ir jāievieto un jāpielodē kontaktu rindā, kas atrodas zem Arduino moduļa vietas, tieši blakus **J5** kontaktu rindai (skat. Att. 3.10).
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d6885348-0ce7-4d58-8c51-757ec3535442" width="400" />
+  <br>
+  <em>Att. 3.9. HC-12 modulis pirms uzstādīšanas</em>
+</p>
+
+### Montāžas novietojums
+HC-12 modulis ir jānovieto tā, lai tā korpuss atrastos virs iepriekš uzstādītā TP4056 lādēšanas moduļa (skat. Att. 3.11). 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ab8adbaa-69f3-43e1-9a6c-b99c97ac8571" width="400" />
+  <br>
+  <em>Att. 3.10. HC-12 moduļa pieslēgvietas (atzīmētas ar sarkanu)</em>
+</p>
+
+> [!IMPORTANT]
+> Pirms lodēšanas pārliecinieties, ka TP4056 modulis ir kārtīgi izolēts ar lenti, kā aprakstīts iepriekšējā solī. HC-12 modulis fiziski atradīsies tieši virs tā, tāpēc ciešs kontakts bez izolācijas var izraisīt īssavienojumu.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fdf5f86a-19bf-42da-a91f-711042450277" width="400" />
+  <br>
+  <em>Att. 3.11. Pareizi ielodēts HC-12 modulis virs lādēšanas plates</em>
+</p>
+
+
+
+---

@@ -23,7 +23,7 @@
 
 * 4.4.1. [EC-sensora kalibrācija](EC-Kalibrēšana-rutīna)
 * 4.5. [SH-sensors](4.5-SH-sensors)
-* 4.5.1 [SH-sensors- pielikums](4.5.1 pielikums kalibrācija)
+* 4.5.1 [SH-sensors- pielikums](4.5.1-pielikums-kalibrācija)
 ## 5. [Releju moduļa izstrāde](Releju-moduļa-izstrāde)
 
 ## 6. [Sistēmas ekspluatācija](Sistēmasiekspluatācija)

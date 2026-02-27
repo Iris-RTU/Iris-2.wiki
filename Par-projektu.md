@@ -58,11 +58,11 @@ kur,
     satur papildus radiomoduļus bezvadu sakariem ar sensoriem
 
 -   *SENSORI* -- bezvadu sakaru IoT sensoru sistēma, ieskaitot:
-       * CV -- jauns datorredzes sensors, kaitniecisko kukaiņu atpazīšanai un uzskaitei;
-       * SH -- augsnes mitruma sensors;
-       * TH -- gaisa temperatūras un mitruma sensors;
-       * THCO2 -- gaisa temperatūras, mitruma un CO2 sensors;
-       * PH -- laistīšanas šķīduma PH sensors;
+       * *CV* -- jauns datorredzes sensors, kaitniecisko kukaiņu atpazīšanai un uzskaitei;
+       * *SH* -- augsnes mitruma sensors;
+       * *TH* -- gaisa temperatūras un mitruma sensors;
+       * *THCO2* -- gaisa temperatūras, mitruma un CO2 sensors;
+       * *PH* -- laistīšanas šķīduma PH sensors;
        * *EC* -- laistīšanas šķīduma EC sensors.
 
 -   *VADĪBA (RELEJU)* -- slodzes vadības releju shēma.
@@ -160,7 +160,7 @@ kur,
 -   *Releju modulis* -- releju grupa slodzes vadībai ar *NO/NC*
     kontaktiem,
 
--   Radiomodulis – vadības signālu saņemšanai un nosūtīošanai uz vadības centru bezvadu sakaru kanālā.
+-   *Radiomodulis* – vadības signālu saņemšanai un nosūtīošanai uz vadības centru bezvadu sakaru kanālā.
 
 IRIS-2 sistēma papildus tiek nodrošināta ar konfigurējamu intuitīvo
 lietotāju saskarni, ar kuras palīdzību lokāli vai attālināti lietotajam

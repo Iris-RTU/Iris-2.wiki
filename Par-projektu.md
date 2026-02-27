@@ -57,8 +57,13 @@ kur,
 -   *CENTRĀLĀ IEKĀRTA* -- ir uz vienplates datora bāzēta shēma, kura
     satur papildus radiomoduļus bezvadu sakariem ar sensoriem
 
--   *SENSORI* -- bezvadu sakaru IoT sensoru sistēma, ieskaitot jaunus
-    datorredzes (CV) sensorus, augsnes RH sesnorus u.c.
+-   *SENSORI* -- bezvadu sakaru IoT sensoru sistēma, ieskaitot:
+       * CV – jauns datorredzes sensors, kaitniecisko kukaiņu atpazīšanai un uzskaitei;
+       * SH – augsnes mitruma sensors;
+       * TH – gaisa temperatūras un mitruma sensors;
+       * THCO2 – gaisa temperatūras, mitruma un CO2 sensors;
+       * PH – laistīšanas šķīduma PH sensors;
+       * EC – laistīšanas šķīduma EC sensors.
 
 -   *VADĪBA (RELEJU)* -- slodzes vadības releju shēma.
 
@@ -126,19 +131,17 @@ kur,
 -   *Sensors* -- sensors konkrētajā sensora modulī (gaisa TH, *THCO2*,
     PH, EC, augsnes mitruma SH utt.),
 
--   *Radiomodulis* -- radiomodulis datu pārsūtīšanai ar darba frekvenci
-    2.4GHz vai 433MHz,
+-   *Radiomodulis* -- radiomodulis datu pārsūtīšanai ar darba frekvenci 433MHz;
 
 -   *Akumulatoru baterija* -- akumulatoru baterija sensoru moduļa
     energoneatkarīgai barošanai vismaz vienas sezonas garumā,
+
+-   Baterijas uzlādes/aizsardzības modulis,
 
 -   *Saules panelis* -- opcionāls saules paneļa elements ar atbilstošo
     kontroles shēmu akumulatoru baterijas uzlādei, nodrošinot ilgāku
     laika period starp akumulatoru bateriju nomaiņu vai uzlādi.
 
--   *Barošanas stabilizācijas shēma* -- opcionāla shēma barošanas
-    sprieguma nodrošināšanai nepieciešamajā līmenī atsevišķiem shēmas
-    elementiem.
 
 Slodzes vadībai attiecīgi tiek izmantots releju modulis, kas tiek
 veidots pēc sekojošas funkcionālās blokshēmas (att. 4.).
@@ -155,7 +158,9 @@ kur,
     bloks no elektriskā tīkla sprieguma,
 
 -   *Releju modulis* -- releju grupa slodzes vadībai ar *NO/NC*
-    kontaktiem.
+    kontaktiem,
+
+-   Radiomodulis – vadības signālu saņemšanai un nosūtīošanai uz vadības centru bezvadu sakaru kanālā.
 
 IRIS-2 sistēma papildus tiek nodrošināta ar konfigurējamu intuitīvo
 lietotāju saskarni, ar kuras palīdzību lokāli vai attālināti lietotajam

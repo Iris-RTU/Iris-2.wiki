@@ -52,6 +52,7 @@ no kuriem:
 <img width="3100" height="550" src="https://github.com/user-attachments/assets/8015343a-c3e7-40e7-9f99-8d377f7e7ca9" />
 **Att. 1. IRIS-2 funkcionālā blokshēma**
 
+
 kur,
 
 -   *CENTRĀLĀ IEKĀRTA* -- ir uz vienplates datora bāzēta shēma, kura
@@ -82,6 +83,7 @@ diagrammā (att. 2.).
 
 <img width="3100" height="460" alt="2" src="https://github.com/user-attachments/assets/654d13cf-c42f-44f7-9f22-87a40a87e3b9" />
 **Att. 2. IRIS-2 datu plūsmas diagramma**
+
 
 kur,
 
@@ -121,6 +123,7 @@ mainot tikai sensoru elementus. Funkcionālā blokshēma attēlota zemāk
 <img width="2148" height="360" alt="3" src="https://github.com/user-attachments/assets/5c1c628b-b249-41e9-945b-1e4ed46ee225" />
 **Att. 3. IRIS-2 sistēmas *IoT* sensora funkcionālā blokshēma**
 
+
 kur,
 
 -   *MK* -- vadības mikrokontrolleris,
@@ -149,6 +152,7 @@ veidots pēc sekojošas funkcionālās blokshēmas (att. 4.).
 <img width="2148" height="390" alt="4" src="https://github.com/user-attachments/assets/6d42b7f8-7a6e-4857-9fb8-d1435de2b851" />
 **Att. 4. IRIS-2 sistēmas slodzes vadības releju moduļa funkcionālā
 blokshēma**
+
 
 kur,
 

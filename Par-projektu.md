@@ -50,7 +50,6 @@ no kuriem:
     sildītāji utml).
 
 <img width="3046" height="550" src="https://github.com/user-attachments/assets/8015343a-c3e7-40e7-9f99-8d377f7e7ca9" />
-
 **Att. 1. IRIS-2 funkcionālā blokshēma**
 
 kur,
@@ -77,7 +76,6 @@ programmnodrošinājums, kas redzami zemāk piedāvātajā datu plūsmas
 diagrammā (att. 2.).
 
 <img width="3046" height="510" alt="2" src="https://github.com/user-attachments/assets/654d13cf-c42f-44f7-9f22-87a40a87e3b9" />
-
 **Att. 2. IRIS-2 datu plūsmas diagramma**
 
 kur,
@@ -115,7 +113,7 @@ kur,
 mainot tikai sensoru elementus. Funkcionālā blokshēma attēlota zemāk
 (att. 3.).
 
-<img width="2148" height="500" alt="3" src="https://github.com/user-attachments/assets/acf258ac-427c-4b3a-973a-3c078d6f3a78" />
+<img width="2148" height="500" alt="3" src="https://github.com/user-attachments/assets/5c1c628b-b249-41e9-945b-1e4ed46ee225" />
 **Att. 3. IRIS-2 sistēmas *IoT* sensora funkcionālā blokshēma**
 
 kur,
@@ -145,8 +143,7 @@ kur,
 Slodzes vadībai attiecīgi tiek izmantots releju modulis, kas tiek
 veidots pēc sekojošas funkcionālās blokshēmas (att. 4.).
 
-<img width="2002" height="480" alt="4" src="https://github.com/user-attachments/assets/a2f3ea47-49ff-45dd-bcc9-0ea4a65f5901" />
-
+<img width="2002" height="480" alt="4" src="https://github.com/user-attachments/assets/6d42b7f8-7a6e-4857-9fb8-d1435de2b851" />
 **Att. 4. IRIS-2 sistēmas slodzes vadības releju moduļa funkcionālā
 blokshēma**
 

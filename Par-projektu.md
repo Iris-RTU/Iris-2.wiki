@@ -76,7 +76,7 @@ Datu plūsmas organizācijai IRIS-2 sistēmā tiek izmantoti elementi un
 programmnodrošinājums, kas redzami zemāk piedāvātajā datu plūsmas
 diagrammā (att. 2.).
 
-<img width="3046" height="510" alt="2" src="https://github.com/user-attachments/assets/520e0717-30d5-459b-a741-21da2ffaf4d1" />
+<img width="3046" height="510" alt="2" src="https://github.com/user-attachments/assets/654d13cf-c42f-44f7-9f22-87a40a87e3b9" />
 
 **Att. 2. IRIS-2 datu plūsmas diagramma**
 

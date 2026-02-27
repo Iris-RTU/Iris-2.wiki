@@ -113,7 +113,7 @@ kur,
 mainot tikai sensoru elementus. Funkcionālā blokshēma attēlota zemāk
 (att. 3.).
 
-<img width="2148" height="450" alt="3" src="https://github.com/user-attachments/assets/5c1c628b-b249-41e9-945b-1e4ed46ee225" />
+<img width="2148" height="420" alt="3" src="https://github.com/user-attachments/assets/5c1c628b-b249-41e9-945b-1e4ed46ee225" />
 **Att. 3. IRIS-2 sistēmas *IoT* sensora funkcionālā blokshēma**
 
 kur,

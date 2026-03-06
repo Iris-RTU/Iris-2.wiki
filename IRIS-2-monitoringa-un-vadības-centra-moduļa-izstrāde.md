@@ -17,7 +17,7 @@ Sistēmas arhitektūra nodrošina datu plūsmu trīs secīgos līmeņos:
 2. **Datu apstrāde:** Pēc Raspberry-Pi datu uztveres, **Node-RED** programmatūra apstrādā ienākošos datus, veicot teksta virkņu sintaktisko analīzi (sadalīšanu strukturētos mainīgajos) un filtrē kļūdainos datus.
 3. **Datu glabāšana un vizualizācija:** Validētie dati tiek nosūtīti uz **InfluxDB** datubāzi pastāvīgai glabāšanai. Vienlaikus šie dati ir uzreiz pieejami, lai tos apskatītu. **Grafana** vai **Node-RED Dashboard** attēlo tos grafiskā veidā (kā skaitliskas vērtības un laika grafikus) jebkurā pārlūkprogrammā.
 
-[Detalizātāks vadības centra apraksts](Raspberry-PI-vadības-centra-apraksts)
+[Detalizētāks vadības centra apraksts](Raspberry-PI-vadības-centra-apraksts)
 
 # 1.2 Komponenšu saraksts
 
@@ -228,7 +228,7 @@ Noklusējuma parole:
 administrator
 ```
 
-[Detalizātāks vadības centra apraksts](Raspberry-PI-vadības-centra-apraksts)
+[Detalizētāks vadības centra apraksts](Raspberry-PI-vadības-centra-apraksts)
 
 
 

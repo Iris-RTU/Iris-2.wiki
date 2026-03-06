@@ -40,9 +40,9 @@ Sistēmas arhitektūra nodrošina datu plūsmu trīs secīgos līmeņos:
 
 
 
-* 1.4.1 [Image faila uzprogrammēšana uz SD kartes](Image-faila-uzprogrammēšana)
+* 1.4.1 Image faila uzprogrammēšana uz SD kartes
 
-# SD kartes uzprogrammēšana izmantojot gatavu image failu
+### SD kartes uzprogrammēšana izmantojot gatavu image failu
 
 ## Vajadzīgā programmatūra
 Noklikšķinot uz zilās saites atvērsies balenaEtcher mājaslapa.
@@ -99,9 +99,9 @@ Jāizņem SD karte un jāieliek Raspberry PI
 
 
 
-* 1.4.2 [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)
+* 1.4.2 Kā uzstādīt Raspberry PI
 
-# Raspberry PI uzstādīšana izmantojot gatavu image failu
+### Raspberry PI uzstādīšana izmantojot gatavu image failu
 
 ieliek uzprogrammēto SD karti Raspberry PI
 
@@ -201,8 +201,6 @@ sudo reboot
 
 Un Izspraust ethernet vadu no Raspberry PI un datora
 
-### Node-RED pamācība:
-[Īsa Node-RED pamācība](Node-RED-pamācība)
 
 
 
@@ -213,7 +211,7 @@ Un Izspraust ethernet vadu no Raspberry PI un datora
 
 
 
-* 1.4.3 [Īsa Node-RED pamācība](Node-RED-pamācība)
+* 1.4.3 Īsa Node-RED pamācība
 
 Node-RED dashboard var pieslēgties atverot interneta pārlūku vietnē
 ### http://iris:1880/ui
@@ -228,7 +226,36 @@ Node-RED dashboard var pieslēgties atverot interneta pārlūku vietnē
 
 
 #### Kā nolādēt csv failu ar datiem
-[Grafana pamācība](Grafana-pamācība)
+
+Atverot Grafana caur saiti http://iris:3000 nospiest kreisajā pusē uz `Dashboards`
+
+<img alt="image" src="https://github.com/user-attachments/assets/b2c5647e-7f06-4f04-b77c-6a154b96bcf5" />
+
+Tad atvērt savu dashboard (noklusējumā `New dashboard`)
+
+<img alt="image" src="https://github.com/user-attachments/assets/6377e775-97f2-4ad8-a9f5-d22a7886ce05" />
+
+Augšā izvēlēties kādus datus vēlas iegūt pamainot mainīgos
+
+<img alt="image" src="https://github.com/user-attachments/assets/0d216e52-c786-45a2-af9d-65656abd993d" />
+
+Tad nospiest uz trīs punktiņiem savā izvēlētajā grafikā un `Inspect` un `Data`
+
+<img alt="image" src="https://github.com/user-attachments/assets/fa8a07ad-d718-4225-a544-4e446adbe364" />
+
+Tālāk var izvēlēties kādus datus precīzāk vajag un kā tos noformatēt
+
+<img alt="image" src="https://github.com/user-attachments/assets/ee574ef6-5479-4623-877d-4cde8f975461" />
+
+Nospied `Download CSV` un gatavs :)
+
+
+
+
+
+
+
+
 
 ### Advancētākas Raspberry PI pamācības
 > **Nav paredzēts Lietotājam** 

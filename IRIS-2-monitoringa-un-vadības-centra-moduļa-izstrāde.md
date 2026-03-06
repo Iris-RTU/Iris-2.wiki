@@ -11,270 +11,241 @@ IRIS-2 projektā Vadības centrs ir centrālais sistēmas mezgls (Gateway), kas 
 
 ## 1.1.2 Kāpēc tas ir vajadzīgs?
 Sistēmā, kurā sensoru moduļi ir izvietoti attālināti un darbojas autonomi, Vadības centrs pilda trīs pamatfunkcijas:
-- **Datu apkopošana:** Sistēma automātiski vāc mērījumus no vairākiem neatkarīgiem sensoriem, novēršot nepieciešamību fiziski piekļūt katram sensoram, lai nolasītu datus.
-- **Vēsturisko datu uzkrāšana:** Vadības centrs saglabā saņemtos mērījumus **InfluxDB** datubāzē. Tas ļauj apskatīt datus ar precīzu laika zīmogu no jebkura laika un veikt parametru analīzi ilgtermiņā, identificējot izmaiņu tendences.
-- **Attālināta uzraudzība:** Visai sistēmai iespējams piekļūt attālināti caur internetu, izmantojot **Tailscale** VPN risinājumu, kas ļauj operatoram uzraudzīt sistēmas stāvokli un sensoru rādījumus no jebkura datora vai telefona neatkarīgi no atrašanās vietas.
-
-## 1.1.3 Darbības princips
-Sistēmas arhitektūra nodrošina datu plūsmu trīs secīgos līmeņos:
-1. **Datu uztveršana:** Notiek izmantojot **HC-12** radio moduli caur seriālo (UART) saskarni. Raspberry Pi uztver datus, ko 433.4—473.0MHz frekvencē pārraida sensoru moduļi.
-2. **Datu apstrāde:** Pēc datu saņemšanas **Node-RED** programmatūra apstrādā ienākošos datus, veicot teksta virkņu sintaktisko analīzi un filtrējot kļūdainos datus.
-3. **Datu glabāšana un vizualizācija:** Validētie dati tiek nosūtīti uz **InfluxDB** datubāzi pastāvīgai glabāšanai. **Grafana** vai **Node-RED Dashboard** attēlo tos grafiskā veidā jebkurā pārlūkprogrammā.
-
-[Detalizētāks vadības centra apraksts](Raspberry-PI-vadības-centra-apraksts)
+- **Datu apkopošana:** Sistēma automātiski vāc mērījumus no vairākiem neatkarīgiem sensoriem, novēršot nepieciešamību fiziski piekļūt katram sensoram.
+- **Vēsturisko datu uzkrāšana:** Vadības centrs saglabā mērījumus **InfluxDB** datubāzē. Tas ļauj apskatīt datus ar precīzu laika zīmogu un veikt analīzi ilgtermiņā.
+- **Attālināta uzraudzība:** Sistēmai iespējams piekļūt caur internetu, izmantojot **Tailscale** VPN risinājumu, kas ļauj uzraudzīt sensorus no jebkuras vietas pasaulē.
 
 # 1.2 Komponenšu saraksts
 
 | Komponente | Daudzums | Apraksts un Piezīmes |
 | :--- | :---: | :--- |
-| **Raspberry Pi "Starter Kit"** | 1 | Ieteicams **Raspberry Pi 4 Model B (4GB)** vai **3B+** komplekts. Komplektā parasti ietilpst: Dators, Korpuss, Dzesēšanas radiatori. *(**Svarīgi:** Ja pērk komponentes atsevišķi, obligāti jānopērk **Barošanas bloks ar vismaz 2.5A (3A priekš Pi 4)** un **MicroSD karte ar vismaz 32GB**)*. |
-| **HC-12 Radio modulis** | 1 | 433MHz raiduztvērējs (SI4463) datu saņemšanai no sensoriem. |
-| **Antena (433MHz)** | 1 | Stabilai sakaru distancei. Var izmantot komplektā esošo atsperi vai ārējo SMA antenu. |
-| **Savienojošie vadi** | 1 kompl. | Tips: **Female-to-Female**. Nepieciešami 5 vadi: VCC, GND, RX, TX un SET (GPIO 18) savienošanai. |
+| **Raspberry Pi "Starter Kit"** | 1 | Ieteicams **Raspberry Pi 4 Model B (4GB)** vai **3B+** komplekts. Tajā ietilpst: Dators, Korpuss, Dzesēšana. *(**Svarīgi:** Ja pērk atsevišķi, nepieciešams **Barošanas bloks vismaz 2.5A (3A priekš Pi 4)** un **MicroSD karte vismaz 32GB**)*. |
+| **HC-12 Radio modulis** | 1 | 433MHz raiduztvērējs datu saņemšanai no sensoriem. |
+| **Antena (433MHz)** | 1 | Stabilai sakaru distancei. Var izmantot atsperi vai ārējo SMA antenu. |
+| **Savienojošie vadi** | 1 kompl. | Tips: **Female-to-Female**. Nepieciešami 5 vadi: VCC, GND, RX, TX un SET savienošanai. |
 
 # 1.3 Vadības centra moduļa izstrāde
 
 <img src="https://github.com/user-attachments/assets/7edb7b3a-a88d-4a90-b3c4-5e25cccd1980" />
 
-**1.3.1. att.** HC-12 radio moduļa savienojuma shēma ar Raspberry Pi.
+<p align="center"><b>1.3.1.1. att.</b> HC-12 radio moduļa un Raspberry Pi savienojuma shēma.</p>
 
 # 1.4 Gatava Raspberry image faila uzstādīšana
 
+Šajā sadaļā tiek veikta sistēmas failu ierakstīšana un Raspberry Pi pirmreizējā konfigurācija.
+
 ## 1.4.1 Image faila uzprogrammēšana uz SD kartes
 
-**1. solis: Programmatūras lejupielāde**
-Tiek atvērta balenaEtcher mājaslapa: https://etcher.balena.io/
+**1. solis: Programmatūras mājaslapas atvēršana**
+Tiek atvērta vietne https://etcher.balena.io/, kurā pieejama programma datu ierakstīšanai SD kartē.
 
 ![image](https://github.com/user-attachments/assets/0edcd067-a09c-41c8-97c3-1c879a52835d)
 
-**1.4.1.1. att.** balenaEtcher mājaslapa.
+<p align="center"><b>1.4.1.1. att.</b> balenaEtcher lejupielādes lapa.</p>
 
-Jāklikšķina uz `Download Etcher` un jāizvēlas atbilstošā versija datoram:
-- Ja izmantotais dators izmanto Windows, jāklikšķina poga pie `Etcher for Windows (x86|x64) (Installer)`.
-- Ja Apple dators ir vecāks par 2020. gadu, jāizvēlas `Etcher for macOS`.
-- Ja Apple dators ir jaunāks par 2020. gadu, jāizvēlas `Etcher for macOS (arm64)`.
-- Ja nav zināms, kāds dators tiek izmantots, ieteicams izvēlēties `Etcher for Windows (x86|x64) (Installer)`.
+**2. solis: Atbilstošās versijas izvēle**
+Jānospiež poga `Download Etcher` un jāizvēlas versija, kas atbilst datoram:
+- Windows lietotājiem: `Etcher for Windows (x86|x64) (Installer)`.
+- Apple datoriem (pēc 2020. gada): `Etcher for macOS (arm64)`.
+- Apple datoriem (pirms 2020. gada): `Etcher for macOS`.
+- Ja datora tips nav zināms, jāizvēlas `Etcher for Windows (x86|x64) (Installer)`.
 
 <img src="https://github.com/user-attachments/assets/11f38fa9-a096-47ce-a44c-7476caa78725" />
 
-**1.4.1.2. att.** Programmatūras versijas izvēles saraksts.
+<p align="center"><b>1.4.1.2. att.</b> Operētājsistēmu izvēles saraksts.</p>
 
-**2. solis: Lejupielādes pabeigšana**
-Jāgaida, līdz balenaEtcher uzstādīšanas programmatūra lejupielādējas datorā.
+**3. solis: Lejupielādes procesa novērošana**
+Jāuzgaida, līdz instalācijas fails pilnībā lejupielādējas datorā.
 
 <img src="https://github.com/user-attachments/assets/26499e69-2fc1-458e-b438-30adce90dfce" />
 
-**1.4.1.3. att.** Lejupielādes progress pārlūkprogrammā.
+<p align="center"><b>1.4.1.3. att.</b> Lejupielādes progress pārlūkprogrammā.</p>
+
+**4. solis: Programmas palaišana**
+Pēc lejupielādes pabeigšanas jānoklikšķina uz faila, lai uzstādītu un atvērtu programmu.
 
 <img alt="image" src="https://github.com/user-attachments/assets/e2171a4b-8d4e-4bdf-a5b8-99ffde69a7c8" />
 
-**1.4.1.4. att.** Pabeigta faila lejupielāde.
+<p align="center"><b>1.4.1.4. att.</b> Pabeigta faila ielāde.</p>
 
-Kad ielāde ir pabeigta, jānoklikšķina uz tikko ielādētā faila, lai to instalētu.
-
-**3. solis: Image faila izvēle**
-Micro SD karte jāievieto datorā. Programmas logā jāizvēlas `Flash from file`.
+**5. solis: Ierakstāmā faila izvēles uzsākšana**
+Micro SD karte tiek ievietota datorā un programmā jānospiež poga `Flash from file`.
 
 ![image](https://github.com/user-attachments/assets/9175e0ce-09c6-4278-a6ca-2a81c0849d75)
 
-**1.4.1.5. att.** balenaEtcher sākuma logs.
+<p align="center"><b>1.4.1.5. att.</b> balenaEtcher sākuma izvēlne.</p>
 
-Jāatrod lejupielādētais fails ar nosaukumu `Iris2.img`.
+**6. solis: Sistēmas attēla atlase**
+Datora mapēs jāatrod lejupielādētais fails `Iris2.img` un jāapstiprina tā izvēle.
 
 ![image](https://github.com/user-attachments/assets/1cabf397-c28b-4c07-8a03-5243124da8b5)
 
-**1.4.1.6. att.** Sistēmas attēla faila izvēle datora mapēs.
+<p align="center"><b>1.4.1.6. att.</b> Faila Iris2.img atlase datorā.</p>
 
-**4. solis: Atmiņas kartes izvēle**
-Jānospiež poga `Select target` un jāatzīmē ievietotā SD karte.
+**7. solis: Atmiņas kartes atlase**
+Jānospiež `Select target` un jāatzīmē ievietotā SD karte kā mērķis informācijas ierakstīšanai.
 
 ![image](https://github.com/user-attachments/assets/da245cb7-3f3e-4af3-8f0f-b8c62d281a36)
 
-**1.4.1.7. att.** SD kartes (mērķa ierīces) izvēle.
+<p align="center"><b>1.4.1.7. att.</b> SD kartes izvēles logs.</p>
 
-**5. solis: Programmēšanas sākšana**
-Jānospiež poga `Flash!` un jāuzgaida, līdz image fails tiek uzprogrammēts uz SD kartes.
+**8. solis: Ierakstīšanas sākšana**
+Jānospiež poga `Flash!`. Jāuzgaida, līdz process beidzas, pēc tam SD karte jāizņem un jāieliek Raspberry PI.
 
 ![image](https://github.com/user-attachments/assets/79b016de-fbbc-4c2a-b2a4-a8f250bef4cb)
 
-**1.4.1.8. att.** Datu rakstīšanas procesa uzsākšana.
-
-Pēc pabeigšanas SD karte jāizņem no datora un jāievieto Raspberry PI datorā.
+<p align="center"><b>1.4.1.8. att.</b> Ierakstīšanas procesa pabeigšana.</p>
 
 ## 1.4.2 Kā uzstādīt Raspberry PI
 
-**1. solis: Fiziskā savienošana**
-SD karte tiek ievietota Raspberry PI. Lai pieslēgtos pirmo reizi, nepieciešams savienot Raspberry PI ar datoru, izmantojot ethernet vadu.
+**9. solis: Ierīces sagatavošana**
+Ierakstītā SD karte tiek ievietota Raspberry PI. Lai veiktu pirmo pieslēgšanos, ar ethernet vadu jāsavieno Raspberry PI tieši ar datoru.
 
-**2. solis: Termināļa atvēršana**
-Datorā jāatver terminālis:
-- Windows meklētājā ieraksta `Command Prompt`.
-- MacOS meklētājā ieraksta `Terminal`.
+**10. solis: Termināļa programmas atvēršana**
+Datorā jāatver komandrindas logs:
+- Windows: meklētājā ieraksta `Command Prompt`.
+- MacOS: meklētājā ieraksta `Terminal`.
 
 <img src="https://github.com/user-attachments/assets/70567d04-0865-4c01-a9ea-e27858f17b30" />
 
-**1.4.2.1. att.** Command Prompt atrašana Windows vidē.
+<p align="center"><b>1.4.2.1. att.</b> Command Prompt atrašana Windows datorā.</p>
 
-<img src="https://github.com/user-attachments/assets/eb40fb4a-e13d-40aa-b53d-3b6201a0b47b" />
-
-**1.4.2.2. att.** Terminal programmas palaišana MacOS vidē.
-
-**3. solis: SSH savienojums**
-Terminālī jāievada sekojoša komanda:
+**11. solis: SSH komandas ievadīšana**
+Melnajā logā jāieraksta sekojoša komanda un jānospiež Enter:
 ```bash
 ssh raspberry@iris
 ```
 
 <img src="https://github.com/user-attachments/assets/f8ce9b38-4423-4448-bea5-623ab82e24d6" />
 
-**1.4.2.3. att.** SSH komandas ievadīšana terminālī.
+<p align="center"><b>1.4.2.2. att.</b> SSH savienojuma izveide.</p>
 
-**4. solis: Paroles ievadīšana**
-Tiek pieprasīta parole (jāievēro lielie burti):
-```text
-Iris2
-```
-Svarīgi ņemt vērā, ka paroles rakstīšanas laikā termināļa logā netiek attēlots neviens simbols (ne punktiņi, ne zvaigznītes). Pēc paroles ierakstīšanas jānospiež Enter.
+**12. solis: Sistēmas paroles ievade**
+Tiek pieprasīta parole: `Iris2`. Jāņem vērā, ka rakstīšanas laikā ekrānā nekas neparādīsies (drošības nolūkos). Jānospiež Enter pēc paroles ievades.
 
 <img src="https://github.com/user-attachments/assets/6fd8523b-e88f-49a2-a2d7-66b7120dcf3e" />
 
-**1.4.2.4. att.** Veiksmīgs pieslēgums Raspberry PI sistēmai.
+<p align="center"><b>1.4.2.3. att.</b> Veiksmīga pieslēgšanās Raspberry PI.</p>
 
-**5. solis: WIFI uzstādīšana**
-Jāievada komanda konfigurācijas rīka palaišanai:
+**13. solis: Konfigurācijas rīka palaišana**
+Lai iestatītu WIFI, jāievada komanda:
 ```bash
 sudo raspi-config
 ```
 
 <img src="https://github.com/user-attachments/assets/153c81fb-bea1-4374-b187-832fed0517bd" />
 
-**1.4.2.5. att.** Konfigurācijas izvēlnes atvēršana.
+<p align="center"><b>1.4.2.4. att.</b> Konfigurācijas rīka sākuma skats.</p>
 
-Izmantojot tastatūras bultiņas un Enter taustiņu:
-1. Jāizvēlas `System Options`.
+**14. solis: Sistēmas opciju izvēle**
+Izmantojot tastatūras bultiņas, jāizvēlas pirmais punkts `1 System Options` un jānospiež Enter.
 
-<img width="1169" height="671" alt="image" src="https://github.com/user-attachments/assets/150f0ac7-3465-48d4-9de8-cc23584d9957" />
+<img width="1169" height="671" src="https://github.com/user-attachments/assets/150f0ac7-3465-48d4-9de8-cc23584d9957" />
 
-**1.4.2.6. att.** Sistēmas iestatījumu sadaļa.
+<p align="center"><b>1.4.2.5. att.</b> Pāreja uz sistēmas iestatījumiem.</p>
 
-2. Jāizvēlas `Wireless LAN`.
+**15. solis: Bezvadu tīkla iestatījumu atvēršana**
+Sarakstā jāizvēlas punkts `S1 Wireless LAN`.
 
-<img width="1102" height="656" alt="image" src="https://github.com/user-attachments/assets/22bc20aa-94fa-4390-a95d-74929f23bc40" />
+<img width="1102" height="656" src="https://github.com/user-attachments/assets/22bc20aa-94fa-4390-a95d-74929f23bc40" />
 
-**1.4.2.7. att.** Bezvadu tīkla izvēle.
+<p align="center"><b>1.4.2.6. att.</b> Wireless LAN sadaļas izvēle.</p>
 
-3. Jāievada WIFI tīkla nosaukums (SSID).
+**16. solis: WIFI tīkla nosaukuma ievade**
+Jāievada precīzs mājas WIFI tīkla nosaukums (SSID) un jānospiež Enter.
 
-<img width="828" height="560" alt="image" src="https://github.com/user-attachments/assets/39b38567-46c9-4237-9541-5e5f4d7bf5d3" />
+<img width="828" height="560" src="https://github.com/user-attachments/assets/39b38567-46c9-4237-9541-5e5f4d7bf5d3" />
 
-**1.4.2.8. att.** Tīkla nosaukuma ievades logs.
+<p align="center"><b>1.4.2.7. att.</b> WIFI nosaukuma (SSID) ierakstīšana.</p>
 
-4. Jāievada WIFI tīkla parole.
+**17. solis: WIFI paroles ievade**
+Jāievada WIFI tīkla parole un jānospiež Enter.
 
-<img width="1007" height="667" alt="image" src="https://github.com/user-attachments/assets/4efb17c3-ef5e-4cd7-923c-0c31d35416e4" />
+<img width="1007" height="667" src="https://github.com/user-attachments/assets/4efb17c3-ef5e-4cd7-923c-0c31d35416e4" />
 
-**1.4.2.9. att.** WIFI paroles ievades logs.
+<p align="center"><b>1.4.2.8. att.</b> WIFI paroles ierakstīšana.</p>
 
-Pēc iestatīšanas jāiziet no izvēlnes, izmantojot pogu `back` vai `esc`. Tagad Raspberry PI ir pieslēgts tīklam un Node-RED dashboard ir pieejams vietnē:
-```text
-http://iris:1880/ui
-```
+**18. solis: Iestatījumu pabeigšana**
+Jānospiež taustiņš `Esc` vai jāizvēlas `Finish`, lai aizvērtu konfigurācijas rīku.
 
----
+## Tailscale instalēšana (Attālinātai piekļuvei)
 
-## Tailscale instalēšana (Neobligāts solis attālinātai piekļuvei)
+**19. solis: Tailscale sagatavošana uz datora**
+Tailscale programmatūra jāuzstāda uz sava datora vai telefona: https://tailscale.com/download.
 
-Šis solis nepieciešams tikai tad, ja vēlas pieslēgties vadības centram attālināti no citas vietas.
-
-**1. solis: Tailscale uz datora**
-Pirms instalēšanas uz Raspberry PI, Tailscale jāuzstāda uz sava datora vai telefona vietnē https://tailscale.com/download.
-
-**2. solis: Instalācija uz Raspberry PI**
-Esošajā terminālī jāievada šāda komanda:
+**20. solis: Instalācijas palaišana uz Raspberry PI**
+Esošajā terminālī jāievada komanda:
 ```bash
 curl -fsSL https://tailscale.com/install.sh | sh
 ```
 
-**3. solis: Autorizācija**
-Ierīce jāpievieno savam profilam ar komandu:
+**21. solis: Autorizācijas uzsākšana**
+Jāievada komanda ierīces pievienošanai profilam:
 ```bash
 sudo tailscale login
 ```
 
-<img width="561" height="232" alt="image" src="https://github.com/user-attachments/assets/96b0a6c9-7cba-4deb-9d03-33a35ea25605" />
-
-**1.4.2.10. att.** Autorizācijas saite ierīces reģistrēšanai.
-
-Jānoklikšķina uz saites un jāielogojas profilā. Pēc veiksmīga ziņojuma Tailscale tiek aktivizēts:
+**22. solis: Ierīces reģistrēšana**
+Jānoklikšķina uz terminālī parādītās saites, jāielogojas savā Tailscale profilā un jāapstiprina ierīces pievienošana. Pēc tam terminālī jāpalaiž:
 ```bash
 sudo tailscale up
 ```
 
-**4. solis: Sistēmas restartēšana**
-Jāveic Raspberry PI restarts un pēc tam ethernet vads var tikt atvienots:
-```bash
-sudo reboot
-```
+<img width="561" height="232" src="https://github.com/user-attachments/assets/96b0a6c9-7cba-4deb-9d03-33a35ea25605" />
 
----
+<p align="center"><b>1.4.2.9. att.</b> Tailscale autorizācijas ziņojums.</p>
 
-## 1.4.3 Datu apskate un lejupielāde
+**23. solis: Sistēmas restarts**
+Jāveic restarts ar komandu `sudo reboot`. Pēc tam ethernet vads var tikt atvienots.
 
-**Kā lejupielādēt CSV failu ar datiem**
+# 1.5 Node-RED un datu apskate
 
-**1. solis: Grafana atvēršana**
-Pārlūkā tiek atvērta vietne `http://iris:3000`. Kreisajā pusē jānospiež uz `Dashboards`.
-
-<img alt="image" src="https://github.com/user-attachments/assets/b2c5647e-7f06-4f04-b77c-6a154b96bcf5" />
-
-**1.4.3.1. att.** Grafana galvenā izvēlne.
-
-**2. solis: Paneļa izvēle**
-Jāatver vēlamais informācijas panelis (piemēram, `New dashboard`).
-
-<img alt="image" src="https://github.com/user-attachments/assets/6377e775-97f2-4ad8-a9f5-d22a7886ce05" />
-
-**1.4.3.2. att.** Dashboards saraksts.
-
-**3. solis: Datu atlase**
-Augšpusē var pamainīt mainīgos, lai atlasītu konkrētus datus.
-
-<img alt="image" src="https://github.com/user-attachments/assets/0d216e52-c786-45a2-af9d-65656abd993d" />
-
-**1.4.3.3. att.** Mainīgo filtri datu atlasei.
-
-**4. solis: Datu pārbaude**
-Pie izvēlētā grafika jānospiež uz trim punktiņiem, pēc tam jāizvēlas `Inspect` un tad `Data`.
-
-<img alt="image" src="https://github.com/user-attachments/assets/fa8a07ad-d718-4225-a544-4e446adbe364" />
-
-**1.4.3.4. att.** Grafika opciju izvēlne.
-
-**5. solis: Lejupielāde**
-Tiek iestatīts vēlamais datu formāts un nospiesta poga `Download CSV`.
-
-<img alt="image" src="https://github.com/user-attachments/assets/ee574ef6-5479-4623-877d-4cde8f975461" />
-
-**1.4.3.5. att.** CSV faila lejupielādes logs.
-
-# 1.5 Node-RED pamācība
-
-Node-RED vadības panelim var pieslēgties vietnē `http://iris:1880/ui`.
-
-Noklusējuma lietotājvārds:
-```text
-admin
-```
-Noklusējuma parole:
-```text
-administrator
-```
+Node-RED panelim var pieslēgties vietnē: `http://iris:1880/ui`
+- Lietotājvārds: `admin`
+- Parole: `administrator`
 
 ![image](https://github.com/user-attachments/assets/101d6437-d50b-4ddc-9477-42d30a90ec22)
 
-**1.5.1. att.** Node-RED autorizācijas logs.
+<p align="center"><b>1.5.1.1. att.</b> Node-RED pieslēgšanās logs.</p>
 
-[Detalizētāks vadības centra apraksts](Raspberry-PI-vadības-centra-apraksts)
+## Kā lejupielādēt CSV failu ar mērījumiem
+
+**24. solis: Grafana sistēmas atvēršana**
+Interneta pārlūkā jādodas uz adresi `http://iris:3000`. Kreisajā rīkjoslā jānospiež uz `Dashboards`.
+
+<img src="https://github.com/user-attachments/assets/b2c5647e-7f06-4f04-b77c-6a154b96bcf5" />
+
+<p align="center"><b>1.5.1.2. att.</b> Pāreja uz datu paneļiem Grafana vidē.</p>
+
+**25. solis: Informācijas paneļa izvēle**
+Sarakstā jānoklikšķina uz vēlamā paneļa (piemēram, `New dashboard`).
+
+<img src="https://github.com/user-attachments/assets/6377e775-97f2-4ad8-a9f5-d22a7886ce05" />
+
+<p align="center"><b>1.5.1.3. att.</b> Dashboards izvēles saraksts.</p>
+
+**26. solis: Datu filtrēšana**
+Augšējā rīkjoslā jāizvēlas parametri (sensors, datu tips), kurus nepieciešams eksportēt.
+
+<img src="https://github.com/user-attachments/assets/0d216e52-c786-45a2-af9d-65656abd993d" />
+
+<p align="center"><b>1.5.1.4. att.</b> Grafana filtru izmantošana.</p>
+
+**27. solis: Datu pārbaudes opcijas atvēršana**
+Pie konkrētā grafika jānospiež uz trim punktiņiem, jāizvēlas `Inspect` un tad `Data`.
+
+<img src="https://github.com/user-attachments/assets/fa8a07ad-d718-4225-a544-4e446adbe364" />
+
+<p align="center"><b>1.5.1.5. att.</b> Funkcijas Inspect Data atrašana.</p>
+
+**28. solis: CSV faila lejupielāde**
+Atvērtajā logā jānospiež poga `Download CSV`. Dati tiks saglabāti datorā tabulas formātā.
+
+<img src="https://github.com/user-attachments/assets/ee574ef6-5479-4623-877d-4cde8f975461" />
+
+<p align="center"><b>1.5.1.6. att.</b> Lejupielādes poga Grafana vidē.</p>
+
+---
 
 ### Advancētākas Raspberry PI pamācības
 > **Nav paredzēts Lietotājam**

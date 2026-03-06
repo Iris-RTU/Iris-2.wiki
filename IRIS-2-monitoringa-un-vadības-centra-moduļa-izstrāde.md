@@ -31,7 +31,7 @@ Sistēmas arhitektūra nodrošina datu plūsmu trīs secīgos līmeņos:
 <img src="https://github.com/user-attachments/assets/7edb7b3a-a88d-4a90-b3c4-5e25cccd1980" />
 
 
-### 1.4 Gatava Raspberry image faila uzstādīšana:
+# 1.4 Gatava Raspberry image faila uzstādīšana:
 
 
 

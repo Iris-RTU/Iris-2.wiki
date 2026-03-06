@@ -88,7 +88,7 @@ Beigās jānospiež `Flash!` un jāgaida līdz image fails uzprogrammējas uz SD
 
 Jāizņem SD karte un jāieliek Raspberry PI
 
-### Tālāk dodies uz [Kā uzstādīt Raspberry PI](Raspberry-PI-uzstādīšana)
+### Tālāk dodies uz `Kā uzstādīt Raspberry PI`
 
 
 

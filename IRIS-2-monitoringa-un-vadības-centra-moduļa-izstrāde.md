@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/5dff4326-c6cd-4c48-b412-888f6e753b42)
 
-**1.1.1. att.** IRIS-2 vadības centra sistēmas mezgls.
+<p align="center"><b>1.1.1. att.</b> IRIS-2 vadības centra sistēmas mezgls.</p>
 
 # 1.1 Īss apraksts par Raspberry PI vadības centru
 

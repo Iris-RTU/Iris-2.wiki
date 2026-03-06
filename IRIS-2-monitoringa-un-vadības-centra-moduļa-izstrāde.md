@@ -218,23 +218,6 @@ Un Izspraust ethernet vadu no Raspberry PI un datora
 
 ## 1.4.3 Īsa Node-RED pamācība
 
-Node-RED dashboard var pieslēgties atverot interneta pārlūku vietnē
-### http://iris:1880/ui
-
-Noklusējuma username:
-```
-Admin
-```
-
-Noklusējuma parole:
-```
-administrator
-```
-
-[Detalizētāks vadības centra apraksts](Raspberry-PI-vadības-centra-apraksts)
-
-
-
 
 
 
@@ -265,9 +248,24 @@ Tālāk var izvēlēties kādus datus precīzāk vajag un kā tos noformatēt
 Nospied `Download CSV` un gatavs :)
 
 
+# 1.5 Node-RED pamācība
+Node-RED dashboard var pieslēgties atverot interneta pārlūku vietnē
+### http://iris:1880/ui
+
+Noklusējuma username:
+```
+admin
+```
+
+Noklusējuma parole:
+```
+administrator
+```
+
+![image](https://github.com/user-attachments/assets/101d6437-d50b-4ddc-9477-42d30a90ec22)
 
 
-
+[Detalizētāks vadības centra apraksts](Raspberry-PI-vadības-centra-apraksts)
 
 
 

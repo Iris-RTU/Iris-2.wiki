@@ -128,10 +128,13 @@ ssh raspberry@iris
 
 <img src="https://github.com/user-attachments/assets/f8ce9b38-4423-4448-bea5-623ab82e24d6" />
 
-Ievada paroli (**Jāievēro lielie burti**)
+Ievada paroli (**Jāievēro lielie burti**)  
+Ievadot paroli, ekrānā nekas nerādīsies (ne zvaigznītes, ne punktiņi) – tas ir drošības dēļ. Vienkārši ierakstiet paroli līdz galam un spiediet Enter.
 ```
 Iris2
 ```
+
+
 
 <img src="https://github.com/user-attachments/assets/6fd8523b-e88f-49a2-a2d7-66b7120dcf3e" />
 

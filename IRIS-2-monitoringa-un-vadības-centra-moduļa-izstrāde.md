@@ -1,4 +1,6 @@
 ## Raspberry PI vadības centra pamācība
+![image](https://github.com/user-attachments/assets/5dff4326-c6cd-4c48-b412-888f6e753b42)
+
 # 1.1 Īss apraksts par Raspberry PI vadības centru
 ## 1.1.1 Kas ir vadības centrs?
 IRIS-2 projektā Vadības centrs ir centrālais sistēmas mezgls (Gateway), kas realizēts uz **Raspberry Pi vienplates datora** bāzes. Tas apvieno bezvadu komunikācijas radio moduļus un datu apstrādes programmatūru. Vadības centrs darbojas kā serveris, kas nodrošina sensoru datu saņemšanu, apstrādi, glabāšanu un nodrošina lietotājam grafisko atgriezenisko saikni.

@@ -1,15 +1,15 @@
 ## Raspberry PI vadības centra pamācība
-### 1.1 Īss apraksts par Raspberry PI vadības centru
-### 1.1.1 Kas ir vadības centrs?
+# 1.1 Īss apraksts par Raspberry PI vadības centru
+## 1.1.1 Kas ir vadības centrs?
 IRIS-2 projektā Vadības centrs ir centrālais sistēmas mezgls (Gateway), kas realizēts uz **Raspberry Pi vienplates datora** bāzes. Tas apvieno bezvadu komunikācijas radio moduļus un datu apstrādes programmatūru. Vadības centrs darbojas kā serveris, kas nodrošina sensoru datu saņemšanu, apstrādi, glabāšanu un nodrošina lietotājam grafisko atgriezenisko saikni.
 
-### 1.1.2 Kāpēc tas ir vajadzīgs?
+## 1.1.2 Kāpēc tas ir vajadzīgs?
 Sistēmā, kurā sensoru moduļi ir izvietoti attālināti un darbojas autonomi, Vadības centrs pilda trīs pamatfunkcijas:
 - **Datu apkopošana:** Sistēma automātiski vāc mērījumus no vairākiem neatkarīgiem sensoriem, novēršot nepieciešamību fiziski piekļūt katram sensoram, lai nolasītu datus.
 - **Vēsturisko datu uzkrāšana:** Vadības centrs saglabā saņemtos mērījumus **InfluxDB** laika rindu datubāzē. Tas ļauj apskatīt datus ar precīzu laika zīmogu no jebkura laika un ļauj veikt parametru analīzi ilgtermiņā, identificējot izmaiņu tendences, ko nav iespējams izdarīt ar momentānajiem rādījumiem.
 - **Attālināta uzraudzība:** Visai sistēmai iespējams piekļūt attālināti caur internetu, izmantojot **Tailscale** VPN risinājumu, kas ļauj operatoram uzraudzīt sistēmas stāvokli un sensoru rādījumus no jebkura datora vai telefona neatkarīgi no atrašanās vietas.
 
-### 1.1.3 Darbības princips
+## 1.1.3 Darbības princips
 Sistēmas arhitektūra nodrošina datu plūsmu trīs secīgos līmeņos:
 1. **Datu uztveršana:** Notiek izmantojot **HC-12** radio moduli caur seriālo (UART) saskarni. Raspberry Pi uztver datus, ko 433.4—473.0MHz frekvencē pārraida sensoru moduļi.
 2. **Datu apstrāde:** Pēc Raspberry-Pi datu uztveres, **Node-RED** programmatūra apstrādā ienākošos datus, veicot teksta virkņu sintaktisko analīzi (sadalīšanu strukturētos mainīgajos) un filtrē kļūdainos datus.
@@ -17,7 +17,7 @@ Sistēmas arhitektūra nodrošina datu plūsmu trīs secīgos līmeņos:
 
 [Detalizātāks vadības centra apraksts](Raspberry-PI-vadības-centra-apraksts)
 
-### 1.2 Komponenšu saraksts
+# 1.2 Komponenšu saraksts
 
 | Komponente | Daudzums | Apraksts un Piezīmes |
 | :--- | :---: | :--- |
@@ -26,7 +26,7 @@ Sistēmas arhitektūra nodrošina datu plūsmu trīs secīgos līmeņos:
 | **Antena (433MHz)** | 1 | Lai nodrošinātu stabilu sakaru distanci. Var izmantot komplektā esošo atsperi vai ārējo SMA antenu. |
 | **Savienojošie vadi**<br>*(Jumper wires)* | 1 kompl. | Tips: **Female-to-Female** \.<br>Nepieciešami 5 vadi: VCC, GND, RX, TX un SET (GPIO 18) savienošanai. |
 
-### 1.3 Vadības centra moduļa izstrāde
+# 1.3 Vadības centra moduļa izstrāde
 
 <img src="https://github.com/user-attachments/assets/7edb7b3a-a88d-4a90-b3c4-5e25cccd1980" />
 

@@ -45,6 +45,7 @@ Lai dators varētu darboties, tam ir nepieciešama MicroSD karte ar uzstādītu 
 Dodies uz vietni [https://etcher.balena.io/](https://etcher.balena.io/). Tā ir programma, kas droši pārkopēs nepieciešamos failus uz SD karti.
 
 ![image](https://github.com/user-attachments/assets/0edcd067-a09c-41c8-97c3-1c879a52835d)
+
 *1.4.1. att. balenaEtcher mājaslapas sākums.*
 
 **2. solis: Atbilstošās versijas izvēle**
@@ -54,12 +55,14 @@ Noklikšķini uz pogas `Download Etcher`. Tev jāizvēlas versija, kas atbilst t
 *   Ja tev ir vecāks **Apple (Mac)**: Izvēlies `Etcher for macOS`.
 
 <img src="https://github.com/user-attachments/assets/11f38fa9-a096-47ce-a44c-7476caa78725" />
+
 *1.4.2. att. Lejupielādes versiju saraksts.*
 
 **3. solis: Programmas instalēšana**
 Kad fails ir lejupielādēts, atver to un seko norādēm, lai uzstādītu programmu savā datorā.
 
 <img src="https://github.com/user-attachments/assets/26499e69-2fc1-458e-b438-30adce90dfce" />
+
 *1.4.3. att. Lejupielādes progress pārlūkprogrammā.*
 
 **4. solis: SD kartes sagatavošana**
@@ -69,21 +72,25 @@ Ievieto MicroSD karti sava datora karšu lasītājā. Ja tavam datoram nav tāda
 Atver programmu balenaEtcher un nospied pogu `Flash from file`. Atrod datorā lejupielādēto failu ar nosaukumu `Iris2.img`.
 
 ![image](https://github.com/user-attachments/assets/9175e0ce-09c6-4278-a6ca-2a81c0849d75)
+
 *1.4.4. att. Pirmā darbība – faila izvēle.*
 
 ![image](https://github.com/user-attachments/assets/1cabf397-c28b-4c07-8a03-5243124da8b5)
+
 *1.4.5. att. Iris2.img faila meklēšana datorā.*
 
 **6. solis: SD kartes (mērķa) izvēle**
 Nospied pogu `Select target`. Izvēlnē atzīmē savu SD karti. **Uzmanību:** Pārliecinies, ka izvēlies pareizo disku, jo visi dati tajā tiks izdzēsti.
 
 ![image](https://github.com/user-attachments/assets/da245cb7-3f3e-4af3-8f0f-b8c62d281a36)
+
 *1.4.6. att. SD kartes izvēles logs.*
 
 **7. solis: Ierakstīšanas sākšana**
 Nospied pogu `Flash!`. Programma sāks rakstīt datus uz karti. Tas var aizņemt dažas minūtes. Kad process beidzas, izņem karti no datora.
 
 ![image](https://github.com/user-attachments/assets/79b016de-fbbc-4c2a-b2a4-a8f250bef4cb)
+
 *1.4.7. att. Rakstīšanas procesa pabeigšana.*
 
 ---
@@ -101,6 +108,7 @@ Lai dotu komandas Raspberry Pi, tev datorā jāatver īpašs logs:
 *   **Mac:** Meklētājā ieraksti `Terminal` un nospied Enter.
 
 <img src="https://github.com/user-attachments/assets/70567d04-0865-4c01-a9ea-e27858f17b30" />
+
 *1.4.8. att. Programmas "Command Prompt" atrašana Windows datorā.*
 
 **3. solis: Pieslēgšanās ierīcei**
@@ -108,6 +116,7 @@ Melnajā logā ieraksti sekojošu komandu un nospied Enter:
 `ssh raspberry@iris`
 
 <img src="https://github.com/user-attachments/assets/f8ce9b38-4423-4448-bea5-623ab82e24d6" />
+
 *1.4.9. att. SSH komandas ievadīšana.*
 
 **4. solis: Paroles ievadīšana**
@@ -115,6 +124,7 @@ Tev prasīs paroli. Ieraksti: `Iris2`.
 **Svarīgi:** Rakstot paroli, tu ekrānā neredzēsi nekādas zīmes (ne punktus, ne zvaigznītes). Tas ir drošības standarts. Vienkārši ieraksti paroli un nospied Enter.
 
 <img src="https://github.com/user-attachments/assets/6fd8523b-e88f-49a2-a2d7-66b7120dcf3e" />
+
 *1.4.10. att. Veiksmīga pieslēgšanās Raspberry Pi sistēmai.*
 
 **5. solis: WIFI tīkla iestatīšana**
@@ -122,6 +132,7 @@ Lai Raspberry Pi darbotos bez vada, mums jāsavieno tas ar tavu WIFI. Ieraksti k
 `sudo raspi-config`
 
 <img src="https://github.com/user-attachments/assets/153c81fb-bea1-4374-b187-832fed0517bd" />
+
 *1.4.11. att. Konfigurācijas izvēlnes atvēršana.*
 
 **6. solis: Navigācija izvēlnē**
@@ -133,6 +144,7 @@ Izmanto bultiņas uz tastatūras, lai pārvietotos, un pogu `Enter`, lai apstipr
 5. Kad pabeigts, izvēlies `Finish` vai spied `Esc` taustiņu, lai izietu.
 
 <img width="1169" height="671" src="https://github.com/user-attachments/assets/150f0ac7-3465-48d4-9de8-cc23584d9957" />
+
 *1.4.12. att. Sistēmas iestatījumu izvēle.*
 
 **7. solis: Pārbaude**
@@ -151,6 +163,7 @@ Interneta pārlūkā dodies uz adresi `http://iris:3000`. Kreisajā pusē nospie
 Atrod un nospied uz `New dashboard` (vai sava izveidotā paneļa nosaukuma).
 
 <img alt="image" src="https://github.com/user-attachments/assets/6377e775-97f2-4ad8-a9f5-d22a7886ce05" />
+
 *1.4.13. att. Dashboards saraksts.*
 
 **3. solis: Datu eksportēšana (CSV)**
@@ -160,6 +173,7 @@ Atrod un nospied uz `New dashboard` (vai sava izveidotā paneļa nosaukuma).
 4. Atvērtajā logā nospied zilo pogu `Download CSV`.
 
 <img alt="image" src="https://github.com/user-attachments/assets/fa8a07ad-d718-4225-a544-4e446adbe364" />
+
 *1.4.14. att. Ceļš līdz datu lejupielādei.*
 
 **4. solis: Node-RED lietošana**
@@ -168,6 +182,7 @@ Datu plūsmu vadībai izmanto adresi `http://iris:1880/ui`.
 *   Parole: `administrator`
 
 ![image](https://github.com/user-attachments/assets/101d6437-d50b-4ddc-9477-42d30a90ec22)
+
 *1.4.15. att. Node-RED pieslēgšanās logs.*
 
 

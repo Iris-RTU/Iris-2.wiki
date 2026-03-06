@@ -40,7 +40,7 @@ Sistēmas arhitektūra nodrošina datu plūsmu trīs secīgos līmeņos:
 
 
 
-# * 1.4.1 Image faila uzprogrammēšana uz SD kartes
+## 1.4.1 Image faila uzprogrammēšana uz SD kartes
 
 ### SD kartes uzprogrammēšana izmantojot gatavu image failu
 
@@ -99,7 +99,7 @@ Jāizņem SD karte un jāieliek Raspberry PI
 
 
 
-# * 1.4.2 Kā uzstādīt Raspberry PI
+## 1.4.2 Kā uzstādīt Raspberry PI
 
 ### Raspberry PI uzstādīšana izmantojot gatavu image failu
 
@@ -211,7 +211,7 @@ Un Izspraust ethernet vadu no Raspberry PI un datora
 
 
 
-# * 1.4.3 Īsa Node-RED pamācība
+## 1.4.3 Īsa Node-RED pamācība
 
 Node-RED dashboard var pieslēgties atverot interneta pārlūku vietnē
 ### http://iris:1880/ui

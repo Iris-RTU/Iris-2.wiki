@@ -279,7 +279,17 @@ Ja izvēlējāties moduli lodēt, ievietojiet kontaktu rindas pamatplatē, uzlie
 
 ---
 
-## 3.3.8. Sensora pievienošana un montāža korpusā
+## 3.3.8. Gatavs Arduino Modulis
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/c5f539fa-05b4-4b9d-af9f-b173b94c58eb" width="600" />
+ <br>
+  <em>Att. 3.14. Gatavs Arduino modulis, bez sensora</em>
+</p>
+
+Apsveicu! Jūs esat pabeiguši arduino moduļa izstrādi. turpinājuma tiek raksturots sensora ievietošana korpusā.
+
+## 3.3.9. Sensora pievienošana un montāža korpusā
 
 Galvenā moduļa plate tagad ir pabeigta. Atliek pievienot izvēlēto sensoru un ievietot visu konstrukciju korpusā.
 
@@ -297,7 +307,7 @@ Pirms galīgās montāžas korpusā, pievienojiet nepieciešamo sensoru pamatpla
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0d542448-2b30-4cb1-acaa-9b76125360e4" width="400" />
   <br>
-  <em>Att. 3.14. Sensora moduļa izvietojums un fiksācija korpusā</em>
+  <em>Att. 3.15. Sensora moduļa izvietojums un fiksācija korpusā</em>
 </p>
 
 > [!TIP]

@@ -9,7 +9,7 @@ Arduino IDE ir Arduino mikrokontrollera platformu programmas kodu izstrādes un 
 2. Lejupielādējiet un instalējiet Arduino IDE (vēlams versiju 1.x.x, t.i. kādu no pēdējām pirmās paaudzes pēdējām versijām, jo uz tās pamata sagatavota turpmākā instrukcija).
 
 >[!WARNING]
-`Ir pārbaudītas 1.8.19 un 2.3.8. arduinoIDE versijās, vēlākas versijas iespējams neatbalstīs bibliotēkas, kuras lietotas šajā projektā. 
+Ir pārbaudītas 1.8.19 un 2.3.8. arduinoIDE versijās, vēlākas versijas iespējams neatbalstīs bibliotēkas, kuras lietotas šajā projektā. 
  
 3. Palaidiet Arduino IDE programmatūru pēc tās instalēšanas.
 

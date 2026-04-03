@@ -6,7 +6,7 @@
 * 1.3 [Vadības centra moduļa izstrāde](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde#13-vadības-centra-moduļa-izstrāde)
 * 1.4 [Gatava Raspberry image faila uzstādīšana](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde#14-gatava-raspberry-image-faila-uzstādīšana)
 
-## 3. [Sensoru moduļa pamatplates izstrāde](Funkcionālais-apraksts)
+## 3. [Sensoru moduļa pamatplates izstrāde](Sensoru-moduļa-pamatplates-izstrāde)
 
 * 3.1 [Funkcionālais apraksts](Funkcionālais-apraksts)
 * 3.2 [Komponenšu apraksts un tehniskās prasības](Komponenšu-apraksts-un-tehniskās-prasības)

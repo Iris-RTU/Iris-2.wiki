@@ -83,21 +83,21 @@ Turpiniet ar datu komunikācijas vadu saslēgšanu:
 <p align="center"><b>1.3.1.8. att.</b> Pilnībā pievienoti moduļa vadi.</p>
 
 **6. solis: Ārējā korpusa sagatavošana**
-Sagatavojiet ārējo aizsargkorpusu (zemu IP aizsardzības klases kasti), kurā visa aparatūra tiks ievietota drošai glabāšanai.
+Sagatavojiet ārējo aizsargkorpusu, kurā visa aparatūra tiks ievietota drošai glabāšanai, izurbjot tajā vismaz 5x15mm caurumu, lai varētu izbāzt cauri tam barošanas vadu.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/1bf63e69-b45b-44c1-a2ba-63cd73476aac" />
 </p>
-<p align="center"><b>1.3.1.9. att.</b> Ārējā korpusa sagatavošana.</p>
+<p align="center"><b>1.3.1.9. att.</b> Aizsargkorpuss ar izurbtu caurumu.</p>
 
 **7. solis: Ierīces ievietošana korpusā**
-Ievietojiet Raspberry Pi datoru un pievienoto HC-12 radio moduli korpusā. Ja nepieciešams, izvadiet barošanas kabeli caur attiecīgo atveri.
+Ievietojiet Raspberry Pi vienplates datoru un pievienoto HC-12 radio moduli korpusā. Izvadiet barošanas kabeli caur iepriekš izveidoto atveri.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e1449224-5625-4f71-bc71-ebc97d437389" />
 </p>
 <p align="center"><b>1.3.1.10. att.</b> Ierīces ievietošana korpusā.</p>
 
 **8. solis: Korpusa aizvēršana un montāža**
-Aizveriet un stingri aizskrūvējiet korpusu. Pārliecinieties, ka radio moduļa antena (sarkanais vads) ir izvadīta ārpus korpusa labākai signāla uztveramībai.
+Aizveriet un aizskrūvējiet korpusu. Pārliecinieties, ka radio moduļa antena (sarkanais vads) ir izvadīta ārpus korpusa labākai signāla uztveramībai.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6b8073b8-267b-451f-bee1-1d691740947b" />
 </p>

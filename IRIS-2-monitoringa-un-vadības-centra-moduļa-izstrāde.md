@@ -52,7 +52,7 @@ Sagatavojiet radio moduli, nepieciešamības gadījumā pielodējot vai pieskrū
 <p align="center"><b>1.3.1.4. att.</b> HC-12 radio moduļa sagatavošana.</p>
 
 **3. solis: Savienotājvadu sagatavošana**
-Sagatavojiet piecus *Female-to-Female* (mātīte-mātīte) savienotājvadus moduļa pieslēgšanai pie Pi datora. Ērtībai izmantojiet dažādas krāsas.
+Sagatavojiet piecus *Female-to-Female* savienotājvadus moduļa pieslēgšanai pie Pi datora. Ērtībai izmantojiet dažādas krāsas.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9808f4b8-d3b6-4cd2-bb16-f14f9eefaf58" />
 </p>

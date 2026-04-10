@@ -71,7 +71,7 @@ Savienojiet HC-12 barošanu ar Raspberry Pi (skatīt iepriekšējo tapu/pinu sh�
 Turpiniet ar datu komunikācijas vadu saslēgšanu:
 *   **RXD** uz radio moduļa iet uz **UART TX (Pin 8 / GPIO14)**, izmantojot brūno vadu.
 *   **TXD** uz radio moduļa iet uz **UART RX (Pin 10 / GPIO15)**, izmantojot balto vadu.
-*   **SET** tapu uz radio moduļa pievienojiet pie **GPIO18 (Pin 12)**, izmantojot otru balto (vai pelēko) vadu.
+*   **SET** tapu uz radio moduļa pievienojiet pie **GPIO18 (Pin 12)**, izmantojot otru balto vadu.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5bc772a2-bbc6-413b-83ce-38881a3b2c99" />
 </p>

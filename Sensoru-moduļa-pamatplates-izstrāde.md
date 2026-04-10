@@ -488,7 +488,7 @@ Ir pārbaudītas 1.8.19 un 2.3.8. arduinoIDE versijās, vēlākas versijas iesp�
 
 Programmas koda izstrādes laikā tiek izmantotas vairākas ārējās programmas koda bibliotēkas, kuras jāpievieno kopējam bibliotēku sarakstam, lai piedāvātais programmas kods varētu veiksmīgi tikt kompilēts pirms tā ielādes mikrokontrollerī.
 
-Lai to izpildītu, lejuplādējiet piedāvāto zip arhīvu ar sensora moduļa programmas nepieciešamajām [bibliotēkām](), kā arī moduļa [programatūru](). Lai pievienotu augstāk minētās bibliotēkas sekojiet zemāk redzamajām norādēm:
+Lai to izpildītu, lejuplādējiet piedāvāto zip arhīvu ar sensora moduļa programmas nepieciešamajām [bibliotēkām](https://drive.google.com/drive/folders/1rMFznjIrvcaVPC6IguXVLsZZvadCxQWN), kā arī moduļa [programatūru](). Lai pievienotu augstāk minētās bibliotēkas sekojiet zemāk redzamajām norādēm:
 
 1. Piedāvātajā arhīva .zip mapē atrodiet mapi “libraries”, izpakojiet to un kopējiet tās saturu (mapes ar bibliotēkām) uz:
    - Windows: `Documents\Arduino\libraries\`

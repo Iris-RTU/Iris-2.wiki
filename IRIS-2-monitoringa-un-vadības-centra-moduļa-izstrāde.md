@@ -28,7 +28,7 @@ Sistēmā, kurā sensoru moduļi ir izvietoti attālināti un darbojas autonomi,
 # 1.3 Vadības centra moduļa izstrāde
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7edb7b3a-a88d-4a90-b3c4-5e25cccd1980" />
+  <img src="https://github.com/user-attachments/assets/2f5897b9-399a-4e3e-b177-1e2829a09fb5" />
 </p>
 <p align="center"><b>1.3.1.1. att.</b> HC-12 radio moduļa un Raspberry Pi savienojuma shēma.</p>
 

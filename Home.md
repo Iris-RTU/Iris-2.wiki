@@ -7,9 +7,9 @@
 * 2.4 [Gatava Raspberry image faila uzstādīšana](IRIS-2-monitoringa-un-vadības-centra-moduļa-izstrāde#14-gatava-raspberry-image-faila-uzstādīšana)
 
 ## 3. [Sensoru moduļa pamatplates izstrāde](Sensoru-moduļa-pamatplates-izstrāde)
-* 3.1[Funkcionālais apraksts](Sensoru-moduļa-pamatplates-izstrāde#īss-funkcionāls-apraksts-—-sensora-modulis)
-* 3.2[Komponenšu apraksts un tehniskās prasības](Sensoru-moduļa-pamatplates-izstrāde#1-sensora-moduļa-elektrisko-un-mehānisko-komponenšu-izvēles-un-iegādes-komentāri)
-* 3.3[Moduļa izstrāde, lodēšana, montāža](Sensoru-moduļa-pamatplates-izstrāde#331-arduino-plates-sagatavošana)
+* 3.1 [Funkcionālais apraksts](Sensoru-moduļa-pamatplates-izstrāde#īss-funkcionāls-apraksts-—-sensora-modulis)
+* 3.2 [Komponenšu apraksts un tehniskās prasības](Sensoru-moduļa-pamatplates-izstrāde#1-sensora-moduļa-elektrisko-un-mehānisko-komponenšu-izvēles-un-iegādes-komentāri)
+* 3.3 [Moduļa izstrāde, lodēšana, montāža](Sensoru-moduļa-pamatplates-izstrāde#331-arduino-plates-sagatavošana)
 * 3.4 [Programmēšana un iestatījumi](Sensoru-moduļa-pamatplates-izstrāde#34-programmēšana-un-iestatījumi)
 
 ## 4. [Sensoru izstrāde](Sensoru-izstrāde)

@@ -32,45 +32,76 @@ Sistēmā, kurā sensoru moduļi ir izvietoti attālināti un darbojas autonomi,
 </p>
 <p align="center"><b>1.3.1.1. att.</b> HC-12 radio moduļa un Raspberry Pi savienojuma shēma.</p>
 
-<img alt="pinout" src="https://github.com/user-attachments/assets/6f18476e-ba18-4a79-a520-da80eda325eb" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6f18476e-ba18-4a79-a520-da80eda325eb" />
+</p>
+<p align="center"><b>1.3.1.2. att.</b> Raspberry Pi pinu izkārtojums (Pinout).</p>
 
 **1. solis: Raspberry Pi sagatavošana**
 Sagatavojiet Raspberry Pi vienplates datoru, ievietojot to iekšējā metāla korpusā un pievienojot dzesēšanas ventilatoru pie atbilstošajiem barošanas piniem.
-![1i](https://github.com/user-attachments/assets/aa97d951-6b05-4c22-94fa-961cbeac4395)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/aa97d951-6b05-4c22-94fa-961cbeac4395" />
+</p>
+<p align="center"><b>1.3.1.3. att.</b> Raspberry Pi sagatavošana.</p>
 
 **2. solis: HC-12 radio moduļa sagatavošana**
 Sagatavojiet radio moduli, nepieciešamības gadījumā pielodējot vai pieskrūvējot tam 433MHz antenu (attēlā - sarkanais vads pilda antenas funkciju).
-![2i](https://github.com/user-attachments/assets/c110a731-a99c-4aec-9d50-396a06d017e3)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c110a731-a99c-4aec-9d50-396a06d017e3" />
+</p>
+<p align="center"><b>1.3.1.4. att.</b> HC-12 radio moduļa sagatavošana.</p>
 
 **3. solis: Savienotājvadu sagatavošana**
 Sagatavojiet piecus *Female-to-Female* (mātīte-mātīte) savienotājvadus moduļa pieslēgšanai pie Pi datora. Ērtībai izmantojiet dažādas krāsas.
-![3i](https://github.com/user-attachments/assets/9808f4b8-d3b6-4cd2-bb16-f14f9eefaf58)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9808f4b8-d3b6-4cd2-bb16-f14f9eefaf58" />
+</p>
+<p align="center"><b>1.3.1.5. att.</b> Savienotājvadu sagatavošana.</p>
 
 **4. solis: Barošanas vadu pievienošana**
 Savienojiet HC-12 barošanu ar Raspberry Pi (skatīt iepriekšējo tapu/pinu shēmu):
 *   **VCC** tapu uz radio moduļa pievienojiet pie **3V3 (Pin 1)**, izmantojot sarkano vadu. *Svarīgi: VCC jāvieno tieši pie 3.3V izejas, jo Raspberry Pi GPIO tapiņas strādā un komunicē uz 3 voltiem.*
 *   **GND** tapu uz radio moduļa pievienojiet pie **GND (Pin 6)**, izmantojot melno vadu.
-![4i](https://github.com/user-attachments/assets/6b41e7ff-7ccd-41ab-894b-69265ed3b6ae)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6b41e7ff-7ccd-41ab-894b-69265ed3b6ae" />
+</p>
+<p align="center"><b>1.3.1.6. att.</b> Barošanas vadu pievienošana.</p>
 
 **5. solis: Datu un vadības vadu pievienošana**
 Turpiniet ar datu komunikācijas vadu saslēgšanu:
 *   **RXD** uz radio moduļa iet uz **UART TX (Pin 8 / GPIO14)**, izmantojot brūno vadu.
 *   **TXD** uz radio moduļa iet uz **UART RX (Pin 10 / GPIO15)**, izmantojot balto vadu.
 *   **SET** tapu uz radio moduļa pievienojiet pie **GPIO18 (Pin 12)**, izmantojot otru balto (vai pelēko) vadu.
-![5i](https://github.com/user-attachments/assets/5bc772a2-bbc6-413b-83ce-38881a3b2c99)
-![6i](https://github.com/user-attachments/assets/fb856e4c-bb8f-4e34-96b0-ac789ea9456b)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5bc772a2-bbc6-413b-83ce-38881a3b2c99" />
+</p>
+<p align="center"><b>1.3.1.7. att.</b> Datu un vadības vadu pievienošana.</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fb856e4c-bb8f-4e34-96b0-ac789ea9456b" />
+</p>
+<p align="center"><b>1.3.1.8. att.</b> Pilnībā pievienoti moduļa vadi.</p>
 
 **6. solis: Ārējā korpusa sagatavošana**
 Sagatavojiet ārējo aizsargkorpusu (zemu IP aizsardzības klases kasti), kurā visa aparatūra tiks ievietota drošai glabāšanai.
-![7i](https://github.com/user-attachments/assets/1bf63e69-b45b-44c1-a2ba-63cd73476aac)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1bf63e69-b45b-44c1-a2ba-63cd73476aac" />
+</p>
+<p align="center"><b>1.3.1.9. att.</b> Ārējā korpusa sagatavošana.</p>
 
 **7. solis: Ierīces ievietošana korpusā**
 Ievietojiet Raspberry Pi datoru un pievienoto HC-12 radio moduli korpusā. Ja nepieciešams, izvadiet barošanas kabeli caur attiecīgo atveri.
-![8i](https://github.com/user-attachments/assets/e1449224-5625-4f71-bc71-ebc97d437389)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e1449224-5625-4f71-bc71-ebc97d437389" />
+</p>
+<p align="center"><b>1.3.1.10. att.</b> Ierīces ievietošana korpusā.</p>
 
 **8. solis: Korpusa aizvēršana un montāža**
 Aizveriet un stingri aizskrūvējiet korpusu. Pārliecinieties, ka radio moduļa antena (sarkanais vads) ir izvadīta ārpus korpusa labākai signāla uztveramībai.
-![9i](https://github.com/user-attachments/assets/6b8073b8-267b-451f-bee1-1d691740947b)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6b8073b8-267b-451f-bee1-1d691740947b" />
+</p>
+<p align="center"><b>1.3.1.11. att.</b> Korpusa aizvēršana un montāža.</p>
 
 
 # 1.4 Gatava Raspberry image faila uzstādīšana

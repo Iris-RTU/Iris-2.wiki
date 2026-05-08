@@ -25,6 +25,10 @@ Sistēmā, kurā sensoru moduļi ir izvietoti attālināti un darbojas autonomi,
 | **Antena (433MHz)** | 1 | Stabilai sakaru distancei. Var izmantot atsperi vai ārējo SMA antenu. |
 | **Savienojošie vadi** | 1 kompl. | Tips: **Female-to-Female**. Nepieciešami 5 vadi: VCC, GND, RX, TX un SET savienošanai. |
 
+
+> [!WARNING]  
+> pērkot HC-12 jāpērk no vienas partijas, jaucot HC-12 no dažādiem pārdevējiem ir ievērotas problēmas (pērkot atšķirt ir ļoti grūti, pagaidām vienīgi ievērots uz oscilātora čipa R30 cmH2, otrs 30Mhz, trešais XDL 30.000M. strādā savstarpēji otrais un trešais variants, bet ļoti iespējams tas ir tikai tādēļ ka nāk no viena ražotāja.)
+
 # 2.3 Vadības centra moduļa izstrāde
 
 <p align="center">

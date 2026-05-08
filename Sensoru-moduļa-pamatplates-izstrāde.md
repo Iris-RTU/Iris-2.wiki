@@ -58,6 +58,10 @@ Veidojot bezvadu sensora moduli, pirmām kārtām nepieciešams iegādāties un 
 | Rezistors                                | 33Kom SMD1206                                                                                           | 1      |
 | Tranzistors                              | SMD SOT23 BSS138                                                                                        | 2      |
 | Sensors                                  | (atkarībā kurš – TH, THCO2, SH(augsnes mitruma), PH, EC)                                                | 1      |
+
+> [!WARNING]  
+> pērkot HC-12 jāpērk no vienas partijas, jaucot HC-12 no dažādiem pārdevējiem ir ievērotas problēmas (pērkot atšķirt ir ļoti grūti, pagaidām vienīgi ievērots uz oscilātora čipa R30 cmH2, otrs 30Mhz, trešais XDL 30.000M. strādā savstarpēji otrais un trešais variants, bet ļoti iespējams tas ir tikai tādēļ ka nāk no viena ražotāja.)
+
 >[!NOTE]
 >Papildus pie detaļu saraksta var tikt pieskaitīts ISP (In-System Programming) programmators (skat. att. zemāk), vai kāda no Arduino platformām (piemēram Arduino Nano), kura var tikt izmantota ISP programmatora lomā, lai ielādētu jaunu kodolu mikrokontrolelrī.
 

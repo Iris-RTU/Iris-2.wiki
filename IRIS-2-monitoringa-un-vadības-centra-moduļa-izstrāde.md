@@ -144,11 +144,11 @@ Jāuzgaida, līdz instalācijas fails pilnībā lejupielādējas datorā.
 
 **12. solis: lejuplādēt Iris2 diska failu.**
 
+> [!WARNING]
+Diska image fails ir Liels (30GB). pārliecinaties, pirms lejuplādes, lai datorā pietiktu vietas.
+
 <p align="center">
-```link
-https://failiem.lv/f/2dfbrzrfhnekbs9j
-```
-  https://failiem.lv/f/2dfbrzrfhnekbs9j
+[Iris2 image fails](https://failiem.lv/f/2dfbrzrfhnekbs9j).
 </p>
 <p align="center"><b>2.4.1.4. att.</b> links uz Iris2 image failu.</p>
 

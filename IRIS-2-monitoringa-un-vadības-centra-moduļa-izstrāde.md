@@ -149,7 +149,8 @@ Diska image fails ir Liels (30GB). pārliecinaties, pirms lejuplādes, lai dator
 
 <p align="center">
 Iris2 image faila piekļuves links: https://failiem.lv/f/2dfbrzrfhnekbs9j/
->[linktest](https://failiem.lv/f/2dfbrzrfhnekbs9j)
+
+Image fails atradīsies jūsu lejuplādes mapē, kuru jūsa varēsiet dzēst pēc ielādes raspberry.
 
 **13. solis: Programmas palaišana**
 Pēc lejupielādes pabeigšanas jānoklikšķina uz faila, lai uzstādītu un atvērtu programmu.

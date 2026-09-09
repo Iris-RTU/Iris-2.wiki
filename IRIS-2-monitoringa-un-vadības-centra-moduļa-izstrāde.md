@@ -142,7 +142,7 @@ Jāuzgaida, līdz instalācijas fails pilnībā lejupielādējas datorā.
 </p>
 <p align="center"><b>2.4.1.3. att.</b> Lejupielādes progress pārlūkprogrammā.</p>
 
-**12. solis: lejuplādēt Iris2 diska failu.**]
+**12. solis: lejuplādēt Iris2 diska failu.**
 
 > [!CAUTION]
 Diska image fails ir Liels (30GB). pārliecinaties, pirms lejuplādes, lai datorā pietiktu vietas.

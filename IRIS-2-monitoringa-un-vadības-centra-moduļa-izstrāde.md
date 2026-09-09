@@ -142,6 +142,14 @@ Jāuzgaida, līdz instalācijas fails pilnībā lejupielādējas datorā.
 </p>
 <p align="center"><b>2.4.1.3. att.</b> Lejupielādes progress pārlūkprogrammā.</p>
 
+**12. solis: lejuplādēt Iris2 diska failu.**
+
+<p align="center">
+  https://failiem.lv/f/2dfbrzrfhnekbs9j
+</p>
+<p align="center"><b>2.4.1.4. att.</b> links uz Iris2 image failu.</p>
+
+
 **12. solis: Programmas palaišana**
 Pēc lejupielādes pabeigšanas jānoklikšķina uz faila, lai uzstādītu un atvērtu programmu.
 

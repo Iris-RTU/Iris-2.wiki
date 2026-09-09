@@ -142,18 +142,16 @@ Jāuzgaida, līdz instalācijas fails pilnībā lejupielādējas datorā.
 </p>
 <p align="center"><b>2.4.1.3. att.</b> Lejupielādes progress pārlūkprogrammā.</p>
 
-**12. solis: lejuplādēt Iris2 diska failu.**
+**12. solis: lejuplādēt Iris2 diska failu.**]
 
-> [!WARNING]
+> [!CAUTION]
 Diska image fails ir Liels (30GB). pārliecinaties, pirms lejuplādes, lai datorā pietiktu vietas.
 
 <p align="center">
-Iris2 image fails: https://failiem.lv/f/2dfbrzrfhnekbs9j/
+Iris2 image faila piekļuves links: https://failiem.lv/f/2dfbrzrfhnekbs9j/
+>[linktest](https://failiem.lv/f/2dfbrzrfhnekbs9j)
 
-<p align="center"><b>2.4.1.4. att.</b> links uz Iris2 image failu.</p>
-
-
-**12. solis: Programmas palaišana**
+**13. solis: Programmas palaišana**
 Pēc lejupielādes pabeigšanas jānoklikšķina uz faila, lai uzstādītu un atvērtu programmu.
 
 <p align="center">
@@ -161,7 +159,7 @@ Pēc lejupielādes pabeigšanas jānoklikšķina uz faila, lai uzstādītu un at
 </p>
 <p align="center"><b>2.4.1.4. att.</b> Pabeigta faila ielāde.</p>
 
-**13. solis: Ierakstāmā faila izvēles uzsākšana**
+**14. solis: Ierakstāmā faila izvēles uzsākšana**
 Micro SD karte tiek ievietota datorā un programmā jānospiež poga `Flash from file`.
 
 <p align="center">
@@ -169,7 +167,7 @@ Micro SD karte tiek ievietota datorā un programmā jānospiež poga `Flash from
 </p>
 <p align="center"><b>2.4.1.5. att.</b> balenaEtcher sākuma izvēlne.</p>
 
-**14. solis: Sistēmas attēla atlase**
+**15. solis: Sistēmas attēla atlase**
 Datora mapēs jāatrod lejupielādētais fails `Iris2.img` un jāapstiprina tā izvēle.
 
 <p align="center">
@@ -177,7 +175,7 @@ Datora mapēs jāatrod lejupielādētais fails `Iris2.img` un jāapstiprina tā 
 </p>
 <p align="center"><b>2.4.1.6. att.</b> Faila Iris2.img atlase datorā.</p>
 
-**15. solis: Atmiņas kartes atlase**
+**16. solis: Atmiņas kartes atlase**
 Jānospiež `Select target` un jāatzīmē ievietotā SD karte kā mērķis informācijas ierakstīšanai.
 
 <p align="center">
@@ -185,7 +183,7 @@ Jānospiež `Select target` un jāatzīmē ievietotā SD karte kā mērķis info
 </p>
 <p align="center"><b>2.4.1.7. att.</b> SD kartes izvēles logs.</p>
 
-**16. solis: Ierakstīšanas sākšana**
+**17. solis: Ierakstīšanas sākšana**
 Jānospiež poga `Flash!`. Jāuzgaida, līdz process beidzas, pēc tam SD karte jāizņem un jāieliek Raspberry PI.
 
 <p align="center">
@@ -195,10 +193,10 @@ Jānospiež poga `Flash!`. Jāuzgaida, līdz process beidzas, pēc tam SD karte 
 
 ## 2.4.2 Kā uzstādīt Raspberry PI
 
-**17. solis: Ierīces sagatavošana**
+**18. solis: Ierīces sagatavošana**
 Ierakstītā SD karte tiek ievietota Raspberry PI. Lai veiktu pirmo pieslēgšanos, ar ethernet vadu jāsavieno Raspberry PI tieši ar datoru.
 
-**18. solis: Termināļa programmas atvēršana**
+**19. solis: Termināļa programmas atvēršana**
 Datorā jāatver komandrindas logs:
 - Windows: meklētājā ieraksta `Command Prompt`.
 - MacOS: meklētājā ieraksta `Terminal`.
@@ -208,7 +206,7 @@ Datorā jāatver komandrindas logs:
 </p>
 <p align="center"><b>2.4.2.1. att.</b> Command Prompt atrašana Windows datorā.</p>
 
-**19. solis: SSH komandas ievadīšana**
+**20. solis: SSH komandas ievadīšana**
 Melnajā logā jāieraksta sekojoša komanda un jānospiež Enter:
 ```bash
 ssh raspberry@iris
@@ -219,7 +217,7 @@ ssh raspberry@iris
 </p>
 <p align="center"><b>2.4.2.2. att.</b> SSH savienojuma izveide.</p>
 
-**20. solis: Sistēmas paroles ievade**
+**21. solis: Sistēmas paroles ievade**
 Tiek pieprasīta parole: `Iris2`. Jāņem vērā, ka rakstīšanas laikā ekrānā nekas neparādīsies (drošības nolūkos). Jānospiež Enter pēc paroles ievades.
 
 <p align="center">
@@ -227,7 +225,7 @@ Tiek pieprasīta parole: `Iris2`. Jāņem vērā, ka rakstīšanas laikā ekrān
 </p>
 <p align="center"><b>2.4.2.3. att.</b> Veiksmīga pieslēgšanās Raspberry PI.</p>
 
-**21. solis: Konfigurācijas rīka palaišana**
+**22. solis: Konfigurācijas rīka palaišana**
 Lai iestatītu WIFI, jāievada komanda:
 ```bash
 sudo raspi-config
@@ -238,7 +236,7 @@ sudo raspi-config
 </p>
 <p align="center"><b>2.4.2.4. att.</b> Konfigurācijas rīka sākuma skats.</p>
 
-**22. solis: Sistēmas opciju izvēle**
+**23. solis: Sistēmas opciju izvēle**
 Izmantojot tastatūras bultiņas, jāizvēlas pirmais punkts `1 System Options` un jānospiež Enter.
 
 <p align="center">
@@ -246,7 +244,7 @@ Izmantojot tastatūras bultiņas, jāizvēlas pirmais punkts `1 System Options` 
 </p>
 <p align="center"><b>2.4.2.5. att.</b> Pāreja uz sistēmas iestatījumiem.</p>
 
-**23. solis: Bezvadu tīkla iestatījumu atvēršana**
+**24. solis: Bezvadu tīkla iestatījumu atvēršana**
 Sarakstā jāizvēlas punkts `S1 Wireless LAN`.
 
 <p align="center">
@@ -254,7 +252,7 @@ Sarakstā jāizvēlas punkts `S1 Wireless LAN`.
 </p>
 <p align="center"><b>2.4.2.6. att.</b> Wireless LAN sadaļas izvēle.</p>
 
-**24. solis: WIFI tīkla nosaukuma ievade**
+**25. solis: WIFI tīkla nosaukuma ievade**
 Jāievada precīzs mājas WIFI tīkla nosaukums (SSID) un jānospiež Enter.
 
 <p align="center">
@@ -262,7 +260,7 @@ Jāievada precīzs mājas WIFI tīkla nosaukums (SSID) un jānospiež Enter.
 </p>
 <p align="center"><b>2.4.2.7. att.</b> WIFI nosaukuma (SSID) ierakstīšana.</p>
 
-**25. solis: WIFI paroles ievade**
+**26. solis: WIFI paroles ievade**
 Jāievada WIFI tīkla parole un jānospiež Enter.
 
 <p align="center">
@@ -270,27 +268,27 @@ Jāievada WIFI tīkla parole un jānospiež Enter.
 </p>
 <p align="center"><b>2.4.2.8. att.</b> WIFI paroles ierakstīšana.</p>
 
-**26. solis: Iestatījumu pabeigšana**
+**27. solis: Iestatījumu pabeigšana**
 Jānospiež taustiņš `Esc` vai jāizvēlas `Finish`, lai aizvērtu konfigurācijas rīku.
 
 ## Tailscale instalēšana (Attālinātai piekļuvei)
 
-**27. solis: Tailscale sagatavošana uz datora**
+**28. solis: Tailscale sagatavošana uz datora**
 Tailscale programmatūra jāuzstāda uz sava datora vai telefona: https://tailscale.com/download.
 
-**28. solis: Instalācijas palaišana uz Raspberry PI**
+**29. solis: Instalācijas palaišana uz Raspberry PI**
 Esošajā terminālī jāievada komanda:
 ```bash
 curl -fsSL https://tailscale.com/install.sh | sh
 ```
 
-**29. solis: Autorizācijas uzsākšana**
+**30. solis: Autorizācijas uzsākšana**
 Jāievada komanda ierīces pievienošanai profilam:
 ```bash
 sudo tailscale login
 ```
 
-**30. solis: Ierīces reģistrēšana**
+**31. solis: Ierīces reģistrēšana**
 Jānoklikšķina uz terminālī parādītās saites, jāielogojas savā Tailscale profilā un jāapstiprina ierīces pievienošana. Pēc tam terminālī jāpalaiž:
 ```bash
 sudo tailscale up
@@ -301,7 +299,7 @@ sudo tailscale up
 </p>
 <p align="center"><b>2.4.2.9. att.</b> Tailscale autorizācijas ziņojums.</p>
 
-**31. solis: Sistēmas restarts**
+**32. solis: Sistēmas restarts**
 Jāveic restarts ar komandu `sudo reboot`. Pēc tam ethernet vads var tikt atvienots.
 
 # 2.5 Node-RED un datu apskate
@@ -317,7 +315,7 @@ Node-RED panelim var pieslēgties vietnē: `http://iris:1880/ui`
 
 ## Kā lejupielādēt CSV failu ar mērījumiem
 
-**32. solis: Grafana sistēmas atvēršana**
+**33. solis: Grafana sistēmas atvēršana**
 Interneta pārlūkā jādodas uz adresi `http://iris:3000`. Kreisajā rīkjoslā jānospiež uz `Dashboards`.
 
 <p align="center">
@@ -325,7 +323,7 @@ Interneta pārlūkā jādodas uz adresi `http://iris:3000`. Kreisajā rīkjoslā
 </p>
 <p align="center"><b>2.5.1.2. att.</b> Pāreja uz datu paneļiem Grafana vidē.</p>
 
-**33. solis: Informācijas paneļa izvēle**
+**34. solis: Informācijas paneļa izvēle**
 Sarakstā jānoklikšķina uz vēlamā paneļa (piemēram, `New dashboard`).
 
 <p align="center">
@@ -333,7 +331,7 @@ Sarakstā jānoklikšķina uz vēlamā paneļa (piemēram, `New dashboard`).
 </p>
 <p align="center"><b>2.5.1.3. att.</b> Dashboards izvēles saraksts.</p>
 
-**34. solis: Datu filtrēšana**
+**35. solis: Datu filtrēšana**
 Augšējā rīkjoslā jāizvēlas parametri (sensors, datu tips), kurus nepieciešams eksportēt.
 
 <p align="center">
@@ -341,7 +339,7 @@ Augšējā rīkjoslā jāizvēlas parametri (sensors, datu tips), kurus nepiecie
 </p>
 <p align="center"><b>2.5.1.4. att.</b> Grafana filtru izmantošana.</p>
 
-**35. solis: Datu pārbaudes opcijas atvēršana**
+**36. solis: Datu pārbaudes opcijas atvēršana**
 Pie konkrētā grafika jānospiež uz trim punktiņiem, jāizvēlas `Inspect` un tad `Data`.
 
 <p align="center">
@@ -349,7 +347,7 @@ Pie konkrētā grafika jānospiež uz trim punktiņiem, jāizvēlas `Inspect` un
 </p>
 <p align="center"><b>2.5.1.5. att.</b> Funkcijas Inspect Data atrašana.</p>
 
-**36. solis: CSV faila lejupielāde**
+**37. solis: CSV faila lejupielāde**
 Atvērtajā logā jānospiež poga `Download CSV`. Dati tiks saglabāti datorā tabulas formātā.
 
 <p align="center">

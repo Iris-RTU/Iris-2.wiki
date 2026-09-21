@@ -492,7 +492,7 @@ Ir pārbaudītas 1.8.19 un 2.3.8. arduinoIDE versijās, vēlākas versijas iesp�
 
 Programmas koda izstrādes laikā tiek izmantotas vairākas ārējās programmas koda bibliotēkas, kuras jāpievieno kopējam bibliotēku sarakstam, lai piedāvātais programmas kods varētu veiksmīgi tikt kompilēts pirms tā ielādes mikrokontrollerī.
 
-Lai to izpildītu, lejuplādējiet piedāvāto zip arhīvu ar sensora moduļa programmas nepieciešamajām [bibliotēkām](https://drive.google.com/drive/folders/1rMFznjIrvcaVPC6IguXVLsZZvadCxQWN), kā arī moduļa [programatūru](). Lai pievienotu augstāk minētās bibliotēkas sekojiet zemāk redzamajām norādēm:
+Lai to izpildītu, lejuplādējiet piedāvāto zip arhīvu ar sensora moduļa programmas nepieciešamajām [bibliotēkām](https://drive.google.com/drive/folders/1rMFznjIrvcaVPC6IguXVLsZZvadCxQWN), kā arī moduļa [programatūru](https://github.com/Iris-RTU/Iris-2/blob/main/SensorCode_2026.05.15.ino). Lai pievienotu augstāk minētās bibliotēkas sekojiet zemāk redzamajām norādēm:
 
 1. Piedāvātajā arhīva .zip mapē atrodiet mapi “libraries”, izpakojiet to un kopējiet tās saturu (mapes ar bibliotēkām) uz:
    - Windows: `Documents\Arduino\libraries\`
@@ -517,12 +517,20 @@ Lai pievienotu MiniCore kodolu Arduino IDE videi sekojiet sekojošām norādēm:
 2. Pievienojiet MiniCore URL (Uniform Resource Locator):
    - Meklējiet lauku: "Additional Board Manager URLs" (Papildu plates pārvaldnieka URL)
    Ievietojiet šādu URL: `https://mcudude.github.io/MiniCore/package_MCUdude_MiniCore_index.json`
-
 Ja tur jau ir citi URL, atdaliet tos ar komatu vai nospiediet uz pogas pa labi (maza ikoniņa ar sarakstu), lai pievienotu vairākas saites.
 
 <img src="https://github.com/user-attachments/assets/295f3172-0cd5-498d-b771-91af6097c0f1" />
 
 *Att. 2.1. Pievienotie URL Arduino IDE vidē*
+
+3. Atvērt `Boards Manager`
+   - caur meklētāju atrast `Minicore`
+   - piespiest `Install`
+
+<img src="https://github.com/user-attachments/assets/26f0fc69-c714-4541-b44d-4b3d618a2a36" />
+3.1 
+
+*Att. 3.1. Minicore kodols `Boards Manager` iekš Arduino IDE 2.3.10*
 
 ## 3.4.4 MINICORE KODOLA IELĀDE MIKROKONTROLLERĪ
 

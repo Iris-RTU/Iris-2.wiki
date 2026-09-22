@@ -497,9 +497,6 @@ Lai to izpildītu, lejuplādējiet piedāvāto zip arhīvu ar sensora moduļa pr
 1. Piedāvātajā arhīva .zip mapē atrodiet mapi “libraries”, izpakojiet to un kopējiet tās saturu (mapes ar bibliotēkām) uz:
    - Windows: `Documents\Arduino\libraries\`
    - Mac/Linux: `~/Arduino/libraries/`
-2. Alternatīvi Arduino IDE vidē atveriet:
-   `Sketch` → `Include Library` → `Add .ZIP Library...`
-   un izvēlieties katru bibliotēku `.zip` formātā un pievienojiet to.
 
 Pēc bibliotēku pievienošanas ir nepieciešams restartēt Arduino IDE vidi, lai tās tiktu pieņemtas.
 

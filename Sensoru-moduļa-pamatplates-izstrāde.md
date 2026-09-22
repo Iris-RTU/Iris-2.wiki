@@ -525,7 +525,7 @@ Ja tur jau ir citi URL, atdaliet tos ar komatu vai nospiediet uz pogas pa labi (
    - piespiest `Install`
 
 <img src="https://github.com/user-attachments/assets/26f0fc69-c714-4541-b44d-4b3d618a2a36" />
-3.1 
+
 
 *Att. 3.1. Minicore kodols `Boards Manager` iekš Arduino IDE 2.3.10*
 

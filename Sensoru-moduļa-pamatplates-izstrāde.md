@@ -213,6 +213,7 @@ Izmantojot neoriģinālos Arduino moduļus (klonus), bieži vien nav paredzēts 
 
 
 > [!CAUTION]
+> Batterijas ir strāvas avots kuru nevar izslēgt, tas nozīme ka jābūt ļoti uzmanīgam --> tās var izraisīt ugunsgrēku. Esiet ļoti uzmanīgi, kad nelietojat Sensoru korpusu turam Ciet! Kad programmē, lādē vai ieslēdzot lūgums darīt to uz plakanas virsmas, samazinot iespējas izveidot īzsavienojumu.
 > Šīs darbības prasa precīzu lodēšanu. Uzmanieties, lai nesabojātu blakus esošos celiņus vai mikrokontrollera kājiņas. Ja neesat droši par savām lodēšanas prasmēm, ieteicams izmantot karstā gaisa lodēšanas staciju (Hot Air).
 
 

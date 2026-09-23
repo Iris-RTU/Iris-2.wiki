@@ -373,6 +373,10 @@ Kad modulis ir pielodēts, tā virspusi obligāti nepieciešams pārklāt ar izo
 
 ### Akumulatora vadu pievienošana
 
+> [!CAUTION]
+> Batterijas ir strāvas avots kuru nevar izslēgt, tas nozīme ka jābūt ļoti uzmanīgam --> tās var izraisīt ugunsgrēku. Esiet ļoti uzmanīgi, kad nelietojat Sensoru korpusu turam Ciet! Kad programmē, lādē vai ieslēdzot lūgums darīt to uz plakanas virsmas, samazinot iespējas izveidot īzsavienojumu.
+> Ievērojiet polaritāti! Litija jonu akumulatori ir jutīgi pret īssavienojumiem un nepareizu pieslēgšanu. Pirms akumulatora ievietošanas vai lodēšanas, vēlreiz pārliecinieties par PCB norādītajiem "+" un "-" izvadiem.
+
 Pirms turpināt montāžu, pie lādēšanas moduļa izvadiem **B-** un **B+** ir jāpielodē vadi, kas savienosies ar akumulatoru. 
 
 * **B+ (Sarkanais vads):** Pozitīvais pols.

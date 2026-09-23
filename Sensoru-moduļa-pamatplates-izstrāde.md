@@ -54,7 +54,7 @@ Veidojot bezvadu sensora moduli, pirmām kārtām nepieciešams iegādāties un 
 | Skrūves                                  | M2.5 5mm plastmasai paredzēta pašvītņgriezes skrūve (Plastic thread-forming screw) PCB montāžai korpusā | 2      |
 | Rezistors                                | 100KOm SMD1206                                                                                          | 2      |
 | Rezistors                                | 200Om SMD1206                                                                                           | 2      |
-| Rezistors                                | 100Kom SMD1206                                                                                          | 1      |
+| Rezistors                                | 10Kom SMD1206                                                                                          | 1      |
 | Rezistors                                | 33Kom SMD1206                                                                                           | 1      |
 | Tranzistors                              | SMD SOT23 BSS138                                                                                        | 2      |
 | Sensors                                  | (atkarībā kurš – TH, THCO2, SH(augsnes mitruma), PH, EC)                                                | 1      |

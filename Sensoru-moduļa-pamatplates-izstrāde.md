@@ -607,7 +607,7 @@ Turpmāk programmas kodu varēs ielādēt ar standartu `USB/TTL UART` programmat
 
 Lai atvērtu sensora moduļa programmas kodu Arduino IDE vidē sekojiet zemāk redzamajām norādēm:
 
-1.  Ja vēl nav lejuplādēts sensora moduļa unversālais kods, tad to var lejupielādēt šeit: [Sensoru kods](https://github.com/Iris-RTU/Iris-2/blob/main/SensorCodeFinal_060226.ino)
+1.  Ja vēl nav lejuplādēts sensora moduļa unversālais kods, tad to var lejupielādēt šeit: [Sensoru kods](https://github.com/Iris-RTU/Iris-2/blob/main/IRIS2-SENSOR-CODE_2026_09_23.ino)
 2.  Atveriet Arduino IDE programmēšanas vidi.
 3.  Izvēlieties: `File` → `Open` un atveriet lejuplādēto `.ino` .
 
@@ -617,10 +617,11 @@ Pēc tam, kad programmas kods ir atvērts Arduino IDE vidē, nepieciešams veikt
 
 ```cpp
 // *********************** SENSOR SETTINGS **********************************
-22 char groupID[] = "$EC"; // EC(0...9) PH(10...19) TH(20...29)
-// THCO2(30...39) SH(40...49) CV(50...59)
-23 char sensID[] = "1"; // 0 1 2 3 .... 59
-24 long sendPeriodMinutes = 2; // Datu sūtīšanas periods minūtēs
+char groupID[] = "$aSH";  // $EC   $PH   $TH   $THCO2   $SH   $aSH   $CV   $TEST
+char sensID[] = "36";     // 0  1  2  3 .... 59
+String defaut_channel = "C100";  //Needs to have all three digits: example Channel 30 = "C030"
+long sendPeriodMinutes = 1;
+bool system_with_relay = 0;  //enables channel switching
 ```
 
 **22. koda rindā** tiek iestatīts izvēlētais sensora moduļa veids, kas jānorāda pēdiņās aiz `$` simbola. Koda rindas komentārā (aiz //) norādīti visi iespējamie sensoru viedi, ko atbalsta programmas kods. Iekavās aiz katra sensoru veida norādīts nosacītais diapazons ar to kārtas numuriem numuru sistēmā, ko iestata nākamajā koda rindā nr. 23:

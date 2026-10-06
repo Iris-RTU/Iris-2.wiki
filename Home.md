@@ -26,6 +26,8 @@
 
 ## 6. [Sistēmas ekspluatācija](Sistēmasiekspluatācija)
 
+* 6.1 [kanālu maiņa NodeRed](https://github.com/Iris-RTU/Iris-2/wiki/radio-kan%C4%81lu-mai%C5%86a-NodeRed-vid%C4%93)
+
 
 ## Atskaites
 [Atskaites](Atskaites)

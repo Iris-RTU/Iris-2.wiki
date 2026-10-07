@@ -571,11 +571,11 @@ Tagad var pievērsties oriģinālajam pamatuzdevumam – MiniCore kodola ielāde
 
 <img width="800" height="250" alt="WhatsApp Image 2026-09-27 at 10 15 20" src="https://github.com/user-attachments/assets/273b4f2c-db3b-4f07-9b3f-d94a35655476" />
 
-
+*Att. 3.4. Arduino pro mini programmēšana shēma*
 
 <img src="https://github.com/user-attachments/assets/f6359dad-1556-4c8a-9cfe-b0314cad3c08" />
 
-*Att. 3.4. Arduino Nano mikrokontrollera platforma*
+*Att. 3.5. Arduino Nano mikrokontrollera platforma*
 
 Detalizēts apraksts atrodams šeit:
 https://qdtutorial.blogspot.com/2015/12/how-to-program-arduino-pro-mini-using.html

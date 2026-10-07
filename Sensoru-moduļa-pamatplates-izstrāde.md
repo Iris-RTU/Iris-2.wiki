@@ -569,6 +569,10 @@ Tagad var pievērsties oriģinālajam pamatuzdevumam – MiniCore kodola ielāde
 
 Šim nolūkam jāizveido sekojoša slēguma shēma, piemēram izmantojot maketēšanas platformas un maketēšanas vadus:
 
+<img width="800" height="250" alt="WhatsApp Image 2026-09-27 at 10 15 20" src="https://github.com/user-attachments/assets/273b4f2c-db3b-4f07-9b3f-d94a35655476" />
+
+
+
 <img src="https://github.com/user-attachments/assets/f6359dad-1556-4c8a-9cfe-b0314cad3c08" />
 
 *Att. 3.4. Arduino Nano mikrokontrollera platforma*

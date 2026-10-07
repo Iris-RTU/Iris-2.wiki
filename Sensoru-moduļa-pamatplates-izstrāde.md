@@ -573,7 +573,9 @@ Tagad var pievērsties oriģinālajam pamatuzdevumam – MiniCore kodola ielāde
 
 *Att. 3.4. Arduino pro mini programmēšana shēma*
 
-<img src="https://github.com/user-attachments/assets/f6359dad-1556-4c8a-9cfe-b0314cad3c08" />
+<img width="769" height="572" alt="reala_ieladēšana" src="https://github.com/user-attachments/assets/55a815db-bf30-4bb2-acfe-b8204d51bfbc" />
+
+
 
 *Att. 3.5. Arduino Nano mikrokontrollera platforma*
 

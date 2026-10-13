@@ -305,7 +305,7 @@ Jāveic restarts ar komandu `sudo reboot`. Pēc tam ethernet vads var tikt atvie
 
 # 2.5 Node-RED un datu apskate
 
-Node-RED panelim var pieslēgties vietnē: `http://iris:1880/ui`
+Node-RED panelim var pieslēgties vietnē: `http://iris:1880`
 - Lietotājvārds: `admin`
 - Parole: `administrator`
 

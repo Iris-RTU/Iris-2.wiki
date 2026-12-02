@@ -15,7 +15,7 @@
 ## 4. [Sensoru izstrāde](Sensoru-izstrāde)
 * 4.1 [TH sensors](4.1-TH-sensors)
 * 4.2 [THCO2 sensors](4.2-THCO2-sensors)
-* 4.2.1 [THCO2 Sensora Kalibrācija)(SCD30-Kalibrācija)
+* 4.2.1 [THCO2 Sensora Kalibrācija](SCD30-Kalibrācija)
 * 4.3. [PH-sensors](4.3‐PH‐sensors)
 * 4.3.1. [PH-sensora kalibrācija (legacy)](pH-Sensora-kalibracija)
 * 4.3.2. [PH-sensora kalibracija](ph-calibracija-2)

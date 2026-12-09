@@ -28,4 +28,10 @@ Tagad viss nepieciešamais kalibrācijai ir iekļauts esošajā kodā.
 
 4. nospiest uz tastatūras 'ENTER' (pārliecinaties ka ir uzklikšķināts uz Serial monitor ieejas lodziņa)
 
-5. turpiniet ar Sensora kalibrāciju. katram sensoram ir savs kalibrācijas metode un būs atšķirīga no cits cita.
+5. Tagad iznesiet svaigā gaisā (balkons, dārzs galvenais lai ir pasargāts no elementiem)
+
+6. Atstāt kalibrēt stundu vai vairāk. (Sensiron pats iesaka atstāt kalibrēt uz stundu, bet to darīt 7 dienas pēc kārtas.)
+
+7. lai beigtu kalibrēt, nepieciešams piespiest restart un izslēgt, ieslēgt barošanu.
+
+8. done. 
